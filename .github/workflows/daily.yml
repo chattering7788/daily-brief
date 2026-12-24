@@ -1,0 +1,51 @@
+name: daily-brief
+
+on:
+  schedule:
+    # UTC 00:00 = 北京时间 08:00；GitHub 定时任务可能延迟几分钟到十几分钟
+    - cron: "0 0 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 安装依赖
+        run: pip install -r digest/requirements.txt
+
+      - name: 采集 + 提炼 + 渲染 + 推送
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          SERVERCHAN_KEY: ${{ secrets.SERVERCHAN_KEY }}
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+          PAGES_URL: ${{ vars.PAGES_URL }}
+        run: python digest/main.py
+
+      - name: 提交日报到仓库（GitHub Pages 会自动发布）
+        run: |
+          git config user.name "daily-brief-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add output/ digest/data/
+          git diff --staged --quiet || git commit -m "chore: 日报 $(date -u +%F)"
+          git push
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: digest-html
+          path: output/*.html
+          retention-days: 30

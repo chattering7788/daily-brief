@@ -1,0 +1,6 @@
+.workbuddy/
+qishui/
+**/__pycache__/
+*.pyc
+*.genie
+.DS_Store

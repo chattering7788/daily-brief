@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-24",
+ "weekday": "星期四",
+ "generated_at": "2026-12-24 17:02",
+ "mode": "manual（人工精编样例）",
+ "stats": {"sources": 19, "raw": 363, "clean": 257, "picked": 16, "failed": 20},
+ "brief": [
+  "今天最值得看的是「技术解锁 → 价值重估」这条线：CMP 170HX 从 200 美元炒到 5500 美元的故事已经走完，但同一套方法正在被复制到老的 AMD 卡和 SteamOS 上，窗口还没关。",
+  "存储侧出现了方向相反的信号：TrendForce 预计 2027 年 NAND 转向轻微过剩、DRAM 供给改善，而厂商还在喊内存短缺。这种「预期与喊话背离」通常是价格拐点的前兆。",
+  "管制这条线在收紧也在漏：一边是 AI 芯片出口法案卡在签字环节、ASML 公开游说反对，另一边是 2023–2026 年中国买家签下了 5.12 亿美元的受管制英伟达芯片——灰色通道的规模第一次有了数字。"
+ ],
+ "sections": [
+  {
+   "name": "套利窗口",
+   "en": "Arbitrage",
+   "items": [
+    {
+     "title": "CMP 170HX 破解成 80GB A100：200 美元的卡炒到了 5500 美元",
+     "summary": "用电压故障注入解锁被屏蔽的 HBM2E，8GB 变 80GB，126 组 SM、PCIe 4.0、NVLink 全部恢复，FP16 性能甚至比原版 A100 高约 18%。有人用 8 张组了 640GB HBM 的 4U 服务器，跑 DeepSeek-V4.1 解码超 500 tok/s。现在卡价已经涨了 25 倍。",
+     "source": "Wccftech / 快科技",
+     "time": "11 月中旬首发，持续发酵",
+     "tag": "硬件破解",
+     "window": "窗口已关闭",
+     "url": "https://wccftech.com/eight-converted-nvidia-cmp-170hx-mining-gpus-640-gb-memory-for-8k-500-tokens-in-deepseek-v4-1"
+    },
+    {
+     "title": "同样的套路正在便宜的卡上重演：RX 6000 魔改、N 卡上 SteamOS",
+     "summary": "社区 mod 让 AMD RX 6000 系列获得 6 倍多帧生成和 RX 9000 级别的超分能力；SteamOS 最新预览版终于让 N 卡可用。这类「老硬件 + 软件解锁」的性价比窗口通常只有几周，一旦媒体大面积报道，二手价立刻跟上。",
+     "source": "Tom's Hardware",
+     "time": "18 小时前",
+     "tag": "解锁",
+     "window": "二手价尚未反应",
+     "url": "https://www.tomshardware.com/"
+    },
+    {
+     "title": "存储出现反向信号：厂商喊短缺，TrendForce 却预测 2027 年供过于求",
+     "summary": "TrendForce 预计 2027 年 NAND 转为轻微过剩、DRAM 供给改善；同一时间 Longsys 在推新的 LPDIMM 形态应对内存短缺。厂商口径与第三方预测背离时，往往意味着涨价周期接近尾声，囤货和采购的时点判断要改。",
+     "source": "Tom's Hardware",
+     "time": "21 小时前",
+     "tag": "存储",
+     "window": "拐点未确认，观察 1-2 个月",
+     "url": "https://www.tomshardware.com/"
+    },
+    {
+     "title": "2023–2026 年中国买家签下 5.12 亿美元受管制英伟达芯片",
+     "summary": "这个数字把「管制下的灰色通道」第一次量化了。对做硬件生意的人来说，它意味着两件事：第三方渠道的存量比想象中大，以及未来一旦收紧追查，二级市场的价格波动会很剧烈。",
+     "source": "Tom's Hardware",
+     "time": "16 小时前",
+     "tag": "管制",
+     "window": "政策风险在累积",
+     "url": "https://www.tomshardware.com/"
+    }
+   ]
+  },
+  {
+   "name": "AI 与前沿技术",
+   "en": "Technology",
+   "items": [
+    {
+     "title": "OpenAI 更新「安全案例」框架，把模型伤害拆成可量化档位",
+     "summary": "核心变化是把「可能造成的严重伤害」分成档位来判定是否需要额外防护。这类文件平时没人读，但它是监管谈判和客户采购时最常被引用的依据，模型提供商的门槛会因此抬高。",
+     "source": "OpenAI",
+     "time": "44 小时前",
+     "tag": "治理",
+     "url": "https://openai.com/news/"
+    },
+    {
+     "title": "ChatGPT 推出金融服务业版本，底层换成 GPT-6.3 Astra",
+     "summary": "面向金融合规场景的定制版随新模型一起发布，是 OpenAI 继法律、医疗之后第三个垂直行业包。路径很清晰：用行业合规门槛换付费意愿，而不是靠通用能力取胜。",
+     "source": "OpenAI",
+     "time": "37 小时前",
+     "tag": "产品",
+     "url": "https://openai.com/news/"
+    },
+    {
+     "title": "Cloudflare：12 月攻击响应求助量同比暴涨 3000%",
+     "summary": "安全团队接到的应急求助出现数量级跃升，官方把原因指向攻击方用 AI 压缩了侦察与利用的时间成本。这是今年少见的带具体倍数的量化信号，比「AI 加剧网络威胁」的泛泛判断有用得多。",
+     "source": "TechCrunch",
+     "time": "16 小时前",
+     "tag": "安全",
+     "url": "https://techcrunch.com/"
+    },
+    {
+     "title": "SpaceX 首次一次性回收星舰两级箭体",
+     "summary": "助推器与飞船本体在同一次任务中双双回收成功，此前业界普遍认为两级同时回收还要再迭代两三年。若流程可重复，单位载荷入轨成本会再下一个台阶，直接压到现有发射报价。",
+     "source": "TechCrunch",
+     "time": "36 小时前",
+     "tag": "航天",
+     "url": "https://techcrunch.com/"
+    }
+   ]
+  },
+  {
+   "name": "财经与投资",
+   "en": "Markets",
+   "items": [
+    {
+     "title": "美中贸易休战延长六个月，AI 芯片法案仍卡在签字环节",
+     "summary": "关税休战再延半年，企业多一轮缓冲窗口。但限制 AI 芯片出口的法案仍在等总统签署，特朗普至今没明确表态——市场对「缓和」的定价因此始终不敢做满。",
+     "source": "CNBC",
+     "time": "10 小时前",
+     "tag": "中美",
+     "url": "https://www.cnbc.com/world/?region=world"
+    },
+    {
+     "title": "ASML 组织华盛顿游说，反对针对英伟达的 AI 芯片法案",
+     "summary": "作为设备商，ASML 的在华收入直接受出口清单影响，与英伟达的立场并不一致。设备商与设计商公开对立，说明管制尺度之争已进入行业内部博弈阶段。",
+     "source": "CNBC",
+     "time": "15 小时前",
+     "tag": "半导体",
+     "url": "https://www.cnbc.com/world/?region=world"
+    },
+    {
+     "title": "比特币四年周期迎 2027 大考：加息预期与量子担忧双杀",
+     "summary": "机构买盘此前支撑「减半必涨」叙事，如今利率路径可能反转，量子计算对签名算法的威胁被重新讨论。值得注意的是 Anthropic 一份研究短暂缓解量子焦虑后价格应声反弹——当前定价对叙事极其敏感。",
+     "source": "CNBC",
+     "time": "11 小时前",
+     "tag": "加密",
+     "url": "https://www.cnbc.com/world/?region=world"
+    },
+    {
+     "title": "日本三大银行数十亿美元押注印度信贷热潮",
+     "summary": "日本 megabank 在本国低息环境里找不到息差，把印度零售与企业信贷当作新增长引擎。日资正在成为印度金融体系里越来越难忽视的一方，是今年亚洲资本流向最清晰的一条线。",
+     "source": "CNBC",
+     "time": "27 小时前",
+     "tag": "资本",
+     "url": "https://www.cnbc.com/world/?region=world"
+    }
+   ]
+  },
+  {
+   "name": "政策与地缘",
+   "en": "World",
+   "items": [
+    {
+     "title": "泽连斯基松口：愿把节日停火延长到 1 月 8 日之后",
+     "summary": "乌方首次就停火时长给出可延展的表态，此前一直坚持短期人道停火。接下来取决于俄方是否对等回应，以及停火期内是否出现破坏性事件。",
+     "source": "中新网·要闻",
+     "time": "30 分钟前",
+     "tag": "俄乌",
+     "url": "https://www.chinanews.com.cn/"
+    },
+    {
+     "title": "中方回应「伊朗无人机芯片涉华」报道：反对无根据的恶意关联",
+     "summary": "外交部对相关报道作出否认。这类技术溯源报道在出口管制议题升温时很容易被卷入更大的地缘叙事，值得留意后续是否引发实际管制动作。",
+     "source": "中新网·要闻",
+     "time": "36 分钟前",
+     "tag": "外交",
+     "url": "https://www.chinanews.com.cn/"
+    },
+    {
+     "title": "日本反核团体要求政府立即撤回新版「安保三文件」",
+     "summary": "新版文件进一步放宽防卫装备与预算约束，反核团体担心其中核相关表述松动。这是日本战后安全政策争议最大的一次调整，会直接影响周边国家的判断。",
+     "source": "中新网·国际",
+     "time": "6 小时前",
+     "tag": "日本",
+     "url": "https://www.chinanews.com.cn/"
+    },
+    {
+     "title": "印度出手限制未成年人使用社交媒体与 AI 工具",
+     "summary": "以年龄验证与家长授权为主，落地后将直接改变几家大厂在印度的产品形态。印度是全球最大数字市场之一，这类监管通常会被其他国家跟进参考。",
+     "source": "CNBC",
+     "time": "8 小时前",
+     "tag": "监管",
+     "url": "https://www.cnbc.com/world/?region=world"
+    }
+   ]
+  }
+ ]
+}
