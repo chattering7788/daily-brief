@@ -113,9 +113,12 @@ def fetch_gdelt(max_records=25):
             "sort": "datedesc",
         }
         try:
+            time.sleep(2)
             r = requests.get(GDELT_API, params=params, headers={"User-Agent": UA},
                              timeout=25, proxies=PROXIES)
             r.raise_for_status()
+            if not r.text.lstrip().startswith("{"):
+                raise ValueError("GDELT 返回非 JSON（多为限流）")
             for a in r.json().get("articles", []):
                 title = clean(a.get("title", ""), 160)
                 if not title:

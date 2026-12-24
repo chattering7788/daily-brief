@@ -35,8 +35,6 @@ DOMESTIC = [
      "url": "https://www.chinanews.com.cn/rss/finance.xml"},
 
     # ---- 套利窗口 ----
-    {"name": "Chiphell", "cat": "套利窗口", "weight": 9,
-     "url": "https://www.chiphell.com/forum.php?mod=rss"},
     {"name": "ServeTheHome", "cat": "套利窗口", "weight": 8,
      "url": "https://www.servethehome.com/feed/"},
 
@@ -76,18 +74,18 @@ OVERSEAS = [
      "url": "https://news.google.com/rss/search?q=stock+market+OR+fed+OR+earnings+when:1d&hl=en-US&gl=US&ceid=US:en"},
 
     # ---- 套利窗口 ----
+    {"name": "Chiphell", "cat": "套利窗口", "weight": 9,
+     "url": "https://www.chiphell.com/forum.php?mod=rss"},
     {"name": "Wccftech", "cat": "套利窗口", "weight": 9,
      "url": "https://wccftech.com/feed/"},
     {"name": "VideoCardz", "cat": "套利窗口", "weight": 8,
      "url": "https://videocardz.com/feed"},
     {"name": "Tom's Hardware", "cat": "套利窗口", "weight": 8,
      "url": "https://www.tomshardware.com/feeds/all"},
-    {"name": "r/LocalLLaMA", "cat": "套利窗口", "weight": 9,
-     "url": "https://www.reddit.com/r/LocalLLaMA/.rss"},
-    {"name": "r/homelab", "cat": "套利窗口", "weight": 8,
-     "url": "https://www.reddit.com/r/homelab/.rss"},
-    {"name": "CoinDesk", "cat": "套利窗口", "weight": 7,
-     "url": "https://www.coindesk.com/arc/outboundfeeds/rss/"},
+    {"name": "TechPowerUp", "cat": "套利窗口", "weight": 9,
+     "url": "https://www.techpowerup.com/rss/news"},
+    {"name": "Phoronix", "cat": "套利窗口", "weight": 8,
+     "url": "https://www.phoronix.com/rss.php"},
 
     # ---- 政策与地缘 ----
     {"name": "BBC World", "cat": "政策与地缘", "weight": 10,
@@ -106,7 +104,6 @@ ALL_FEEDS = DOMESTIC + OVERSEAS
 GDELT_API = "https://api.gdeltproject.org/api/v2/doc/doc"
 GDELT_QUERIES = [
     ("export controls semiconductor", "政策与地缘"),
-    ("AI model release", "AI 与前沿技术"),
 ]
 
 HN_API = "https://hacker-news.firebaseio.com/v0"
