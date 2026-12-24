@@ -26,9 +26,9 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(BASE, "data")
 TZ = timezone(timedelta(hours=8))
 
-API_KEY = os.getenv("LLM_API_KEY", "")
-BASE_URL = os.getenv("LLM_BASE_URL", "https://api.deepseek.com/v1").rstrip("/")
-MODEL = os.getenv("LLM_MODEL", "deepseek-chat")
+API_KEY = (os.getenv("LLM_API_KEY") or "").strip()
+BASE_URL = (os.getenv("LLM_BASE_URL") or "https://api.deepseek.com/v1").strip().rstrip("/")
+MODEL = (os.getenv("LLM_MODEL") or "deepseek-chat").strip()
 
 SECTIONS = [
     ("套利窗口", "Arbitrage"),

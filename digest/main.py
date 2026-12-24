@@ -17,10 +17,10 @@ STEPS = [
 
 
 def run(name, args):
-    print(f"\n{'='*18} {name} {'='*18}")
+    print(f"\n{'='*18} {name} {'='*18}", flush=True)
     r = subprocess.run([sys.executable] + args, cwd=BASE)
     if r.returncode != 0:
-        print(f"[中断] {name} 失败")
+        print(f"[中断] {name} 失败", flush=True)
         sys.exit(1)
 
 
@@ -29,4 +29,4 @@ if __name__ == "__main__":
         run(name, args)
     if "--no-push" not in sys.argv:
         run("推送", ["push.py"])
-    print("\n完成。")
+    print("\n完成。", flush=True)

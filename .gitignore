@@ -5,3 +5,4 @@ qishui/
 *.genie
 .DS_Store
 output/20261222-zhubao-timeline/
+digest/data/*.bak.json

@@ -1,9 +1,9 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-24 17:03",
- "total_raw": 363,
- "total_clean": 257,
- "sources_ok": 16,
+ "generated_at": "2026-12-24 17:28",
+ "total_raw": 413,
+ "total_clean": 300,
+ "sources_ok": 18,
  "sources_failed": [
   "Al Jazeera",
   "BBC Business",
@@ -21,8 +21,6 @@
   "NYT World",
   "VideoCardz",
   "Wccftech",
-  "arXiv cs.AI",
-  "arXiv cs.LG",
   "r/LocalLLaMA",
   "r/homelab"
  ],
@@ -36,7 +34,7 @@
     "weight": 10,
     "time": "2026-12-22T20:00:00+08:00",
     "raw": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-    "age_h": 45.1
+    "age_h": 45.5
    },
    {
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -46,7 +44,7 @@
     "weight": 10,
     "time": "2026-12-23T03:00:00+08:00",
     "raw": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-    "age_h": 38.1
+    "age_h": 38.5
    },
    {
     "title": "Animating worlds",
@@ -56,7 +54,7 @@
     "weight": 10,
     "time": "2026-12-23T08:00:00+08:00",
     "raw": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-    "age_h": 33.1
+    "age_h": 33.5
    },
    {
     "title": "A Sonnet for Another Machine",
@@ -66,7 +64,7 @@
     "weight": 10,
     "time": "2026-12-23T08:00:00+08:00",
     "raw": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-    "age_h": 33.1
+    "age_h": 33.5
    },
    {
     "title": "AI in science: 5 existential questions, answered",
@@ -76,7 +74,7 @@
     "weight": 9,
     "time": "2026-12-22T18:00:00+08:00",
     "raw": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf",
-    "age_h": 47.1
+    "age_h": 47.5
    },
    {
     "title": "MIT Technology Review’s most popular stories of 2026",
@@ -86,7 +84,7 @@
     "weight": 9,
     "time": "2026-12-22T18:00:00+08:00",
     "raw": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and h",
-    "age_h": 47.1
+    "age_h": 47.5
    },
    {
     "title": "The Download: The year’s worst tech and biology’s AI reckoning",
@@ -96,7 +94,7 @@
     "weight": 9,
     "time": "2026-12-22T21:10:00+08:00",
     "raw": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our a",
-    "age_h": 43.9
+    "age_h": 44.3
    },
    {
     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -106,7 +104,7 @@
     "weight": 9,
     "time": "2026-12-22T21:33:18+08:00",
     "raw": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-    "age_h": 43.5
+    "age_h": 43.9
    },
    {
     "title": "Bringing real-time security oversight to AI agents",
@@ -116,7 +114,7 @@
     "weight": 9,
     "time": "2026-12-22T22:02:46+08:00",
     "raw": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-    "age_h": 43.0
+    "age_h": 43.4
    },
    {
     "title": "Are we in the middle of the next crypto war?",
@@ -126,7 +124,7 @@
     "weight": 9,
     "time": "2026-12-22T23:00:00+08:00",
     "raw": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-    "age_h": 42.1
+    "age_h": 42.5
    },
    {
     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
@@ -136,7 +134,7 @@
     "weight": 9,
     "time": "2026-12-22T23:45:15+08:00",
     "raw": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-    "age_h": 41.3
+    "age_h": 41.7
    },
    {
     "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
@@ -146,7 +144,7 @@
     "weight": 9,
     "time": "2026-12-23T00:36:21+08:00",
     "raw": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-    "age_h": 40.5
+    "age_h": 40.9
    },
    {
     "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -156,7 +154,7 @@
     "weight": 9,
     "time": "2026-12-23T00:41:50+08:00",
     "raw": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-    "age_h": 40.4
+    "age_h": 40.8
    },
    {
     "title": "Uber and WeRide expand self-driving vehicle partnership to London",
@@ -166,7 +164,7 @@
     "weight": 9,
     "time": "2026-12-23T01:21:13+08:00",
     "raw": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-    "age_h": 39.7
+    "age_h": 40.1
    },
    {
     "title": "SpaceX recovered Starship and its booster together for the first time",
@@ -176,7 +174,7 @@
     "weight": 9,
     "time": "2026-12-23T04:30:12+08:00",
     "raw": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
-    "age_h": 36.6
+    "age_h": 37.0
    },
    {
     "title": "AI agents are asking questions about their consciousness",
@@ -186,7 +184,7 @@
     "weight": 9,
     "time": "2026-12-23T04:43:51+08:00",
     "raw": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-    "age_h": 36.3
+    "age_h": 36.7
    },
    {
     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -196,7 +194,7 @@
     "weight": 9,
     "time": "2026-12-23T05:13:30+08:00",
     "raw": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-    "age_h": 35.8
+    "age_h": 36.3
    },
    {
     "title": "This astrophysicist’s techniques could reveal the very first stars",
@@ -206,7 +204,7 @@
     "weight": 9,
     "time": "2026-12-23T18:00:00+08:00",
     "raw": "Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.” But it was here—as a postdoct",
-    "age_h": 23.1
+    "age_h": 23.5
    },
    {
     "title": "The Download: Science’s existential AI crisis and the right to know",
@@ -216,7 +214,7 @@
     "weight": 9,
     "time": "2026-12-23T21:10:00+08:00",
     "raw": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress antic",
-    "age_h": 19.9
+    "age_h": 20.3
    },
    {
     "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
@@ -226,7 +224,7 @@
     "weight": 9,
     "time": "2026-12-23T22:24:32+08:00",
     "raw": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
-    "age_h": 18.6
+    "age_h": 19.1
    },
    {
     "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -236,7 +234,7 @@
     "weight": 9,
     "time": "2026-12-24T00:43:29+08:00",
     "raw": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-    "age_h": 16.3
+    "age_h": 16.8
    },
    {
     "title": "The problem with crop-based jet fuel",
@@ -246,7 +244,7 @@
     "weight": 9,
     "time": "2026-12-24T01:00:00+08:00",
     "raw": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-frie",
-    "age_h": 16.1
+    "age_h": 16.5
    },
    {
     "title": "See the data behind our investigation of deaths at the border",
@@ -256,7 +254,7 @@
     "weight": 9,
     "time": "2026-12-24T01:00:00+08:00",
     "raw": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information co",
-    "age_h": 16.1
+    "age_h": 16.5
    },
    {
     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
@@ -266,7 +264,7 @@
     "weight": 9,
     "time": "2026-12-24T01:00:00+08:00",
     "raw": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agent",
-    "age_h": 16.1
+    "age_h": 16.5
    },
    {
     "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
@@ -276,7 +274,7 @@
     "weight": 9,
     "time": "2026-12-24T02:12:10+08:00",
     "raw": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-    "age_h": 14.9
+    "age_h": 15.3
    },
    {
     "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -286,7 +284,7 @@
     "weight": 9,
     "time": "2026-12-24T02:51:10+08:00",
     "raw": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-    "age_h": 14.2
+    "age_h": 14.6
    },
    {
     "title": "Tesla delivers its first Cybercab to a private customer",
@@ -296,7 +294,7 @@
     "weight": 9,
     "time": "2026-12-24T03:27:01+08:00",
     "raw": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-    "age_h": 13.6
+    "age_h": 14.0
    },
    {
     "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -306,7 +304,507 @@
     "weight": 9,
     "time": "2026-12-24T06:19:38+08:00",
     "raw": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-    "age_h": 10.7
+    "age_h": 11.1
+   },
+   {
+    "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+    "link": "https://arxiv.org/abs/2612.37772",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interac",
+    "age_h": 4.5
+   },
+   {
+    "title": "When Decodable Grid States Fail to Compose",
+    "link": "https://arxiv.org/abs/2612.37803",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37803v1 Announce Type: new Abstract: Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they have learned individually. We investigate where these failures arise in Transformers that execute sequences of operations on sy",
+    "age_h": 4.5
+   },
+   {
+    "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+    "link": "https://arxiv.org/abs/2612.37828",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37828v1 Announce Type: new Abstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when t",
+    "age_h": 4.5
+   },
+   {
+    "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
+    "link": "https://arxiv.org/abs/2612.37870",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37870v1 Announce Type: new Abstract: Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design. These problems combine continuous geometry with ordered catalog levels or unordered material and component choices, but the benefit of",
+    "age_h": 4.5
+   },
+   {
+    "title": "Neural Cellular Automata for Combinatorial Optimization",
+    "link": "https://arxiv.org/abs/2612.37874",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37874v1 Announce Type: new Abstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore th",
+    "age_h": 4.5
+   },
+   {
+    "title": "Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo",
+    "link": "https://arxiv.org/abs/2612.37880",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37880v1 Announce Type: new Abstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable test ",
+    "age_h": 4.5
+   },
+   {
+    "title": "Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations",
+    "link": "https://arxiv.org/abs/2612.37893",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37893v1 Announce Type: new Abstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. Since a DNN may not always learn optimal embeddings, we develop a mixture model to reduce variance in the",
+    "age_h": 4.5
+   },
+   {
+    "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+    "link": "https://arxiv.org/abs/2612.37926",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37926v1 Announce Type: new Abstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures ",
+    "age_h": 4.5
+   },
+   {
+    "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+    "link": "https://arxiv.org/abs/2612.37934",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer ",
+    "age_h": 4.5
+   },
+   {
+    "title": "SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence",
+    "link": "https://arxiv.org/abs/2612.37948",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37948v1 Announce Type: new Abstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference. Existing intermittent",
+    "age_h": 4.5
+   },
+   {
+    "title": "Higher-order Lie group solvers for protein backbone generative models",
+    "link": "https://arxiv.org/abs/2612.37989",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37989v1 Announce Type: new Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean diffusion and flow matching models, higher-order solvers are widely used to reduce th",
+    "age_h": 4.5
+   },
+   {
+    "title": "Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning",
+    "link": "https://arxiv.org/abs/2612.37991",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37991v1 Announce Type: new Abstract: Industrial text-classification fleets are built and maintained through an active-learning loop that solicits human labels until a stopping rule declares the model converged. The deployed rule, a windowed entropy-stability rule, cannot fire until severa",
+    "age_h": 4.5
+   },
+   {
+    "title": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
+    "link": "https://arxiv.org/abs/2612.37997",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37997v1 Announce Type: new Abstract: How much accuracy do tasks lose when they must use the same representation? We measure this cost by comparing the best joint prediction with what each task can achieve on its own. Consider two lists of $d$ independent standard normal variables. One tas",
+    "age_h": 4.5
+   },
+   {
+    "title": "Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding",
+    "link": "https://arxiv.org/abs/2612.38014",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38014v1 Announce Type: new Abstract: In safety-critical tasks, reinforcement learning (RL) agents must achieve a trade-off between reward maximisation and safety at test time. Lagrangian and constrained policy optimisation approaches are aimed at solving this problem but do not provide a ",
+    "age_h": 4.5
+   },
+   {
+    "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
+    "link": "https://arxiv.org/abs/2612.38049",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38049v1 Announce Type: new Abstract: Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when ",
+    "age_h": 4.5
+   },
+   {
+    "title": "Uniqueness of shallow Kolmogorov-Arnold networks: sparse nodes, few inputs, and exact reconstruction",
+    "link": "https://arxiv.org/abs/2612.38050",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38050v1 Announce Type: new Abstract: A shallow Kolmogorov-Arnold network (KAN) with $m$ hidden nodes computes $F(x)=\\sum_{q=1}^m \\Phi_q(\\sum_{p=1}^n \\phi_{q,p}(x_p))$. Its functions can be read as a law only if $F$ fixes them up to the natural gauge. For $n\\ge 2m$ this holds under two non",
+    "age_h": 4.5
+   },
+   {
+    "title": "Beyond the Update Boundary: Explanation Reproducibility in Clinical Time-Series Models",
+    "link": "https://arxiv.org/abs/2612.38057",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38057v1 Announce Type: new Abstract: Regulators ask developers to declare in advance how clinical models will be updated; after an update, explanations should change where the data changed, not with the random seed. For a two-stream ICU model (LSTM over hourly physiology, MLP over treatme",
+    "age_h": 4.5
+   },
+   {
+    "title": "Understanding Transformer Training Dynamics via Decompilation",
+    "link": "https://arxiv.org/abs/2612.38070",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38070v1 Announce Type: new Abstract: Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model. Comparing circuits across training runs, architectur",
+    "age_h": 4.5
+   },
+   {
+    "title": "Characterizing task-dependent reservoir performance with Koopman-based descriptors",
+    "link": "https://arxiv.org/abs/2612.38073",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38073v1 Announce Type: new Abstract: Reservoir computing requires sufficiently rich dynamics, but increasing dynamical complexity does not necessarily improve performance. Quantifying task-relevant complexity is therefore important for understanding and comparing different reservoirs. We ",
+    "age_h": 4.5
+   },
+   {
+    "title": "RF-SENSE: Passive RF Sensing for Dismount Localization in Occluded Environments",
+    "link": "https://arxiv.org/abs/2612.38082",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38082v1 Announce Type: new Abstract: Sensing supports situational awareness by revealing the location and movement of personnel in mission-critical defense and security operations. Electro-optical and infrared sensors provide detailed observations, but vegetation, structures, and canopies",
+    "age_h": 4.5
+   },
+   {
+    "title": "Self-Distillation for Multi-Objective Alignment",
+    "link": "https://arxiv.org/abs/2612.38087",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38087v1 Announce Type: new Abstract: Foundation model (FM) alignment is inherently a multi-objective optimization problem that requires balancing competing goals, such as suppressing undesirable behaviors while complying with legitimate requests. Existing solutions typically optimize weig",
+    "age_h": 4.5
+   },
+   {
+    "title": "The Limits of PCA for Interpreting Binary Human Preferences",
+    "link": "https://arxiv.org/abs/2612.38089",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38089v1 Announce Type: new Abstract: Binary preference labels reveal which response won, but not why. We test whether applying principal component analysis (PCA) to representation differences of two reward models identifies human preference factors such as clarity or safety. Reproducing D",
+    "age_h": 4.5
+   },
+   {
+    "title": "TASK: Scalable Task-Aware Training Set Selection with Kernels",
+    "link": "https://arxiv.org/abs/2612.38090",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38090v1 Announce Type: new Abstract: Large-scale datasets often contain many redundant or noisy samples, making training data selection important. We propose Task-aware Selection with Kernels (TASK), a scalable framework that selects training cases using kernel similarities. TASK learns s",
+    "age_h": 4.5
+   },
+   {
+    "title": "Robust Causal Predict-Then-Optimize: Linking Short-Term and Long-Term Metrics in E-Commerce for Cost-Aware Impression Allocation",
+    "link": "https://arxiv.org/abs/2612.38114",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38114v1 Announce Type: new Abstract: E-commerce platforms allocate scarce impressions across member benefits and campaigns using short-term engagement signals, yet the business cares about long-term outcomes such as gross merchandise value (GMV) and retention. Optimizing the short-term pr",
+    "age_h": 4.5
+   },
+   {
+    "title": "Learning Gaussian Mixture Models using PSD Density Fitting",
+    "link": "https://arxiv.org/abs/2612.38154",
+    "source": "arXiv cs.LG",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38154v1 Announce Type: new Abstract: We study the problems of density evaluation and learning to sample from a mixture of $k$ Gaussian components in $d$ dimensions with unknown means and covariances, without any separation assumptions on the underlying mixture components. We give an algor",
+    "age_h": 4.5
+   },
+   {
+    "title": "(Why) Are AI Models Dishonest?",
+    "link": "https://arxiv.org/abs/2612.37768",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a ",
+    "age_h": 4.5
+   },
+   {
+    "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+    "link": "https://arxiv.org/abs/2612.37838",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agen",
+    "age_h": 4.5
+   },
+   {
+    "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+    "link": "https://arxiv.org/abs/2612.37840",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, ",
+    "age_h": 4.5
+   },
+   {
+    "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+    "link": "https://arxiv.org/abs/2612.37875",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-spe",
+    "age_h": 4.5
+   },
+   {
+    "title": "Rethinking Abstraction in AI",
+    "link": "https://arxiv.org/abs/2612.37879",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prom",
+    "age_h": 4.5
+   },
+   {
+    "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+    "link": "https://arxiv.org/abs/2612.37882",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic ",
+    "age_h": 4.5
+   },
+   {
+    "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+    "link": "https://arxiv.org/abs/2612.37899",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an ",
+    "age_h": 4.5
+   },
+   {
+    "title": "Reveal Policies in Diffusion Language Models",
+    "link": "https://arxiv.org/abs/2612.37904",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, differ",
+    "age_h": 4.5
+   },
+   {
+    "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+    "link": "https://arxiv.org/abs/2612.37911",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37911v1 Announce Type: new Abstract: Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways",
+    "age_h": 4.5
+   },
+   {
+    "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+    "link": "https://arxiv.org/abs/2612.37956",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: mon",
+    "age_h": 4.5
+   },
+   {
+    "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+    "link": "https://arxiv.org/abs/2612.37982",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.37982v1 Announce Type: new Abstract: Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success r",
+    "age_h": 4.5
+   },
+   {
+    "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+    "link": "https://arxiv.org/abs/2612.38007",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this stru",
+    "age_h": 4.5
+   },
+   {
+    "title": "Small Language Models as Autonomous Operational Agents",
+    "link": "https://arxiv.org/abs/2612.38017",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38017v1 Announce Type: new Abstract: Small language models are usually cast as executors inside agentic systems: they call tools, follow procedures, and defer anything hard to a frontier model. We ask whether an 8B model can instead hold the \\emph{planning} role in a production incident-r",
+    "age_h": 4.5
+   },
+   {
+    "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+    "link": "https://arxiv.org/abs/2612.38033",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38033v1 Announce Type: new Abstract: Web agents based on large language models (LLMs) commonly perceive user interfaces (UIs) through Document Object Model (DOM) snapshots, which enable agent task success rates comparable to those achieved with screenshots. Unlike the rendered UI, however",
+    "age_h": 4.5
+   },
+   {
+    "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+    "link": "https://arxiv.org/abs/2612.38043",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38043v1 Announce Type: new Abstract: As AI agents increasingly interact with one another, knowing their social behavior before deployment becomes critical. This matters for safety and security: a model that follows false claims can be manipulated, and one that persuades or deceives well c",
+    "age_h": 4.5
+   },
+   {
+    "title": "Pseudonymized entity resolution with large language models",
+    "link": "https://arxiv.org/abs/2612.38044",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38044v1 Announce Type: new Abstract: Entity resolution identifies the records in a dataset that refer to the same real-world entity. Large language models (LLMs) have shown great promise for this task, matching records accurately without labeled training data. The most accurate models, ho",
+    "age_h": 4.5
+   },
+   {
+    "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+    "link": "https://arxiv.org/abs/2612.38051",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38051v1 Announce Type: new Abstract: Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is a",
+    "age_h": 4.5
+   },
+   {
+    "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+    "link": "https://arxiv.org/abs/2612.38052",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38052v1 Announce Type: new Abstract: Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM) systems have the potential to und",
+    "age_h": 4.5
+   },
+   {
+    "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+    "link": "https://arxiv.org/abs/2612.38062",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38062v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly rely on past experience to guide present decisions, yet critical prior observations can be hard to retrieve and subsequent changes may invalidate earlier conditions. Agent interaction logs offer a natural ",
+    "age_h": 4.5
+   },
+   {
+    "title": "Accumulated Expectations Improve Intelligent Agent Adaptation in Dynamic Environments",
+    "link": "https://arxiv.org/abs/2612.38067",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38067v1 Announce Type: new Abstract: Intelligent agents that adapt to dynamic environments need to (1) verify that the actual effects of their actions are consistent with their expected effects (generated during planning) and (2) change their execution schedules, actions, plans or goals i",
+    "age_h": 4.5
+   },
+   {
+    "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+    "link": "https://arxiv.org/abs/2612.38135",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38135v1 Announce Type: new Abstract: AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI? Our Goldbach is an open community in which anyone can take part with an AI system of their own, a proof checker",
+    "age_h": 4.5
+   },
+   {
+    "title": "Learning Actions from Few Demonstrations: Evidence Sufficiency, Prediction Certification, and Representational Limits",
+    "link": "https://arxiv.org/abs/2612.38138",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38138v1 Announce Type: new Abstract: Learning an action from few demonstrations requires distinguishing what the observations establish from what is assumed by the learner's representation. We present a controlled symbolic framework that retains all evidence-consistent action programs, ce",
+    "age_h": 4.5
+   },
+   {
+    "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+    "link": "https://arxiv.org/abs/2612.38171",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38171v1 Announce Type: new Abstract: An agent can make a mistake and repair it in the same rollout, yet a shared rollout advantage gives both actions identical credit. Compressing the rollout into a skill can also obscure the circumstances that distinguish the two decisions. We introduce ",
+    "age_h": 4.5
+   },
+   {
+    "title": "Capabilities of Gemini 4 in Medicine",
+    "link": "https://arxiv.org/abs/2612.38225",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38225v1 Announce Type: new Abstract: Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and s",
+    "age_h": 4.5
+   },
+   {
+    "title": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows",
+    "link": "https://arxiv.org/abs/2612.38231",
+    "source": "arXiv cs.AI",
+    "cat": "AI 与前沿技术",
+    "weight": 9,
+    "time": "2026-12-24T13:00:00+08:00",
+    "raw": "arXiv:2612.38231v1 Announce Type: new Abstract: Darwin-27B is a closed-source, 27B-parameter model adapted from Qwen3.8-27B through continued pretraining (CPT) and supervised fine-tuning (SFT). It targets scientific knowledge, complex reasoning, and problem solving. We propose pairing it with the ex",
+    "age_h": 4.5
    },
    {
     "title": "Coloring Call Stacks",
@@ -315,8 +813,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-22T22:57:21+08:00",
-    "raw": "34 points · 2 comments",
-    "age_h": 42.1
+    "raw": "37 points · 2 comments",
+    "age_h": 42.5
    },
    {
     "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
@@ -326,7 +824,7 @@
     "weight": 8,
     "time": "2026-12-23T01:20:26+08:00",
     "raw": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-    "age_h": 39.7
+    "age_h": 40.1
    },
    {
     "title": "The PalmPilot was a software wonderland–no app store required",
@@ -335,8 +833,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-23T01:40:08+08:00",
-    "raw": "136 points · 84 comments",
-    "age_h": 39.4
+    "raw": "143 points · 89 comments",
+    "age_h": 39.8
    },
    {
     "title": "New Inkling Interaction Model",
@@ -345,8 +843,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-23T03:03:56+08:00",
-    "raw": "54 points · 7 comments",
-    "age_h": 38.0
+    "raw": "59 points · 8 comments",
+    "age_h": 38.4
    },
    {
     "title": "Live-action Legend of Zelda gets first trailer",
@@ -356,7 +854,7 @@
     "weight": 8,
     "time": "2026-12-23T03:30:18+08:00",
     "raw": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-    "age_h": 37.6
+    "age_h": 38.0
    },
    {
     "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
@@ -366,7 +864,7 @@
     "weight": 8,
     "time": "2026-12-23T03:55:05+08:00",
     "raw": "Accused ShinyHunters hackers face decades in prison if convicted.",
-    "age_h": 37.1
+    "age_h": 37.6
    },
    {
     "title": "An 8-year-old Linux kernel flaw gives attackers root access",
@@ -376,7 +874,7 @@
     "weight": 8,
     "time": "2026-12-23T04:30:45+08:00",
     "raw": "The privilege escalation flaw dates back to December 2018.",
-    "age_h": 36.5
+    "age_h": 37.0
    },
    {
     "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
@@ -386,7 +884,7 @@
     "weight": 8,
     "time": "2026-12-23T04:54:28+08:00",
     "raw": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-    "age_h": 36.1
+    "age_h": 36.6
    },
    {
     "title": "Ugly (But Fast) Dot Product",
@@ -395,8 +893,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-23T05:57:43+08:00",
-    "raw": "27 points · 0 comments",
-    "age_h": 35.1
+    "raw": "34 points · 2 comments",
+    "age_h": 35.5
    },
    {
     "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
@@ -406,7 +904,7 @@
     "weight": 8,
     "time": "2026-12-23T06:30:19+08:00",
     "raw": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-    "age_h": 34.6
+    "age_h": 35.0
    },
    {
     "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
@@ -416,7 +914,7 @@
     "weight": 8,
     "time": "2026-12-23T07:14:44+08:00",
     "raw": "Historically, NASA has moved quickly to address issues with the cooling system.",
-    "age_h": 33.8
+    "age_h": 34.2
    },
    {
     "title": "ChromaType: Syntax Highlighting Baked into the Font",
@@ -425,8 +923,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-23T08:25:44+08:00",
-    "raw": "52 points · 6 comments",
-    "age_h": 32.6
+    "raw": "54 points · 6 comments",
+    "age_h": 33.0
    },
    {
     "title": "红杉、宁德投了一台数字阻力训练器，售价上万元，超九成NBA球队采购 ｜Insight全球",
@@ -436,7 +934,7 @@
     "weight": 8,
     "time": "2026-12-23T11:00:56+08:00",
     "raw": "作者｜黄楠 编辑｜袁斯来 编者按： 当出海越来越成为一家中国公司核心战略时，如何征战全球市场就成为一个极其专业的话题。在全球化的演变中，已有不少中国品牌站立潮头。鉴于此，硬氪特推出「Insight全球」专栏，从品牌成长与变迁，探索中国品牌出海的前沿方向与时代契机，为出海玩家与行业提供思考与启发。 这是我们专栏第67期——Beyond Power长期低调深耕数字阻力训练方向，核心团队来自微软、德州仪器、大疆等大厂，累计获得数亿元融资。它推出鞋盒尺寸的VOLTRA I，依靠自研电控与动力系统实现可编程动态阻力，把专业力量训练能力装进便携机身。产品自2021年登陆北美，率先切入职业体育赛道，已覆盖超",
-    "age_h": 30.0
+    "age_h": 30.5
    },
    {
     "title": "36氪首发丨原上交博导做固态润滑和增材技术，获浙商资本数千万元投资",
@@ -446,7 +944,7 @@
     "weight": 8,
     "time": "2026-12-23T11:09:25+08:00",
     "raw": "图源/企业 本文约 1800 字，建议阅读 4 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，高性能材料研发企业——联镱科技近期已完成新一轮数千万元融资，投资方为浙商资本，资金主要用于扩产能、新产品研发、新兴行业拓展及流动资金补充。此前曾相继获得涌铧投资、三一创投、毅达资本、啟赋资本等多家产业机构和财务机构的支持。 联镱科技成立于2017年，早期以实验室形式运作，2020年创始人尹忠慰从上海交通大学离职后正式转入公司化运营。尹忠慰为原上海交通大学教授、博导，全国滑动轴承专业标准化技术委员会委员，从事多学科交叉研究近20年。 硬氪了解到，联镱科技的核心技术分为两类。其一是“塑体油”，公司称其为全球首",
-    "age_h": 29.9
+    "age_h": 30.3
    },
    {
     "title": "那些在苏客松开始的故事，后来怎么样了？｜Live Notes",
@@ -456,7 +954,17 @@
     "weight": 8,
     "time": "2026-12-23T11:26:15+08:00",
     "raw": "2026苏客松现场 10月底，200位年轻创造者在苏州度过了48小时。从一个想法出发，临时组队、寻找需求、调用AI工具、开发产品，再到最终路演。 48小时里诞生了不少有意思的项目，而比赛结束后，这些项目又走向了哪里？ 12月，我们举办了两场苏客松特别直播，分别聚焦 AI+生活办公和AI+智能制造两个赛道。让7个优质项目重新回到镜头前，展示最新的产品进展，也一起聊了聊比赛之后的思考。 以下是这次直播的内容整理。 文章标题 产品走向市场：从现场原型到商业化尝试 苏客松期间，王朝越团队用48小时做出了一款自然语言开发的多功能口袋硬件「 Reppo」，实现了待办、会议纪要等基础功能。赛后，团队进一步明",
-    "age_h": 29.6
+    "age_h": 30.0
+   },
+   {
+    "title": "Phantom of Heilbronn",
+    "link": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+    "source": "Hacker News",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-23T12:22:38+08:00",
+    "raw": "9 points · 1 comments",
+    "age_h": 29.1
    },
    {
     "title": "36氪AI测评「2026年度AI产品名册」征集启动",
@@ -466,7 +974,7 @@
     "weight": 8,
     "time": "2026-12-23T16:27:26+08:00",
     "raw": "2026年，AI产业正从技术能力的快速突破，迈向产品创新与应用价值的深度验证。 过去一年，随着大模型能力持续提升，AI Agent、AI编程、智能办公等产品加速发展。AI的应用范围不断扩大，从内容生成、信息处理等通用任务，延伸至复杂工作流、企业服务和产业生产环节。 与此同时，AI产品的竞争也日趋激烈。产品能否稳定完成任务、解决实际问题，并形成可持续的用户价值，正在成为衡量其竞争力的重要标准。 在此背景下， 36氪AI测评正式启动「2026年度AI产品名册」公开征集！ 01 聚焦AI产品创新与应用落地 本次征集面向全行业开放，重点关注以下领域的AI产品与解决方案： 通用AI应用： 涵盖AI Ag",
-    "age_h": 24.6
+    "age_h": 25.0
    },
    {
     "title": "面壁智能首届Tech Day：端侧AI开始算商业账",
@@ -476,7 +984,7 @@
     "weight": 8,
     "time": "2026-12-23T18:22:42+08:00",
     "raw": "12月23日，面壁智能与OpenBMB在北京举办首届技术开放日，亮相了原生全双工全模态智能体模型MiniCPM-o 5.5，以及软硬件一体化的端侧智能生产系统AgentCPM，并披露了利用AI自主研发训练框架、优化计算算子和适配芯片的最新进展。 过去几年，大模型行业的竞争主要发生在云端，模型厂商通过扩大参数规模、增加训练算力，不断刷新智能上限。而面壁智能选择了一条不同的技术路线：提高单位参数所承载的智能水平，将云端旗舰模型的能力逐步迁移至手机、电脑、汽车等终端设备。 随着前沿模型在数学、编程和科学研究等领域的能力不断提升，面壁智能开始思考另一个问题：为什么大模型已经具备如此强大的能力，多数人的",
-    "age_h": 22.7
+    "age_h": 23.1
    },
    {
     "title": "在乌兰察布，揭开中国大模型公司的算力版图",
@@ -486,7 +994,7 @@
     "weight": 8,
     "time": "2026-12-23T18:43:12+08:00",
     "raw": "文｜李炤锋 编辑 | 张雨忻 “这几家客户里，最大的是字节。像我们这样的厂商，很多都靠字节养着。” 谈起国内哪家大模型公司对机房的需求最大，一家AI数据中心（AIDC）运营商的相关负责人陈岩（化名）这样说。在乌兰察布，除了字节，大量租用机房的还有阿里、腾讯、快手和小米等互联网大厂。 “保守点说，光这几家就能吃掉乌兰察布算力机房租赁市场的八成以上。”资深业内人士周平（化名）估算。 从北京坐高铁到乌兰察布，只要一个多小时。两地之间的直连光缆，单向时延只有2.1毫秒。公开信息显示，截至2026年上半年，乌兰察布已投入运行的算力中，近四成用于满足来自北京的需求。 2013年，乌兰察布开始大力发展云计算",
-    "age_h": 22.3
+    "age_h": 22.8
    },
    {
     "title": "Ars Technica's top video games of 2026",
@@ -496,7 +1004,7 @@
     "weight": 8,
     "time": "2026-12-23T20:00:48+08:00",
     "raw": "Wait, were there games released this year that weren't GTA VI ?",
-    "age_h": 21.0
+    "age_h": 21.5
    },
    {
     "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
@@ -506,7 +1014,7 @@
     "weight": 8,
     "time": "2026-12-23T20:00:55+08:00",
     "raw": "Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.",
-    "age_h": 21.0
+    "age_h": 21.5
    },
    {
     "title": "海蓝之谜押注临床抗老，雅诗兰黛能否靠高端护肤重回增长？｜最前线",
@@ -516,7 +1024,7 @@
     "weight": 8,
     "time": "2026-12-23T21:36:50+08:00",
     "raw": "36氪获悉，12月10日至13日，海蓝之谜在第二十一届中国医师协会皮肤科医师年会暨全国美容皮肤科学大会（CDA）上，公布了「奇迹夜间抗老」系列的最新临床研究结果。与过去围绕核心成分神奇活性精萃（Miracle Broth）的科研叙事不同，这次品牌将完整产品作为研究对象，直接与热玛吉进行功效对比。 按照品牌公布的数据，经过16周面部测试，奇迹晚霜在改善面部皱纹及松弛方面呈现出与面部热玛吉相当的效果；经过10周眼周测试，奇迹眼霜在改善眼周皱纹、松弛及肤色方面也呈现出类似结果。品牌同时称，产品在部分肤质、纹理和紧致指标上表现更好。 这套研究逻辑背后，是高端护肤品行业日益明显的竞争变化：单纯依靠原料故",
-    "age_h": 19.4
+    "age_h": 19.9
    },
    {
     "title": "Friend’s AI pendant is now $999 per month",
@@ -526,7 +1034,7 @@
     "weight": 8,
     "time": "2026-12-23T22:03:21+08:00",
     "raw": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much m",
-    "age_h": 19.0
+    "age_h": 19.4
    },
    {
     "title": "Slate starts truck production, says deliveries will start in 2026",
@@ -536,7 +1044,7 @@
     "weight": 8,
     "time": "2026-12-23T22:41:35+08:00",
     "raw": "Now it’s time to see how many of those preorders turn into real orders.",
-    "age_h": 18.4
+    "age_h": 18.8
    },
    {
     "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
@@ -546,7 +1054,7 @@
     "weight": 8,
     "time": "2026-12-23T23:00:00+08:00",
     "raw": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive",
-    "age_h": 18.1
+    "age_h": 18.5
    },
    {
     "title": "Claude is refusing to do a ton of math now",
@@ -556,7 +1064,7 @@
     "weight": 8,
     "time": "2026-12-23T23:13:22+08:00",
     "raw": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i",
-    "age_h": 17.8
+    "age_h": 18.3
    },
    {
     "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
@@ -566,7 +1074,7 @@
     "weight": 8,
     "time": "2026-12-23T23:15:42+08:00",
     "raw": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off)",
-    "age_h": 17.8
+    "age_h": 18.2
    },
    {
     "title": "We found the crypto wallets used to funnel hundreds of millions to Trump and his sons",
@@ -576,7 +1084,7 @@
     "weight": 8,
     "time": "2026-12-23T23:30:14+08:00",
     "raw": "Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.",
-    "age_h": 17.6
+    "age_h": 18.0
    },
    {
     "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
@@ -586,7 +1094,7 @@
     "weight": 8,
     "time": "2026-12-23T23:34:47+08:00",
     "raw": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-    "age_h": 17.5
+    "age_h": 17.9
    },
    {
     "title": "2026, shipped",
@@ -596,7 +1104,7 @@
     "weight": 8,
     "time": "2026-12-24T00:00:00+08:00",
     "raw": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October […]",
-    "age_h": 17.1
+    "age_h": 17.5
    },
    {
     "title": "US AI regulations, from principles to (a lack of) actions",
@@ -606,7 +1114,7 @@
     "weight": 8,
     "time": "2026-12-24T00:01:07+08:00",
     "raw": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-    "age_h": 17.0
+    "age_h": 17.5
    },
    {
     "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -616,7 +1124,7 @@
     "weight": 8,
     "time": "2026-12-24T00:07:21+08:00",
     "raw": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e",
-    "age_h": 16.9
+    "age_h": 17.4
    },
    {
     "title": "Beating optimized CUDA with ordinary Rust",
@@ -625,8 +1133,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T00:29:20+08:00",
-    "raw": "358 points · 131 comments",
-    "age_h": 16.6
+    "raw": "360 points · 140 comments",
+    "age_h": 17.0
    },
    {
     "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
@@ -636,7 +1144,7 @@
     "weight": 8,
     "time": "2026-12-24T00:46:55+08:00",
     "raw": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil o",
-    "age_h": 16.3
+    "age_h": 16.7
    },
    {
     "title": "Shellvetica",
@@ -645,8 +1153,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T01:13:48+08:00",
-    "raw": "1101 points · 150 comments",
-    "age_h": 15.8
+    "raw": "1104 points · 151 comments",
+    "age_h": 16.2
    },
    {
     "title": "Roku's home screen is recommending Fox apps following acquisition",
@@ -656,7 +1164,7 @@
     "weight": 8,
     "time": "2026-12-24T01:20:38+08:00",
     "raw": "Users can opt out of recommendations.",
-    "age_h": 15.7
+    "age_h": 16.1
    },
    {
     "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -666,7 +1174,7 @@
     "weight": 8,
     "time": "2026-12-24T01:22:03+08:00",
     "raw": "Feared China crackdown on rare earths could slow chip production globally.",
-    "age_h": 15.7
+    "age_h": 16.1
    },
    {
     "title": "Show HN: Tracking HN sentiment on AI labs and their models",
@@ -675,8 +1183,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T01:46:50+08:00",
-    "raw": "431 points · 195 comments",
-    "age_h": 15.3
+    "raw": "436 points · 196 comments",
+    "age_h": 15.7
    },
    {
     "title": "Hundreds of papers include randomly generated data",
@@ -686,7 +1194,7 @@
     "weight": 8,
     "time": "2026-12-24T01:50:51+08:00",
     "raw": "Only a subset of cases present the random data as genuine, though.",
-    "age_h": 15.2
+    "age_h": 15.6
    },
    {
     "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
@@ -696,7 +1204,7 @@
     "weight": 8,
     "time": "2026-12-24T02:30:32+08:00",
     "raw": "Without good prompts, AI writes too many words too quickly.",
-    "age_h": 14.5
+    "age_h": 15.0
    },
    {
     "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
@@ -706,7 +1214,7 @@
     "weight": 8,
     "time": "2026-12-24T02:47:35+08:00",
     "raw": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30",
-    "age_h": 14.3
+    "age_h": 14.7
    },
    {
     "title": "One of the most intricate planetary missions ever stung by its own complexity",
@@ -716,7 +1224,7 @@
     "weight": 8,
     "time": "2026-12-24T03:00:10+08:00",
     "raw": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-    "age_h": 14.1
+    "age_h": 14.5
    },
    {
     "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -725,8 +1233,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T03:56:25+08:00",
-    "raw": "165 points · 78 comments",
-    "age_h": 13.1
+    "raw": "169 points · 78 comments",
+    "age_h": 13.5
    },
    {
     "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
@@ -735,18 +1243,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T04:02:11+08:00",
-    "raw": "172 points · 43 comments",
-    "age_h": 13.0
-   },
-   {
-    "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-    "link": "https://hexagonmath.org/2612.06298v1",
-    "source": "Hacker News",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T04:45:35+08:00",
-    "raw": "110 points · 19 comments",
-    "age_h": 12.3
+    "raw": "175 points · 43 comments",
+    "age_h": 13.4
    },
    {
     "title": "Paged Out Issue #10 [pdf]",
@@ -755,8 +1253,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T04:57:30+08:00",
-    "raw": "227 points · 17 comments",
-    "age_h": 12.1
+    "raw": "228 points · 17 comments",
+    "age_h": 12.5
    },
    {
     "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
@@ -766,7 +1264,7 @@
     "weight": 8,
     "time": "2026-12-24T05:00:50+08:00",
     "raw": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-    "age_h": 12.0
+    "age_h": 12.5
    },
    {
     "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
@@ -775,8 +1273,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T05:04:41+08:00",
-    "raw": "124 points · 41 comments",
-    "age_h": 12.0
+    "raw": "126 points · 43 comments",
+    "age_h": 12.4
    },
    {
     "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
@@ -786,7 +1284,7 @@
     "weight": 8,
     "time": "2026-12-24T05:09:22+08:00",
     "raw": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliv",
-    "age_h": 11.9
+    "age_h": 12.3
    },
    {
     "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
@@ -795,8 +1293,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T05:18:15+08:00",
-    "raw": "203 points · 110 comments",
-    "age_h": 11.8
+    "raw": "207 points · 114 comments",
+    "age_h": 12.2
    },
    {
     "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
@@ -806,7 +1304,7 @@
     "weight": 8,
     "time": "2026-12-24T05:40:44+08:00",
     "raw": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devic",
-    "age_h": 11.4
+    "age_h": 11.8
    },
    {
     "title": "The Tragedy of WebRTC",
@@ -815,8 +1313,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T06:12:22+08:00",
-    "raw": "123 points · 45 comments",
-    "age_h": 10.8
+    "raw": "126 points · 46 comments",
+    "age_h": 11.3
    },
    {
     "title": "In Memoriam: Clint Eastwood",
@@ -826,7 +1324,7 @@
     "weight": 8,
     "time": "2026-12-24T07:10:59+08:00",
     "raw": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-    "age_h": 9.9
+    "age_h": 10.3
    },
    {
     "title": "36氪研究院 | 2026年中国量子科技产业研究报告",
@@ -836,7 +1334,7 @@
     "weight": 8,
     "time": "2026-12-24T07:38:02+08:00",
     "raw": "当前，新一轮科技革命与产业变革加速演进，量子科技作为具备颠覆性潜力的前沿方向，已成为全球科技竞争的战略制高点，各国纷纷出台专项规划、持续加大资源投入，抢占技术与产业先机。我国将量子科技纳入“十五五”未来产业前瞻布局，并明确提出推动量子科技等产业成为“新的经济增长点”。从产业进展看，量子计算多路线并行攻关，量子通信网络持续落地，量子精密测量产品加速小型化迭代，产业链配套与自主替代稳步推进；国内量子科技正逐步走出实验室单点指标比拼的阶段，向工程化迭代、场景验证与商业化探索过渡。与此同时，赛道成熟度分化明显，技术路线尚未收敛，供应链自主、标准互通、商业化落地等多重挑战并存。 在此背景下，36氪研究院",
-    "age_h": 9.4
+    "age_h": 9.8
    },
    {
     "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
@@ -845,8 +1343,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T07:51:07+08:00",
-    "raw": "316 points · 114 comments",
-    "age_h": 9.2
+    "raw": "326 points · 116 comments",
+    "age_h": 9.6
    },
    {
     "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
@@ -855,8 +1353,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T07:53:32+08:00",
-    "raw": "444 points · 229 comments",
-    "age_h": 9.2
+    "raw": "453 points · 231 comments",
+    "age_h": 9.6
    },
    {
     "title": "8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页",
@@ -866,7 +1364,7 @@
     "weight": 8,
     "time": "2026-12-24T08:08:37+08:00",
     "raw": "今日热点导览 OpenAI强制推理研究安全审批，三个月暂停输出41次 12月DDR5现货价格，下跌16% 蔚来公司与宁德时代全面深化战略合作 英伟达2026年AI投资700亿美元，分析师称2027年或踩刹车 燕麦奶网红品牌Oatly 2亿元出售中国业务 TOP3大新闻 黄仁勋着手规划英伟达接班人，正将接班人规划写出文件 英伟达CEO黄仁勋近日接受《No PriorsPod》播客专访，在12月22日的特别节目中，黄仁勋与主持人莎拉·郭与加文·贝克围绕重返英伟达、公司未来发展等话题展开演讲。黄仁勋这次谈到了英伟达的接班人计划。他称这项计划的核心并不是提前选出新一任CEO，而是为董事会创造条件，使其",
-    "age_h": 8.9
+    "age_h": 9.3
    },
    {
     "title": "Warn HN: Vultr server down for 3 days, support unreachable",
@@ -875,8 +1373,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T09:38:28+08:00",
-    "raw": "145 points · 67 comments",
-    "age_h": 7.4
+    "raw": "147 points · 74 comments",
+    "age_h": 7.8
    },
    {
     "title": "最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档",
@@ -886,17 +1384,7 @@
     "weight": 8,
     "time": "2026-12-24T13:10:11+08:00",
     "raw": "12月22日，以“文化遗产中的智绘守望”为主题的哈尼梯田三维数字化建档暨无人机遗产保护成果展在元阳哈尼梯田开展。 当天，大疆高精度测绘无人机 Matrice 4E 在哈尼梯田田埂间起飞，几十分钟内便精准采集到多依树等遗产区的田埂、道路、水沟及村落等地表细节，以毫米级分辨率为哈尼梯田构筑“数字档案”，并将高精度哈尼梯田三维数字化模型无偿赠予元阳县政府。 大疆无人机在哈尼梯田上空采集数据 本次交付的三维模型数据总量达270GB，综合运用大疆 Matrice 4E、Matrice 400 无人机及禅思 L3 激光雷达等设备和技术。通过低空航测、贴近摄影测量与三维重建，复杂地形中的细部信息得以高效采集",
-    "age_h": 3.9
-   },
-   {
-    "title": "Did OpenAI just ban Codex from composing music through code?",
-    "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-    "source": "Hacker News",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T13:23:39+08:00",
-    "raw": "90 points · 37 comments",
-    "age_h": 3.7
+    "age_h": 4.3
    },
    {
     "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
@@ -905,8 +1393,8 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T14:01:58+08:00",
-    "raw": "233 points · 77 comments",
-    "age_h": 3.0
+    "raw": "267 points · 90 comments",
+    "age_h": 3.4
    },
    {
     "title": "Derek Lowe: A Clinical Trial Nightmare",
@@ -915,148 +1403,28 @@
     "cat": "AI 与前沿技术",
     "weight": 8,
     "time": "2026-12-24T15:18:00+08:00",
-    "raw": "16 points · 3 comments",
-    "age_h": 1.8
+    "raw": "21 points · 5 comments",
+    "age_h": 2.2
    },
    {
-    "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
-    "link": "https://martinfowler.com/fragments/2026-12-21.html",
+    "title": "Samsung moves SmartThings API access behind paywall",
+    "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
     "source": "Hacker News",
     "cat": "AI 与前沿技术",
     "weight": 8,
-    "time": "2026-12-24T15:52:25+08:00",
-    "raw": "33 points · 14 comments",
-    "age_h": 1.2
+    "time": "2026-12-24T16:12:25+08:00",
+    "raw": "3 points · 3 comments",
+    "age_h": 1.3
    },
    {
-    "title": "中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
-    "link": "https://36kr.com/newsflashes/4125956832629513?f=rss",
-    "source": "36氪",
+    "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+    "link": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+    "source": "Hacker News",
     "cat": "AI 与前沿技术",
     "weight": 8,
-    "time": "2026-12-24T16:20:19+08:00",
-    "raw": "今天下午，中国贸促会就美国国会审议通过《2026年出口管制现代化法案》作出回应。美国国会近日审议通过《2026年出口管制现代化法案》，该法案将经贸科技问题政治化、工具化，是美方推行单边主义和保护主义的又一例证。中国工商界对此坚决反对。中国工商界敦促美方立即停止“长臂管辖”错误做法，尊重市场经济规律，遵守国际经贸规则，为中美经贸合作创造良好环境。我们呼吁中美工商界加强沟通协作，共同反对单边限制措施，共同维护公平竞争和开放合作，共同保障全球产业链供应链稳定畅通。（央视新闻）",
-    "age_h": 0.7
-   },
-   {
-    "title": "金融法草案拟提请三审，进一步加强金融消费者、投资者保护",
-    "link": "https://36kr.com/newsflashes/4125958231102211?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:21:45+08:00",
-    "raw": "金融法草案拟进一步加强金融消费者、投资者保护。2026年12月24日，全国人大常委会法制工作委员会举行记者会，发言人施春风介绍立法工作有关情况并回答记者提问。十四届全国人大常委会第七十七次委员长会议决定，十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行。其中，金融法草案拟提请三次审议。施春风介绍，2026年11月，常委会第二十五次会议对金融法草案进行了二次审议。根据各方面意见，草案拟作以下主要修改：一是进一步加强金融消费者、投资者保护；二是进一步明确金融监管要求；三是充实关于金融发展的规定。（澎湃）",
-    "age_h": 0.7
-   },
-   {
-    "title": "高盛斥资约4.49亿美元收购韩国导航服务商Tmap Mobility81.5%股权，押注AI智能出行市场",
-    "link": "https://36kr.com/newsflashes/4125925358506497?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:22:06+08:00",
-    "raw": "高盛集团同意收购韩国领先导航服务提供商Tmap Mobility Co.的控股权，交易金额约为6000亿韩元（约合4.49亿美元），押注人工智能驱动的智能出行服务市场增长。（财联社）",
-    "age_h": 0.7
-   },
-   {
-    "title": "商务部：2027年将加快智能产品推广应用，全链条扩大汽车消费",
-    "link": "https://36kr.com/newsflashes/4125962287911683?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:26:04+08:00",
-    "raw": "商务部举行例行新闻发布会。商务部新闻发言人黄玲介绍了明年扩内需的相关举措。黄玲表示，商品消费方面，我们将加快智能产品推广应用，全链条扩大汽车消费，大力发展入境消费，实施零售业创新提升工程，推动商品消费持续扩容升级。服务消费方面，我们将深入实施服务消费提质惠民行动，推进新业态新模式新场景试点，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点，更好满足不同群体的消费需求。（澎湃）",
-    "age_h": 0.6
-   },
-   {
-    "title": "我国牵头研制的全球首个可再生能源并网路线图国际标准成功发布",
-    "link": "https://36kr.com/newsflashes/4125949614461447?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:27:53+08:00",
-    "raw": "今天了解到，国际电工委员会（IEC）近日正式发布由我国牵头研制的《可再生能源并网路线图》国际标准，该国际标准由我国牵头，德国、美国、日本、丹麦、澳大利亚等多国共同参与。作为全球新能源并网领域的统领性技术路线文件，该国际标准立足全球电力系统向绿色低碳转型的现实背景，系统梳理新能源并网面临的系统安全、仿真建模、检测评估、跨领域融合等技术挑战，识别现有国际标准的短板与空白，明确未来3年至5年标准化重点方向和推进计划，为全球各国开展新能源并网标准研制提供重要技术参考。（央视新闻）",
-    "age_h": 0.6
-   },
-   {
-    "title": "易点天下：发行H股获中国证监会备案",
-    "link": "https://36kr.com/newsflashes/4125950533587457?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:33:47+08:00",
-    "raw": "36氪获悉，易点天下公告，公司正在进行申请境外发行股份（H股）并在香港联交所主板挂牌上市的相关工作。公司于近日收到中国证监会出具的《关于易点天下网络科技股份有限公司境外发行上市备案通知书》（国合函〔2026〕2996号），公司拟发行不超过7912.08万股境外上市普通股并在香港联合交易所上市。",
-    "age_h": 0.5
-   },
-   {
-    "title": "聚焦数字经济、人工智能等领域，新职业征集启动",
-    "link": "https://36kr.com/newsflashes/4125959841714953?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:34:15+08:00",
-    "raw": "据人社部，2027年度新职业征集工作今天启动，面向社会各级各类法人单位和个人开放申报，征集持续到2027年1月21日。新职业征集聚焦数字经济、绿色低碳、先进制造、现代服务、康养托育，特别是人工智能等领域。申报的新职业，须是《中华人民共和国职业分类大典（2022年版）》及人力资源社会保障部已发布新职业中尚未收录、已有一定规模从业人员，并具有相对独立成熟的专业和技能要求的职业；也包括虽已收录、但职业活动内涵已发生较大变化的职业。对大典中已收录的职业，还可以申报在相应职业下增设新工种，或对现有职业、工种信息提出调整、优化、归并、整合、变更等建议。（央视新闻）",
-    "age_h": 0.5
-   },
-   {
-    "title": "兆易创新：实控人朱一明完成增持计划，累计增持金额约10.11亿元",
-    "link": "https://36kr.com/newsflashes/4125972644762372?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:36:25+08:00",
-    "raw": "36氪获悉，兆易创新公告，公司控股股东、实际控制人朱一明于2026年12月14日至12月24日期间，通过集中竞价交易方式累计增持公司股份456.48万股，占公司总股本的0.65%，累计增持金额约10.11亿元，本次增持计划已实施完毕。增持完成后，朱一明与其一致行动人香港赢富得有限公司合计持有公司股份5226.56万股，占公司总股本的7.42%。",
-    "age_h": 0.4
-   },
-   {
-    "title": "香港金管局要求节假日期间银行配备充足人手，以应对网络安全风险",
-    "link": "https://36kr.com/newsflashes/4125951166501384?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:37:27+08:00",
-    "raw": "香港金管局近日发布指引，要求各银行董事会及管理层确保节假日期间配备充足人手，以应对日益严峻的AI带来的网络风险，及假日期间可能涌现的针对性诈骗活动。（财联社）",
-    "age_h": 0.4
-   },
-   {
-    "title": "格尔软件：将数据安全管理平台项目延期至2028年12月",
-    "link": "https://36kr.com/newsflashes/4125960738001408?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:45:11+08:00",
-    "raw": "36氪获悉，格尔软件公告，公司于2026年12月24日召开第九届董事会第九次会议及第九届董事会审计委员会第七次会议，审议通过了《关于募集资金投资项目延期的议案》，同意公司在募集资金投资项目（简称“募投项目”）实施主体、募集资金投资用途及投资规模不发生变化的情况下，将“数据安全管理平台研发与业务拓展项目”达到预定可使用状态的时间延长至2028年12月。延期原因为“人工智能技术与产业快速发展、数据安全保护对象及防护边界拓展、客户安全需求变化”等。",
-    "age_h": 0.3
-   },
-   {
-    "title": "万华化学：烟台产业园乙烯二期装置复产",
-    "link": "https://36kr.com/newsflashes/4125961347896064?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:49:48+08:00",
-    "raw": "36氪获悉，万华化学公告，公司烟台产业园120万吨/年乙烯二期装置停产检修结束，恢复正常生产。",
-    "age_h": 0.2
-   },
-   {
-    "title": "腾讯确认优图实验室将进行组织调整",
-    "link": "https://36kr.com/newsflashes/4125986384417282?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:50:23+08:00",
-    "raw": "针对网传“腾讯撤销优图实验室”一事，腾讯方面回应称，大模型技术快速发展，对AI研发效率和业务经营也提出了新的要求，优图实验室将进行组织调整，相关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。公开资料显示，腾讯优图实验室成立于2012年，早期主要聚焦计算机视觉领域，后期研究方向逐步拓展至多模态大模型和智能体。（蓝鲸新闻）",
-    "age_h": 0.2
-   },
-   {
-    "title": "英美资源集团延长智利洛斯布龙塞斯铜矿停产期，两名高管因环境污染面临刑事指控",
-    "link": "https://36kr.com/newsflashes/4125966586286851?f=rss",
-    "source": "36氪",
-    "cat": "AI 与前沿技术",
-    "weight": 8,
-    "time": "2026-12-24T16:54:07+08:00",
-    "raw": "英美资源集团12月24日发布声明称，将智利洛斯布龙塞斯铜矿的停产状态自12月24日起再延长15个工作日，公司将适时评估此次停产对铜产量及成本的影响。此前，该矿阴极铜厂再次向附近河流排放物质。该公司上周末表示，当地创纪录降雪及融雪产生的大量水流导致矿区近期多次发生排放事件，公司已增派技术人员和专业资源控制排放、减轻对河流水质的影响。据新华社，洛斯布龙塞斯铜矿总经理和环境事务经理本月22日被指控犯有环境方面的罪行和故意提交不完整信息罪。若罪名成立，他们均面临最高13年监禁的刑罚。（界面）",
-    "age_h": 0.2
+    "time": "2026-12-24T16:26:30+08:00",
+    "raw": "11 points · 0 comments",
+    "age_h": 1.0
    },
    {
     "title": "美国柴油价格自7月以来首次跌破每加仑5美元",
@@ -1066,7 +1434,7 @@
     "weight": 8,
     "time": "2026-12-24T16:57:18+08:00",
     "raw": "美国汽车协会（AAA）数据显示，截至当地时间12月24日，全美柴油平均零售价格降至每加仑4.99美元，自7月以来首次跌破每加仑5美元。（界面）",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "2026年美股回购规模创新高，标普500成分股回购总额有望达1.2万亿美元",
@@ -1076,77 +1444,137 @@
     "weight": 8,
     "time": "2026-12-24T16:58:30+08:00",
     "raw": "2026年美国企业股票回购规模创下新高，芯片厂商与工程企业将AI业务带来的收益投入自家股票回购。 德意志银行数据显示，标普500成分股2026年股票回购总额有望达到1.2万亿美元，远超2025年的历史纪录；预计2027年这一数字将进一步攀升至近1.4万亿美元。 此前部分分析师曾预期，大型科技企业的回购力度会减弱——这些巨头曾是回购主力，为了支撑巨额AI资本开支，转而选择增发股票、发行债券来募资。 但德意志银行表示，承接AI资本开支的产业链企业补上了这部分缺口。（新浪财经）",
+    "age_h": 0.5
+   },
+   {
+    "title": "普源精电：签订约4874万元SPQ数字化阵列测控系统合同",
+    "link": "https://36kr.com/newsflashes/4125978205000453?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:02:54+08:00",
+    "raw": "36氪获悉，普源精电公告，公司通过代理商以公开招投标形式与Q客户签署SPQ数字化阵列测控系统解决方案类合同，合计金额约4874.40万元（含税）。截至2026年第三季度末，该产品相关合同累计确认收入5336.09万元，同比增长58.80%。本次交易预计不会对本年度经营业绩产生重大影响，但若合同顺利履约将对后续年度业绩带来积极影响。",
+    "age_h": 0.4
+   },
+   {
+    "title": "金融监管总局、最高法联合发布金融领域纠纷多元化解典型案例",
+    "link": "https://36kr.com/newsflashes/4126001778987778?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:06:03+08:00",
+    "raw": "36氪获悉，据最高人民法院消息，近年来，金融监管总局联合最高人民法院，坚持在金融领域把非诉讼纠纷解决机制挺在前面，持续深化“总对总”多元解纷机制，推动金融纠纷行业调解积极融入社会矛盾纠纷预防化解网络，切实维护金融消费者合法权益。为持续发挥好典型案例的示范引领作用，两部门围绕金融行业热点难点问题，共同遴选出一批金融纠纷多元化解典型案例，现面向社会公开发布。本期案例体现出如下特点：一是多元解纷机制效能不断彰显。二是行业调解专业优势进一步显现。三是“以调促宣”推动源头化解纠纷。四是创新成果赋能调解工作成效明显。五是“以调促治”促推金融纠纷源头治理水平持续提升。",
+    "age_h": 0.4
+   },
+   {
+    "title": "追觅回应重返CES：将不设独立展台，安排团队赴现场与合作伙伴开展商务交流及业务对接",
+    "link": "https://36kr.com/newsflashes/4126002379674115?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:06:39+08:00",
+    "raw": "今日有消息称，追觅将重返CES 2027。追觅科技回应称，今年CES期间，追觅将不设独立展台，而是安排团队赴现场，与全球合作伙伴开展商务交流及业务对接。现阶段，我们更希望将有限的资源投入到产品、经营和客户服务中，以更加务实的方式推进全球业务。（第一财经）",
+    "age_h": 0.4
+   },
+   {
+    "title": "美国新房销量降至四年来最低",
+    "link": "https://36kr.com/newsflashes/4125992448152064?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:08:26+08:00",
+    "raw": "美国人口普查局12月23日公布的数据显示，11月美国新房销售明显下滑，降至四年多来最低水平，高企的房贷利率正持续压制购房需求。数据显示，11月美国新建独栋住宅销售数量按年率计算为56.2万套，环比下降11.1%，同比下降25.8%，为2022年9月以来最低值，显著低于经济学家预期。此外，10月数据也由此前公布的70.1万套下修至63.2万套。房贷利率成为新房销售的主要制约因素。美国30年期固定抵押贷款平均利率虽然已从10月中旬的7.40%回落，但仍比2月底高出115个基点以上。（央视财经）",
+    "age_h": 0.3
+   },
+   {
+    "title": "中国神华：博州项目2号机组通过168小时试运行",
+    "link": "https://36kr.com/newsflashes/4126005030507266?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:09:21+08:00",
+    "raw": "36氪获悉，中国神华公告，公司间接全资子公司国能博州新能源所属博州2×660MW煤电项目2号机组通过168小时试运行并投入商业运营，至此该项目2台660兆瓦超超临界直接空冷热电联产机组全部建成投运。试运期间机组运行平稳，环保指标优秀，实现大气污染物超低排放及生产废水零排放。项目投运后预计每年可提供约60亿千瓦时电能，满足不少于1400万平方米城市集中供热需求及具备200吨/台/小时工业供汽能力。",
+    "age_h": 0.3
+   },
+   {
+    "title": "泰国证交所：Uptick Rule实施后卖空比例明显下降",
+    "link": "https://36kr.com/newsflashes/4125994838217223?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:15:51+08:00",
+    "raw": "泰国证券交易所副总经理Rongrak Panapuwutikul表示，在全球科技股及人工智能相关股票遭遇抛售、市场波动加剧期间，泰国市场卖空交易占比从2026年11月2日至13日的平均3.47%，升至11月16日至27日的12.90%。因此，交易所自11月30日起对所有证券临时实施更严格的Uptick Rule。该规则实施首日，卖空交易占比便降至4.10%，此后一直维持在10%以下。交易所随后决定将该措施延长至2027年6月30日，作为预防性监管措施。不过，交易所强调，交易规则本身并不决定股指走势。股市表现主要取决于基本面及国际因素，包括油价、债券收益率和国际资金流动等。（财联社）",
+    "age_h": 0.2
+   },
+   {
+    "title": "汇金股份：控股股东拟无偿赠与8000万元现金",
+    "link": "https://36kr.com/newsflashes/4125995513303553?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:17:31+08:00",
+    "raw": "36氪获悉，汇金股份公告，公司控股股东邯郸建投拟向公司无偿赠与现金8000万元，本次赠与为不附加任何条件、不可变更、不可撤销的赠与行为，公司无需支付任何对价。此次交易构成关联交易，不构成重大资产重组，无需提交股东会审议。公司表示，受赠资金将用于改善资产负债结构，补充营运资金，提升持续经营能力。",
+    "age_h": 0.2
+   },
+   {
+    "title": "国务院国资委：2027年央企要奋力实现“两增一控三提升”总体工作目标",
+    "link": "https://36kr.com/newsflashes/4126013940765441?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:18:25+08:00",
+    "raw": "12月23日至24日，中央企业负责人会议在京举行。国务院国资委党委书记、主任程福波表示，2027年，中央企业的总体工作目标是“两增一控三提升”。“两增”是中央企业增加值、经营效益实现平稳增长；“一控”是严控各类经营风险，守牢不发生重大风险底线；“三提升”是努力实现发展质量、改革效能和党建质效的提升。（证券时报）",
+    "age_h": 0.2
+   },
+   {
+    "title": "国务院国资委：2027年要实现新一轮国资国企改革任务完成过半",
+    "link": "https://36kr.com/newsflashes/4126014789964296?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:19:17+08:00",
+    "raw": "12月23日至24日，中央企业负责人会议在京举行。国务院国资委党委书记、主任程福波表示，2027年，中央企业要锚定“五个价值”，着力推动营业收现率、净资产收益率、研发投入强度等指标持续优化，资产负债率保持在稳健合理水平，科技创新和产业创新的引领作用更好发挥，品牌竞争力不断增强，企业发展的内在质量、科技含量、价值增量进一步提高。要着力推动国有经济布局优化和结构调整取得积极进展，中国特色现代企业制度持续完善，国资监管的穿透力和有效性不断增强。2027年是《关于进一步深化国资国企改革的方案（2026—2029年）》实施的第二年。程福波表示，新一轮改革方案明确的改革任务要实现“时间过半、任务过半”。（",
+    "age_h": 0.2
+   },
+   {
+    "title": "恒基达鑫：控股子公司武汉二期项目进入试生产阶段",
+    "link": "https://36kr.com/newsflashes/4126003432657672?f=rss",
+    "source": "36氪",
+    "cat": "AI 与前沿技术",
+    "weight": 8,
+    "time": "2026-12-24T17:20:45+08:00",
+    "raw": "36氪获悉，恒基达鑫公告，公司控股子公司武汉恒基达鑫投资建设的危化品仓储武汉二期项目已完成工程建设、设备安装及联动调试，经专家组评审具备试生产条件，同意启动试生产。该项目仓库面积2.4万平方米，配套危化品堆场0.75万平方米，计划试生产约6个月至2027年6月。项目投产后将丰富公司电子化学品等危化品仓储品类，增强华中地区服务能力。2026年度预计不形成规模化收入，对公司业绩无重大影响。",
     "age_h": 0.1
    },
    {
-    "title": "今年我国以旧换新带动相关商品销售超 2.4 万亿元、惠及超 3 亿人次，明年将优化消费品以旧换新实施机制",
-    "link": "https://www.ithome.com/1/046/916.htm",
-    "source": "IT之家",
+    "title": "国务院国资委2027年将制定央企履行战略使命评价管理办法",
+    "link": "https://36kr.com/newsflashes/4126016735859207?f=rss",
+    "source": "36氪",
     "cat": "AI 与前沿技术",
-    "weight": 7,
-    "time": "2026-12-24T15:15:39+08:00",
-    "raw": "IT之家 12 月 24 日消息，商务部新闻发言人黄玲今日在例行新闻发布会上表示，2026 年消费品以旧换新政策扎实有序推进，持续发挥扩大消费、促进转型、改善民生等作用。 截至 12 月 22 日，全国消费品以旧换新累计带动相关商品销售额超过 2.4 万亿元，惠及超过 3 亿人次。 黄玲还表示，商务部 2027 年将会同相关部门进一步优化消费品以旧换新实施机制，更好发挥政策效能。 商务部表示，2026 年消费品以旧换新政策更加突出智能化导向，顺应居民消费升级需求，推动智能穿戴、智能机器人等智能产品加速普及。同时，政策持续促进消费绿色转型，支持资源高效循环利用和绿色低碳发展。 据央视财经报道，2",
-    "age_h": 1.8
+    "weight": 8,
+    "time": "2026-12-24T17:21:16+08:00",
+    "raw": "12月23日至24日，中央企业负责人会议在京举行。从会上获悉，2027年，国务院国资委将完善考核机制，制定中央企业履行战略使命评价管理办法，建立战略使命清单，科学、客观、全面评价企业的实际贡献。（证券时报）",
+    "age_h": 0.1
    },
    {
-    "title": "NASA MoonFall 月球无人机进展：2028 年底前赴月球南极侦察，将飞越宇航员与巡视器无法抵达地形",
-    "link": "https://www.ithome.com/1/046/918.htm",
-    "source": "IT之家",
+    "title": "国科微：拟2.5亿元-5亿元回购股份用于注销",
+    "link": "https://36kr.com/newsflashes/4126019666891272?f=rss",
+    "source": "36氪",
     "cat": "AI 与前沿技术",
-    "weight": 7,
-    "time": "2026-12-24T15:16:43+08:00",
-    "raw": "IT之家 12 月 24 日消息，NASA 喷气推进实验室（JPL，位于美国加利福尼亚州帕萨迪纳）12 月 23 日公布 MoonFall 月球无人机任务最新进展。该任务面向月球南极区域，隶属 Moon Base（月球基地）一期，计划 2028 年底前向月球南极发射 3 架推进式无人机，另有 1 架留作地面备用。 据官方公布信息，MoonFall 任务于 2026 年 3 月由 NASA 正式公布，JPL 约 140 名工程师与技术人员参与方案细化、原型制造与系统测试，目前正借助一架商用无人机开展飞行软件实测；首架任务无人机预计约一年后完工，随后进入环境测试阶段。 IT之家附无人机主要参数如下",
-    "age_h": 1.8
+    "weight": 8,
+    "time": "2026-12-24T17:24:15+08:00",
+    "raw": "36氪获悉，国科微公告，公司拟以自有及自筹资金通过集中竞价方式回购A股股份，回购资金总额不低于2.5亿元且不超过5亿元，回购价格不超过187元/股，预计回购股份数量约133.69万股至267.38万股，占公司总股本的0.62%至1.23%，回购股份将用于注销并减少注册资本，回购实施期限自股东会审议通过方案之日起不超过12个月。截至公告披露日，公司董监高、控股股东及实控人等主体暂无未来6个月内的减持计划。",
+    "age_h": 0.1
    },
    {
-    "title": "美国东北大学研究：若游戏厂商用 AI 偷懒省钱，大多数玩家看得出也不买账",
-    "link": "https://www.ithome.com/1/046/935.htm",
-    "source": "IT之家",
+    "title": "上交所：进一步优化不动产投资信托基金发行交易机制有关事项",
+    "link": "https://36kr.com/newsflashes/4126022327554562?f=rss",
+    "source": "36氪",
     "cat": "AI 与前沿技术",
-    "weight": 7,
-    "time": "2026-12-24T15:21:51+08:00",
-    "raw": "IT之家 12 月 24 日消息，据外媒 GamesRadar+ 今天（24 日）上午报道，美国东北大学进行了一项学术研究，对 Steam 平台上的 508192 条英文评测展开定性分析，并从中选取 600 条进行主题分析。结果发现，如果开发者使用 AI 生成内容是 为了节省开发成本，而非满足玩家需求 ，大多数受调查玩家都能很快看出来，并对此心生反感。 研究人员玛赫萨 · 巴扎兹和塞思 · 库珀考察了 Steam 平台上游戏采用生成式 AI 的情况，选取另一种经过数十年发展、成功融入游戏的生成技术作为参照 —— 程序化内容生成（PCG）。 研究人员对比了玩家对 AI 的态度，以及对大量采用程序",
-    "age_h": 1.7
-   },
-   {
-    "title": "曝 OpenAI 奥尔特曼砸 3000 万美元打造“末日豪华庇护所”",
-    "link": "https://www.ithome.com/1/046/936.htm",
-    "source": "IT之家",
-    "cat": "AI 与前沿技术",
-    "weight": 7,
-    "time": "2026-12-24T15:27:44+08:00",
-    "raw": "IT之家 12 月 24 日消息，《加州邮报》于 12 月 21 日发布博文，报道称 OpenAI 首席执行官萨姆 · 奥尔特曼（Sam Altman）被曝已斥资至少 3,000 万美元 （IT之家注：现汇率约合 2.01 亿元人民币） ，购买、翻新并加固其位于纳帕谷的庄园，其中包括疑似防辐射掩体的“末日庇护所”。 该庄园位于葡萄酒之乡绿谷牧场（Green Valley Ranch），奥尔特曼于 2020 年年底以 1,570 万美元 （现汇率约合 1.05 亿元人民币） 购入。据房产信息，庄园原有 5 栋住宅、14 间卧室，还有葡萄园、牛牧场、湖泊和百年橡树等。 纳帕县建筑许可证显示，自 2",
-    "age_h": 1.6
-   },
-   {
-    "title": "OpenAI 计划开设自营体验空间，展示、销售神秘硬件设备",
-    "link": "https://www.ithome.com/1/046/937.htm",
-    "source": "IT之家",
-    "cat": "AI 与前沿技术",
-    "weight": 7,
-    "time": "2026-12-24T15:28:57+08:00",
-    "raw": "IT之家 12 月 24 日消息，据《财富》杂志昨天报道，OpenAI 已在谋划其首款硬件设备的销售渠道，让消费者能够在这款产品上市后，前往最适合的场所上手体验。 据 OpenAI 近期发布的招聘信息，OpenAI 除了通过第三方经销商销售设备，还计划开设自营零售体验空间，让消费者能够上手体验、购买硬件产品， 并自行控制商品的陈列展示体验 ， 清晰传达产品设计理念 。 零售策略是这款产品上市计划的重要部分，甚至可能决定这款新型设备的成败。该产品预计于 2027 年推出，由苹果前设计主管乔纳森 · 艾维（IT之家注：Jony Ive）领衔的团队负责设计。 结合此前传闻，OpenAI 的这款设备可",
-    "age_h": 1.6
-   },
-   {
-    "title": "消息称某厂 Turbo 新机搭载同档唯一 2K 超大屏、价格或上探 4K 档，预计为小米 REDMI Turbo 6 系列",
-    "link": "https://www.ithome.com/1/046/938.htm",
-    "source": "IT之家",
-    "cat": "AI 与前沿技术",
-    "weight": 7,
-    "time": "2026-12-24T15:32:46+08:00",
-    "raw": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日爆料，某厂 Turbo 新机搭载同档唯一 2K 超大屏，内置超万级大电池 + 百瓦快充，后置 2 亿大底主摄，拥有旗舰性能。 该博主补充道：“新机卡在了新一波涨价潮中，成本感觉压不住， 价位段大概率会上探 4K 档 ，冲高预警”。 结合该博主此前的爆料习惯，预计新机为小米 REDMI Turbo 6 系列。 此前爆料显示，某子系 7 英寸新机搭载 7 英寸 2K 超高刷大屏 ，搭载“天玑 9 次次旗舰芯增强版”处理器，内置百瓦万级大电池，支持 3D 超声波指纹、金属中框、满级防水，工程机提供 8GB/12GB/16GB 版本，顶配为 1",
-    "age_h": 1.5
-   },
-   {
-    "title": "瓦尔基里 VK M7 PRO 鼠标上架：机械微动-TMR 传感器双触发，26 日首发价 389 元",
-    "link": "https://www.ithome.com/1/046/939.htm",
-    "source": "IT之家",
-    "cat": "AI 与前沿技术",
-    "weight": 7,
-    "time": "2026-12-24T15:35:26+08:00",
-    "raw": "IT之家 12 月 24 日消息，瓦尔基里 (Valkyrie) 现已在电商平台上架 VK M7 PRO 鼠标。这一款式的 主按键支持环诺单刀双掷 (SPDT) 机械微动 、 隧道磁阻 (TMR) 传感器两种触发方式 ，其中后者支持 10 档行程可调。 VK M7 PRO 采用复合碳纤维材质，模具两侧收腰，中部平缓饱满， 面向抓握与趴握姿势 ；三维 125×64.5×42 (mm)， 质量 60±3g 。 其 基于 Nordic nRF54L 主控 、 原相 PAW3955 光学传感器 ，配套 TTC 金轮 2M 滚轮编码器，搭载 300mAh 可替换电池模块（办公预设下单体续航 170hr）",
-    "age_h": 1.5
+    "weight": 8,
+    "time": "2026-12-24T17:26:57+08:00",
+    "raw": "36氪获悉，上交所发布关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知，鼓励认可REITs长期投资价值、秉持长期投资理念的投资者参与网下询价。基金管理人、财务顾问可以通过分类配售等方式，与网下投资者约定差异化的锁定份额比例及期限，鼓励长期投资。研究探索高低价剔除机制，引导投资者重视研究、独立审慎报价，促进市场化合理定价。",
+    "age_h": 0.0
    },
    {
     "title": "华为 nova 17 View 现身官网：红黑白三色，提供 12GB+512GB 版本可选",
@@ -1156,7 +1584,7 @@
     "weight": 7,
     "time": "2026-12-24T15:35:48+08:00",
     "raw": "IT之家 12 月 24 日消息，华为 nova 17 View 已于今日 12:08 开启预订。这也是华为旗下第三款阔直板手机。 IT之家注意到，目前这款新机已现身官网，披露了部分配置信息。页面显示，其将提供红、黑、白三色。其中，白色命名为零度白（其他配色暂不可选择）。 nova 17 View 还会提供 12GB+512GB 版本 （其他规格暂未显示）。 华为 nova 17 View 官图如下： 消息称华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 9015S 处理器 ，并有望采用三摄 + 长焦方",
-    "age_h": 1.5
+    "age_h": 1.9
    },
    {
     "title": "Anthropic 为 Claude Code 加入跨项目通信支持，用户不用再当 AI 的“传话筒”",
@@ -1166,7 +1594,7 @@
     "weight": 7,
     "time": "2026-12-24T15:39:24+08:00",
     "raw": "IT之家 12 月 24 日消息，Anthropic 今日宣布 Claude Code 新增跨项目通信功能，用户现在可以让不同 Projects（项目）中的 Claude 直接互相发送消息，查询信息、传递决策或交接任务，无需再手动切换项目、复制粘贴内容，当 AI 的“传话筒”。 根据 Claude Code 官方更新日志，Projects 现已支持项目间互发消息，该功能目前处于 Beta 测试阶段，覆盖 Claude 和 Claude Code，面向 Pro、Max 和 Ultra 订阅用户开放。 在 Claude Code 中，不同项目拥有各自独立的上下文。当用户同时推进多个项目时，如果其中",
-    "age_h": 1.4
+    "age_h": 1.8
    },
    {
     "title": "键盘鼠标“失宠”？AI 巨头集体押注语音交互",
@@ -1176,7 +1604,7 @@
     "weight": 7,
     "time": "2026-12-24T15:42:05+08:00",
     "raw": "IT之家 12 月 24 日消息，CNBC 昨日（12 月 23 日）发布博文， 报道称用了几十年的键盘和鼠标，正面临 AI 语音交互的挑战。 OpenAI、Anthropic 和 Meta 等主流公司接连发布支持语音操作的 AI 产品和服务，希望抢占新兴的语音 AI 市场。 OpenAI 上周推出的 Skydive ，让用户直接开口指挥电脑。它能在不同应用之间点击、输入和切换，用户还可以实时反馈、随时调整。官方称，其速度比现有的计算机操作能力快 10 倍以上。 Anthropic 随后上线了测试版的“快速写作” ，用户可用语音在几乎任何电脑应用或网站中输入内容。Claude 语音模式同步升级",
-    "age_h": 1.4
+    "age_h": 1.8
    },
    {
     "title": "不法分子以发放高额养老金名义诱导下载 App 骗取钱财，人社部提醒",
@@ -1186,7 +1614,7 @@
     "weight": 7,
     "time": "2026-12-24T15:46:58+08:00",
     "raw": "IT之家 12 月 24 日消息，人力资源社会保障部养老保险司、社保中心 12 月 24 日发布公告。公告称，近日接到群众举报，有不法分子冒充人社部工作人员，以发放高额养老金为名，诱导群众下载 “福万家”“颐享养老”“银龄康养” 等所谓养老 App。诈骗环节包括缴纳激活费、手续费、保证金、解冻费等，以此骗取钱财。 公告提醒，社会保障卡银行账户是参保人员领取养老金的正规途径，各级社会保险经办机构是发放基本养老金的官方渠道。 社保部门不会通过 App、微信、QQ 等方式对接发放社保待遇 ，更不会要求群众先行转账缴费。 公告请广大群众提高防范意识，如遇上述情况，立即拨打 110 报警或 96110 ",
-    "age_h": 1.3
+    "age_h": 1.7
    },
    {
     "title": "韩国小学生因母亲强迫吃泡菜，听信 AI 建议报警举报母亲",
@@ -1196,7 +1624,7 @@
     "weight": 7,
     "time": "2026-12-24T15:53:30+08:00",
     "raw": "IT之家 12 月 24 日消息，据韩媒 SBS 近日报道，韩国一名小学生因母亲强迫自己吃泡菜，向人工智能（AI）倾诉烦恼，随后竟听从 AI 的建议，报警举报了母亲。 本月 6 日，首尔恩平区一名小学生在与生成式 AI“Google Gemini”对话时表示，母亲强迫他吃泡菜，让他感到很难过。 AI 建议这名小学生向警方寻求帮助， 然后他真的向韩国报警号码 112 发送了报警短信 。 警方接到涉嫌虐待儿童的报案后，立刻赶往这名小孩居住的公寓。看到警察上门，孩子的父母难掩错愕之情。警察现场了解事情原委后，认定不存在虐待儿童的迹象，遂予以结案。 由此可见，孩童可能会对 AI 的回答深信不疑，甚至付",
-    "age_h": 1.2
+    "age_h": 1.6
    },
    {
     "title": "微星 DGX Spark 迷你主机 EdgeXpert 配置上新：64GB + 2TB 售 39999 元",
@@ -1206,7 +1634,7 @@
     "weight": 7,
     "time": "2026-12-24T15:54:00+08:00",
     "raw": "IT之家 12 月 24 日消息，微星 (MSI) 今日宣布为其 DGX Spark“桌面超算”迷你主机 EdgeXpert 推出 64GB + 2TB 新配置。 该规格售价 39,999 元 ，此前推出的 128GB + 4TB 配置当前价格为 55,999 元。 得益于其内置的 GB10 超级芯片，EdgeXpert 可提供 1 petaflop 的 FP4 稀疏 AI 算力， 配合 64GB 内存可本地运行 15~35B 模型 ，带来充足的本地 AI 算力。 IT之家了解到，EdgeXpert 三维 151×151×52 (mm)，质量 1.2kg；采用专利 FanDock 导流设计，配",
-    "age_h": 1.2
+    "age_h": 1.6
    },
    {
     "title": "2027 款极氪 001 开启预售：标配 95 度神盾金砖电池、900V 兆瓦智充，可选蝙蝠侠套件",
@@ -1216,7 +1644,7 @@
     "weight": 7,
     "time": "2026-12-24T16:01:03+08:00",
     "raw": "IT之家 12 月 24 日消息，2027 款极氪 001 今日正式开启预售，提供 Max、Ultra、Ultra+ 三大版型，宣称“六大更新”。 新车将于 1 月 8 日正式上市并开启交付 ，参与预售可享 2,000 元意向金抵扣 7,000 元尾款。 IT之家附 2027 款极氪 001 各版型配置如下： 据介绍，2027 款极氪 001 全系标配 900V 兆瓦智充、900V 高性能碳化硅电驱系统、95 度神盾金砖电池、前双叉臂后集成多连杆悬架、CCD 电磁减振系统；四驱版标配闭式双腔空气悬架，可选 KW 高性能绞牙避震系统；全系可选 103 度麒麟电池、极氪 001 蝙蝠侠限量套装；全",
-    "age_h": 1.0
+    "age_h": 1.5
    },
    {
     "title": "网安危机令打印机厂商成意外赢家：施乐股价过去五天大涨超 110%",
@@ -1226,7 +1654,7 @@
     "weight": 7,
     "time": "2026-12-24T16:02:11+08:00",
     "raw": "IT之家 12 月 24 日消息，据《商业内幕》今天（24 日）下午报道，借助 AI 发动的网络攻击激增，投资者开始押注纸质记录需求回升。过去五天，以打印机和复印机闻名的百年科技企业 —— 施乐， 股价大涨超过 110% 。 报道认为，对施乐来说，股价反弹来得正是时候。当地时间 23 日，施乐股价收于 1.16 美元 （IT之家注：现汇率约合 7.8 元人民币） ，然而年初至今累计跌幅仍超过 50%。今年第三季度，施乐营收 同比下滑 4.7% 至 18.7 亿美元 （现汇率约合 125.5 亿元人民币） 。 受益于网络安全危机的印刷企业还有伊士曼柯达公司，也就是人们熟知的柯达，过去五天股价上涨",
-    "age_h": 1.0
+    "age_h": 1.4
    },
    {
     "title": "英伟达 H-1B 签证基本薪资曝光，部分软件工程师与 AI 研究员超 40 万美元",
@@ -1236,7 +1664,7 @@
     "weight": 7,
     "time": "2026-12-24T16:07:06+08:00",
     "raw": "IT之家 12 月 24 日消息，当地时间 12 月 23 日，据 Business Insider 分析美国劳工部 H-1B 签证申报文件，英伟达披露了各岗位基本年薪区间：部分软件工程师与研究人员底薪超过 40 万美元 （IT之家注：现汇率约合 268.5 万元人民币） （约合人民币 267.28 万元）。 H-1B 签证是美国针对特殊专业人员设立的 非移民工作签证 ，由美国公司为雇佣具有专业技能的外籍员工申请，有效期最长为 6 年，每年限额 8.5 万个。申报规模方面，2026 财年下半年（4 月 1 日至 9 月 30 日）， 美国劳工部核准英伟达近 1800 份 H-1B 申请 ，高于",
-    "age_h": 0.9
+    "age_h": 1.4
    },
    {
     "title": "豆包工作升级“工作台”：营销、游戏、金融、短剧等上新",
@@ -1246,7 +1674,7 @@
     "weight": 7,
     "time": "2026-12-24T16:14:14+08:00",
     "raw": "IT之家 12 月 24 日消息，豆包工作今日宣布升级“工作台”功能， 新增可视化操作面板 ，上手更简单。 据介绍， 工作台现已新增即梦短剧工作台 ，只需点击“新建画布”就能开工，对话框跟豆包工作聊想法，画布直接调分镜和节点，一个窗口搞定剧本、分镜和成片。营销增长工作台接入抖音热榜、蝉妈妈，免费看清热点和商品趋势，并新增“分析视频”，贴入抖音链接就能拆解镜头和内容思路。 同时，金融投研工作台还可免费查看 Wind 市场、个股数据，指数、热点、板块轮动信息，游戏制作工作台新增灵感库试玩区，也能直接对豆包工作说：“做一个越野跑酷游戏”，不满意可对话调整修改。 据IT之家此前报道 ，豆包工作「工作台",
-    "age_h": 0.8
+    "age_h": 1.2
    },
    {
     "title": "我国明年将组织实施嫦娥七号、揽月一号等八次飞行任务",
@@ -1256,7 +1684,7 @@
     "weight": 7,
     "time": "2026-12-24T16:18:40+08:00",
     "raw": "IT之家 12 月 24 日消息，据央视新闻今日报道， 我国明年将组织实施八次飞行任务 ，包括： 神舟二十五号载人飞行 神舟二十六号载人飞行 天舟十一号飞行 梦舟一号飞行试验 轻舟一号飞行试验 长征十号运载火箭技术验证飞行试验 嫦娥七号飞行 揽月一号飞行试验 中国载人航天工程办公室 12 月 24 日启动 2027 年度载人航天飞行任务标识征集活动 。 征集活动按照发布公告、初步评选、网络投票、最终评选和结果公布 5 个环节组织实施。 （一）发布公告环节。 面向社会发布征集公告，2027 年 1 月 24 日 12 时截止征集。 （二）初步评选环节。 组织对征集作品进行初步审核，每次任务遴选出",
-    "age_h": 0.7
+    "age_h": 1.2
    },
    {
     "title": "我国 2027 年度新职业征集启动，聚焦数字经济、人工智能等领域",
@@ -1266,7 +1694,7 @@
     "weight": 7,
     "time": "2026-12-24T16:27:18+08:00",
     "raw": "IT之家 12 月 24 日消息，据央视新闻报道，人力资源社会保障部 2027 年度新职业征集工作 今天启动，面向社会各级各类法人单位和个人开放申报，征集持续到 2027 年 1 月 21 日。 新职业征集聚焦数字经济、绿色低碳、先进制造、现代服务、康养托育，特别是人工智能等领域 。 申报的新职业，须是《中华人民共和国职业分类大典（2022 年版）》及人力资源社会保障部已发布新职业中尚未收录、已有一定规模从业人员，并具有相对独立成熟的专业和技能要求的职业；也包括虽已收录、但职业活动内涵已发生较大变化的职业。 对大典中已收录的职业，还可以申报在相应职业下增设新工种，或对现有职业、工种信息提出调整",
-    "age_h": 0.6
+    "age_h": 1.0
    },
    {
     "title": "荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元",
@@ -1276,7 +1704,17 @@
     "weight": 7,
     "time": "2026-12-24T16:30:34+08:00",
     "raw": "IT之家 12 月 24 日消息， 荣耀 Magic9 Pro Max 新年限定幸运红配色（16GB+1TB）今日正式开售， 定价 8,499 元，幸运红摄影大师套装售价 10,999 元 。 京东 荣耀 Magic9 Pro Max 幸运红 新年限定 8499 元 直达链接 硬件配置上，幸运红版本与荣耀 Magic9 Pro Max 现有版本保持一致。荣耀 Magic9 Pro Max 在今年 9 月 28 日发布，是首批搭载高通第六代骁龙 8 超级至尊版芯片的旗舰手机，配备 6.8 英寸新一代至臻黑钻屏；影像系统联合阿莱打造，后置 2 亿像素云台级主摄与 2 亿像素超夜神长焦，双摄均支持 ",
-    "age_h": 0.5
+    "age_h": 1.0
+   },
+   {
+    "title": "商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费",
+    "link": "https://www.ithome.com/1/046/999.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T16:36:25+08:00",
+    "raw": "IT之家 12 月 24 日消息，今日，商务部举行例行新闻发布会。商务部新闻发言人黄玲介绍了明年扩内需的相关举措。 黄玲表示，商品消费方面， 商务部将加快智能产品推广应用，全链条扩大汽车消费 ，大力发展入境消费，实施零售业创新提升工程，推动商品消费持续扩容升级。服务消费方面，我们将深入实施服务消费提质惠民行动，推进新业态新模式新场景试点，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点，更好满足不同群体的消费需求。 关于消费品以旧换新政策，今年，商务部扎实有序推进， 带动相关商品销售超 2.4 万亿元，惠及超 3 亿人次 ，有效推动消费提质升级。明年，我们将会同相关部门，进一步优化实",
+    "age_h": 0.9
    },
    {
     "title": "多款复古掌机疑似使用二手闪存，新品磨损度达 40% 以上",
@@ -1286,7 +1724,7 @@
     "weight": 7,
     "time": "2026-12-24T16:37:39+08:00",
     "raw": "IT之家 12 月 24 日消息，据科技媒体 Notebookcheck 今天报道，部分用户发现，ANBERNIC、芒米等品牌的复古掌机似乎使用了二手闪存。 IT之家从原报道获悉，一名用户反映称，他使用 FlashScope（闪存体检）应用程序检测刚买的 ANBERNIC RG DDS 掌机，结果显示 UFS 闪存磨损程度达到 40%-50%。 看到这篇帖子后，其他用户纷纷对自己手里的掌机进行检测。另一名用户表示，他的 ANBERNIC RG 476H 闪存磨损度达到了 50%-60%，另一名芒米 Air Y Pro 用户则反馈，其设备的闪存磨损度达到 30% 至 40%。 作为参考，芒米 A",
-    "age_h": 0.4
+    "age_h": 0.8
    },
    {
     "title": "曝安卓某厂子系阔直板规划有 2K 高刷屏、万级大电池等配置，预计归属小米 REDMI 旗下",
@@ -1296,7 +1734,7 @@
     "weight": 7,
     "time": "2026-12-24T16:40:48+08:00",
     "raw": "IT之家 12 月 24 日消息，博主 @数码闲聊站 今日发文透露了安卓某厂子系阔直板新机的部分配置信息： 刚刚又摸了一下安卓子系阔直板，目前规划有 0916 系超大马达、1511/1115 系对称式双扬声器、2K 超高刷， 最早一批定版的有万级大电池 ，同时存在定位中端的阔直板， 多价位段安排阔 。 结合评论区讨论、博主暗示表情及过往爆料规律来看， 此次爆料的新机归属小米 REDMI 旗下 。 据IT之家此前报道，今年 11 月，博主 @数码闲聊站 爆料，小米 REDMI 品牌 2027 年新机的屏幕形态非常丰富，7 英寸超大屏、6.59 英寸中屏、6.3 英寸小屏、阔直板， 全都有新机评估",
-    "age_h": 0.4
+    "age_h": 0.8
    },
    {
     "title": "腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系",
@@ -1306,7 +1744,87 @@
     "weight": 7,
     "time": "2026-12-24T16:47:01+08:00",
     "raw": "IT之家 12 月 24 日消息，今日，针对网传「优图实验室将进行裁撤」一事，腾讯方面回应鞭牛士称，大模型技术快速发展，对 AI 研发效率和业务经营也提出了新的要求， 优图实验室将进行组织调整 ，相关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。 公开资料显示， 腾讯优图实验室成立于 2012 年 ，是腾讯旗下人工智能实验室，早期聚焦计算机视觉领域，涵盖人脸识别、图像识别、OCR 等技术方向，后期研究方向逐步拓展至多模态大模型和智能体。 据媒体此前报道，优图实验室负责人吴运声于 2007 年加入腾讯，先后负责 QQ 影音、QQ 旋风、QQ 浏览器、天天 P ",
+    "age_h": 0.7
+   },
+   {
+    "title": "我国牵头研制，全球首个可再生能源并网路线图国际标准成功发布",
+    "link": "https://www.ithome.com/1/047/004.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T16:49:24+08:00",
+    "raw": "IT之家 12 月 24 日消息，据央视新闻今日报道，国际电工委员会（IEC）近日正式发布由我国牵头研制的《可再生能源并网路线图》国际标准， 该国际标准由我国牵头，德国、美国、日本、丹麦、澳大利亚等多国共同参与 。 作为全球新能源并网领域的统领性技术路线文件，该国际标准立足全球电力系统向绿色低碳转型的现实背景，系统梳理新能源并网面临的系统安全、仿真建模、检测评估、跨领域融合等技术挑战，识别现有国际标准的短板与空白， 明确未来 3 年至 5 年标准化重点方向和推进计划，为全球各国开展新能源并网标准研制提供重要技术参考 。 我国拥有全球规模最大、发展速度最快的新能源发电体系，在“沙戈荒”大基地、深",
+    "age_h": 0.7
+   },
+   {
+    "title": "999 元：技嘉 G27Q26MT 显示器开售，27 英寸 IPS、QHD260Hz / FHD360Hz / HD400Hz 三模",
+    "link": "https://www.ithome.com/1/047/005.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T16:55:53+08:00",
+    "raw": "IT之家 12 月 24 日消息，技嘉 G27Q26MT 显示器现已在京东开售。该产品采用 27 英寸 IPS 面板，支持 QHD 260Hz / FHD 360Hz / HD 400Hz 三模切换， 售价 999 元 。 据介绍，这款显示器采用 SuperSpeed IPS LCD 面板，亮度典型值 350nits；灰阶 (GtG) 响应时间 1ms；色域容积可达 110% sRGB；支持 Aim Stabilizer Sync 动态图形稳定技术 + 可变刷新率；具备无闪烁、低蓝光护眼。 同时，该显示器内置 Smart OS 技术，可智能检测屏幕刷新率并动态调整超频驱动等级，自动减少残影和拖",
+    "age_h": 0.5
+   },
+   {
+    "title": "卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧",
+    "link": "https://www.ithome.com/1/047/006.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T17:04:12+08:00",
+    "raw": "IT之家 12 月 24 日消息，卡普空已于 12 月 23 日从 PC 版《生化危机 9：安魂曲》中移除 Denuvo 防护技术。 首批针对更新前后官方游戏版本的性能对比结果显示，移除 D 加密后，游戏平均帧率变化不大，但部分测试中的 0.1% Low 指标有所改善，意味着极端场景下的掉帧情况可能有所缓解。 YouTube 频道主 KyoKat 于 12 月 23 日发布了更新前后的对比测试，使用的均为通过 Steam 正规渠道购买的游戏版本。 KyoKat 使用的测试平台搭载英特尔酷睿 i5-13400 处理器、英伟达 GeForce RTX 4060 Ti 16GB 显卡和 32GB D",
+    "age_h": 0.4
+   },
+   {
+    "title": "网易有道回应丁磊卸任董事长：企业正常治理安排，运营一切如常",
+    "link": "https://www.ithome.com/1/047/007.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T17:06:08+08:00",
+    "raw": "IT之家 12 月 24 日消息，针对丁磊卸任网易有道董事长，该公司相关人士向《科创板日报》称，此次系有道国内运营主体的常规工商变更。周枫作为有道的创始人兼 CEO，长期担任公司法定代表人，全面负责有道的战略与日常经营。 相关人士表示：“本次变更将董事长职务一并交由周枫先生担任，使公司治理层面的权责与实际经营角色更加一致， 属于正常的企业治理安排 ，公司运营一切如常。” IT之家注意到，网易有道信息技术（北京）有限公司工商变更于 2026 年 12 月 21 日核准，丁磊卸任董事长，由周枫接任。 工商信息显示，网易有道信息技术（北京）有限公司成立于 2006 年 3 月，法定代表人为周枫，注册",
+    "age_h": 0.4
+   },
+   {
+    "title": "追觅回应重返 CES 2027：不设独立展台，仅派团队赴现场商务对接",
+    "link": "https://www.ithome.com/1/047/008.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T17:06:50+08:00",
+    "raw": "IT之家 12 月 24 日消息，针对有消息称追觅将重返 CES 2027，追觅科技回应第一财经称，今年 CES 期间将不设独立展台，而是安排团队赴现场，与全球合作伙伴开展商务交流及业务对接。 追觅科技表示，现阶段更希望将有限资源投入到产品、经营和客户服务中，以更加务实的方式推进全球业务。 追觅科技称，参展形式可以调整，但与全球市场同行的初心没有改变，也期待在未来合适的时机，带着更好的产品和更充分的准备与大家再次相聚。 The Verge 上周报道称，追觅原计划参加 2027 年国际消费电子展，并曾表示将租用 CES 历史上规模最大的展位。不过，该公司近日却突然宣布调整参展计划，确认退出本届展",
+    "age_h": 0.4
+   },
+   {
+    "title": "追觅科技重返 CES 2027 参展名单，展位有所调整",
+    "link": "https://www.ithome.com/1/047/010.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T17:11:38+08:00",
+    "raw": "IT之家 12 月 24 日消息，据 CES（消费电子展）官网更新， 追觅创新科技（苏州）有限公司将参加 CES 2027 展会 。 IT之家查询 CES 官网获悉，追觅的展位在威尼斯人会展中心（Venetian）三层，编号为 Murano 3201A。该公司的参展品类包括物联网 / 传感器、生活方式、机器人、智能家居 / 家电。 外媒 The Verge 上周报道称，追觅原计划参加 2027 年国际消费电子展，并曾表示将租用 CES 历史上规模最大的展位。但该公司近日却调整参展计划，确认退出本届展会。 据介绍，追觅的临时退出似乎已经影响到 CES 的展位安排。该公司原计划在美国拉斯维加斯会议",
     "age_h": 0.3
+   },
+   {
+    "title": "五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线",
+    "link": "https://www.ithome.com/1/047/011.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T17:11:55+08:00",
+    "raw": "IT之家 12 月 24 日消息，Netflix 与卡普空在今年 11 月 24/25 日合作推出动作冒险游戏《怪物猎人：崛起》的移动端版本。其登陆 iOS 与 Android 平台，Netflix 订阅会员可免费畅享这款游戏。 然而令人颇感意外的是， Netflix 移动版《怪物猎人：崛起》即将于 12 月 29/30 日下线 ，这意味着该版本的整个生命周期也只有 5 周。合作双方并未就此给出解释。 一部主机 / PC 游戏作品的移动端版本在发行后的短时间内就突然下线，最有可能的原因包括版权到期和移植表现不佳。",
+    "age_h": 0.3
+   },
+   {
+    "title": "中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组",
+    "link": "https://www.ithome.com/1/047/012.htm",
+    "source": "IT之家",
+    "cat": "AI 与前沿技术",
+    "weight": 7,
+    "time": "2026-12-24T17:22:05+08:00",
+    "raw": "IT之家 12 月 24 日消息，据“中核集团”公众号，12 月 23 日 22 时 10 分，中核集团旗下中国核电投资控股的 三门核电 4 号机组一回路冷态水压试验（冷试）圆满成功，标志着该机组核岛主系统安装基本完成、全面转入调试阶段，为后续并网发电奠定了坚实基础。 冷试是核电机组安装完成后的一次关键大考，核心任务是在 21.7MPa 的超设计工况下对反应堆冷却剂系统进行测试，全面验证反应堆压力容器、稳压器等核级主设备及管道、阀门在极端工况下的承压能力和密封性能。 三门核电规划建设 6 台百万千瓦级核电机组 ，分三期建设。二期工程 3、4 号机组建成投产后，全厂年发电量将超过 400 亿千瓦",
+    "age_h": 0.1
    },
    {
     "title": "派早报：《塞尔达传说》真人电影预告公布等",
@@ -1316,7 +1834,7 @@
     "weight": 6,
     "time": "2026-12-23T08:18:43+08:00",
     "raw": "小米发布 REDMI Note 18 系列，华硕 ROG 发布 CES 2027 OLED 显示器等。 查看全文",
-    "age_h": 32.7
+    "age_h": 33.2
    },
    {
     "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
@@ -1326,7 +1844,7 @@
     "weight": 6,
     "time": "2026-12-23T11:01:19+08:00",
     "raw": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文",
-    "age_h": 30.0
+    "age_h": 30.5
    },
    {
     "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
@@ -1336,7 +1854,7 @@
     "weight": 6,
     "time": "2026-12-23T14:49:49+08:00",
     "raw": "从东芝到夏普，Portege 系列的定义一直未曾改变——为那些要求最薄、最轻、极致移动性的人设计。 查看全文",
-    "age_h": 26.2
+    "age_h": 26.6
    },
    {
     "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
@@ -1346,7 +1864,7 @@
     "weight": 6,
     "time": "2026-12-23T17:31:30+08:00",
     "raw": "目标就是用来实现的。计划就是用来完成的。 查看全文",
-    "age_h": 23.5
+    "age_h": 24.0
    },
    {
     "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
@@ -1356,7 +1874,7 @@
     "weight": 6,
     "time": "2026-12-24T08:33:12+08:00",
     "raw": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
-    "age_h": 8.5
+    "age_h": 8.9
    },
    {
     "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
@@ -1366,7 +1884,7 @@
     "weight": 6,
     "time": "2026-12-24T11:08:02+08:00",
     "raw": "祝你能找到内心当中的平和与安宁。 查看全文",
-    "age_h": 5.9
+    "age_h": 6.3
    },
    {
     "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
@@ -1376,7 +1894,7 @@
     "weight": 6,
     "time": "2026-12-24T15:00:00+08:00",
     "raw": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。 查看全文",
-    "age_h": 2.1
+    "age_h": 2.5
    }
   ],
   "套利窗口": [
@@ -1388,7 +1906,7 @@
     "weight": 8,
     "time": "2026-12-23T00:41:10+08:00",
     "raw": "The flagship ROG Swift OLED PG32UCDN is a triple-mode Tandem RGB QD-OLED that offers an impressive refresh rate of 360 Hz at 4K, 520 Hz at QHD, and a staggering 680 Hz at Full HD.",
-    "age_h": 40.4
+    "age_h": 40.8
    },
    {
     "title": "New ‘GPUScope’ exploit uses GPU activity to spy across Chrome and Firefox tabs",
@@ -1398,7 +1916,7 @@
     "weight": 8,
     "time": "2026-12-23T00:46:09+08:00",
     "raw": "The browser attack uses JavaScript to observe and identify delay patterns in GPU task completion. A machine learning model then correlates these patterns with specific websites, or even specific YouTube videos, that are open in the victim's browser. GPUScope is incredibly accurate in controlled test",
-    "age_h": 40.3
+    "age_h": 40.7
    },
    {
     "title": "G.Skill Flare X5X DDR5-6000 C36 2x16GB review: Quiet looks, strong EXPO ULL performance",
@@ -1408,7 +1926,7 @@
     "weight": 8,
     "time": "2026-12-23T01:00:00+08:00",
     "raw": "Tuned EXPO ULL sub-timings make the G.Skill Flare X5X DDR5-6000 C36 one of the fastest memory kits on the Ryzen platform.",
-    "age_h": 40.1
+    "age_h": 40.5
    },
    {
     "title": "Longsys fights memory shortages with new LPDIMM form factor",
@@ -1418,7 +1936,7 @@
     "weight": 8,
     "time": "2026-12-23T01:20:00+08:00",
     "raw": "Longsys just launched its LPDIMM, LPDDR5/5x on a replaceable SODIMM stick, combining the convenience of SODIMM with the performance of low-power memory.",
-    "age_h": 39.7
+    "age_h": 40.1
    },
    {
     "title": "$8 million computer component theft ring busted, 15 suspects indicted after California warehouses and trucks hit",
@@ -1428,7 +1946,7 @@
     "weight": 8,
     "time": "2026-12-23T04:24:05+08:00",
     "raw": "A group of 15 people has been indicted on multiple charges, including conspiracy, after they were alleged to have stolen over $8 million in computer components, including GPUs, from warehouses in California.",
-    "age_h": 36.7
+    "age_h": 37.1
    },
    {
     "title": "Fortinet FortiGate FG-30G Review A Lower Cost Firewall",
@@ -1438,7 +1956,7 @@
     "weight": 8,
     "time": "2026-12-23T12:00:52+08:00",
     "raw": "In our Fortinet FortiGate FG-30G review, we take apart the unit, and test it using our high-end gateway test suite to see how it performs The post Fortinet FortiGate FG-30G Review A Lower Cost Firewall appeared first on ServeTheHome .",
-    "age_h": 29.0
+    "age_h": 29.5
    },
    {
     "title": "ChatGPT Astra decodes handwriting from audio recording of a person writing",
@@ -1448,7 +1966,7 @@
     "weight": 8,
     "time": "2026-12-23T19:00:00+08:00",
     "raw": "While 65% might sound low, it's still a feat to guess what someone wrote just by listening to their pen strokes.",
-    "age_h": 22.1
+    "age_h": 22.5
    },
    {
     "title": "Rogue dev sells unlicensed AI-slop remake of PS1 classic game that's 'buggy as hell'",
@@ -1458,7 +1976,7 @@
     "weight": 8,
     "time": "2026-12-23T19:30:00+08:00",
     "raw": "There’s a new scam trending in the world of Steam games where a dodgy dev will publish a remaster or reboot of a classic video game with no right to do so. Team Buddies is the latest example.",
-    "age_h": 21.6
+    "age_h": 22.0
    },
    {
     "title": "Open-source DisplayLink driver dev challenges Synaptics' patents after $25,000/week legal threat",
@@ -1468,7 +1986,7 @@
     "weight": 8,
     "time": "2026-12-23T20:00:00+08:00",
     "raw": "Open-source driver dev Mike Lothian ran afoul of Synaptics' legal team when he sought help troubleshooting bugs in his code. Now, he's asking the UK's Intellectual Property Office to consider the validity of the patents central to Synaptics' argument.",
-    "age_h": 21.1
+    "age_h": 21.5
    },
    {
     "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027",
@@ -1478,7 +1996,7 @@
     "weight": 8,
     "time": "2026-12-23T20:30:00+08:00",
     "raw": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
-    "age_h": 20.6
+    "age_h": 21.0
    },
    {
     "title": "Save $456 on a new PC build with 32GB of memory with this bundle",
@@ -1488,7 +2006,7 @@
     "weight": 8,
     "time": "2026-12-23T20:50:00+08:00",
     "raw": "Best Buy bundle gets you started on a powerful new gaming PC for $849",
-    "age_h": 20.2
+    "age_h": 20.6
    },
    {
     "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150°C in orbit",
@@ -1498,7 +2016,7 @@
     "weight": 8,
     "time": "2026-12-23T21:00:00+08:00",
     "raw": "Kioxia won JAXA funding to develop SSD firmware that uses high temperatures in low-Earth orbit to restore worn flash memory.",
-    "age_h": 20.1
+    "age_h": 20.5
    },
    {
     "title": "Latest SteamOS preview makes Nvidia GPUs workable at last",
@@ -1508,7 +2026,7 @@
     "weight": 8,
     "time": "2026-12-23T21:18:13+08:00",
     "raw": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green support Valve promised earlier this year. There's just one catch: installing SteamOS o",
-    "age_h": 19.8
+    "age_h": 20.2
    },
    {
     "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US",
@@ -1518,7 +2036,7 @@
     "weight": 8,
     "time": "2026-12-23T21:30:00+08:00",
     "raw": "Identity and access management firm Okta has detected a new pattern of agentic AI-driven attacks against semiconductor companies and U.S. government institutions from a group that it believes is aligned with Chinese state interests.",
-    "age_h": 19.6
+    "age_h": 20.0
    },
    {
     "title": "Samsung's semiconductor employees get a 100% bonus on base salary for H2 2026 alongside $340,000 payouts",
@@ -1528,7 +2046,7 @@
     "weight": 8,
     "time": "2026-12-23T22:00:00+08:00",
     "raw": "Samsung Electronics will pay semiconductor workers performance bonuses up to 100% of their base salary for the second half of 2026. This is on top of Samsung's profit-sharing program that union members approved in May. Employees in Samsung's device division were allocated a 25% performance bonus for",
-    "age_h": 19.1
+    "age_h": 19.5
    },
    {
     "title": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
@@ -1538,7 +2056,7 @@
     "weight": 8,
     "time": "2026-12-23T22:30:00+08:00",
     "raw": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
-    "age_h": 18.6
+    "age_h": 19.0
    },
    {
     "title": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of ",
@@ -1548,7 +2066,7 @@
     "weight": 8,
     "time": "2026-12-23T23:00:00+08:00",
     "raw": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
-    "age_h": 18.1
+    "age_h": 18.5
    },
    {
     "title": "No time left for deliveries? Here are some last-minute digital gift ideas for Christmas 2026 for the techie in your life",
@@ -1558,7 +2076,7 @@
     "weight": 8,
     "time": "2026-12-23T23:15:57+08:00",
     "raw": "When there's no time left for a delivery, a digital gift is another option for a last-minute present.",
-    "age_h": 17.8
+    "age_h": 18.2
    },
    {
     "title": "PewDiePie's 'uncensored' Odysseus AI agent hit by critical prompt injection flaw",
@@ -1568,7 +2086,7 @@
     "weight": 8,
     "time": "2026-12-23T23:51:50+08:00",
     "raw": "Endor Labs researcher Peyton Kennedy found that Odysseus, the self-hosted AI harness and workspace created by PewDiePie, is vulnerable to malicious prompt injection through RSS headlines and URLs, CalDAV invites and MCP calendar output, plus users' personal notes and tasks. The critical flaw is patc",
-    "age_h": 17.2
+    "age_h": 17.6
    },
    {
     "title": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
@@ -1578,7 +2096,7 @@
     "weight": 8,
     "time": "2026-12-24T00:20:00+08:00",
     "raw": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
-    "age_h": 16.7
+    "age_h": 17.1
    },
    {
     "title": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
@@ -1588,7 +2106,7 @@
     "weight": 8,
     "time": "2026-12-24T00:40:00+08:00",
     "raw": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
-    "age_h": 16.4
+    "age_h": 16.8
    },
    {
     "title": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
@@ -1598,7 +2116,7 @@
     "weight": 8,
     "time": "2026-12-24T01:00:00+08:00",
     "raw": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
-    "age_h": 16.1
+    "age_h": 16.5
    },
    {
     "title": "Acer ProDesigner PE270X 27-inch 5K professional monitor review: Tremendous pixel density and perfect color",
@@ -1608,7 +2126,7 @@
     "weight": 8,
     "time": "2026-12-24T01:40:00+08:00",
     "raw": "Acer delivers a professional monitor with 5K 5120x2880 pixels that’s suitable for casual gaming with a 72 Hz refresh rate and 144 Hz in QHD resolution. It also has factory-calibrated color modes, HDR600, wide gamut color, and a reasonable price tag.",
-    "age_h": 15.4
+    "age_h": 15.8
    },
    {
     "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
@@ -1618,7 +2136,7 @@
     "weight": 8,
     "time": "2026-12-24T04:00:00+08:00",
     "raw": "YouTuber Morph streams GTA 6 from an Xbox Series X to a Clearblue pregnancy test fitted with a 160 x 80 screen.",
-    "age_h": 13.1
+    "age_h": 13.5
    },
    {
     "title": "Keychron's G6 HE Ultralight wireless gaming mouse is now available for pre-order — just 49 grams with 8K polling and 40K DPI",
@@ -1628,7 +2146,7 @@
     "weight": 8,
     "time": "2026-12-24T05:36:57+08:00",
     "raw": "Place your pre-order for Keychron's latest gaming mouse. The G6 HE Ultralight mixes hall-effect switches with a 49-gram mouse.",
-    "age_h": 11.4
+    "age_h": 11.9
    },
    {
     "title": "ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner",
@@ -1638,7 +2156,7 @@
     "weight": 8,
     "time": "2026-12-24T12:16:23+08:00",
     "raw": "We take a look at the ASRock Rack VENICED16-2L+ motherboard. This SP7 platform supports high-end AMD EPYC 9006 CPUs and lots of memory The post ASRock Rack VENICED16-2L+ Motherboard Review: An EPYC Partner appeared first on ServeTheHome .",
-    "age_h": 4.8
+    "age_h": 5.2
    },
    {
     "title": "'Twas The Night Before Tom's Christmas 2026",
@@ -1648,7 +2166,7 @@
     "weight": 8,
     "time": "2026-12-24T16:01:00+08:00",
     "raw": "Enjoy the 2026 holiday poem from the editors of Tom's Hardware.",
-    "age_h": 1.0
+    "age_h": 1.5
    }
   ],
   "财经与投资": [
@@ -1660,7 +2178,7 @@
     "weight": 8,
     "time": "2026-12-23T07:45:21+08:00",
     "raw": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
-    "age_h": 33.3
+    "age_h": 33.7
    },
    {
     "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
@@ -1670,7 +2188,7 @@
     "weight": 8,
     "time": "2026-12-23T07:56:51+08:00",
     "raw": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-    "age_h": 33.1
+    "age_h": 33.5
    },
    {
     "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
@@ -1680,7 +2198,7 @@
     "weight": 8,
     "time": "2026-12-23T08:08:53+08:00",
     "raw": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
-    "age_h": 32.9
+    "age_h": 33.3
    },
    {
     "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
@@ -1690,7 +2208,7 @@
     "weight": 8,
     "time": "2026-12-23T12:45:19+08:00",
     "raw": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-    "age_h": 28.3
+    "age_h": 28.7
    },
    {
     "title": "Japan’s megabanks are betting billions on India’s credit boom",
@@ -1700,7 +2218,7 @@
     "weight": 8,
     "time": "2026-12-23T13:07:39+08:00",
     "raw": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-    "age_h": 27.9
+    "age_h": 28.3
    },
    {
     "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
@@ -1710,7 +2228,7 @@
     "weight": 8,
     "time": "2026-12-23T20:00:01+08:00",
     "raw": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
-    "age_h": 21.1
+    "age_h": 21.5
    },
    {
     "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
@@ -1720,7 +2238,7 @@
     "weight": 8,
     "time": "2026-12-23T21:15:02+08:00",
     "raw": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
-    "age_h": 19.8
+    "age_h": 20.2
    },
    {
     "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -1730,7 +2248,7 @@
     "weight": 8,
     "time": "2026-12-23T21:51:38+08:00",
     "raw": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-    "age_h": 19.2
+    "age_h": 19.6
    },
    {
     "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
@@ -1740,7 +2258,7 @@
     "weight": 8,
     "time": "2026-12-23T22:34:02+08:00",
     "raw": "\"It seems you can't erase the human urge to disengage and distract from soul-crushing work. Even for workers without souls,\" writes Ilana Gordon.",
-    "age_h": 18.5
+    "age_h": 18.9
    },
    {
     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
@@ -1750,7 +2268,7 @@
     "weight": 8,
     "time": "2026-12-24T00:04:16+08:00",
     "raw": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-    "age_h": 17.0
+    "age_h": 17.4
    },
    {
     "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
@@ -1760,7 +2278,7 @@
     "weight": 8,
     "time": "2026-12-24T00:22:33+08:00",
     "raw": "Mike Khouw breaks down an options trade in Chewy.",
-    "age_h": 16.7
+    "age_h": 17.1
    },
    {
     "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -1770,7 +2288,7 @@
     "weight": 8,
     "time": "2026-12-24T00:40:33+08:00",
     "raw": "A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress.",
-    "age_h": 16.4
+    "age_h": 16.8
    },
    {
     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
@@ -1780,7 +2298,7 @@
     "weight": 8,
     "time": "2026-12-24T01:10:38+08:00",
     "raw": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-    "age_h": 15.9
+    "age_h": 16.3
    },
    {
     "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
@@ -1790,7 +2308,7 @@
     "weight": 8,
     "time": "2026-12-24T04:23:56+08:00",
     "raw": "Goldman's best days aren't necessarily behind it. Here's what the bank needs to do to reignite shares in the new year.",
-    "age_h": 12.7
+    "age_h": 13.1
    },
    {
     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -1800,7 +2318,7 @@
     "weight": 8,
     "time": "2026-12-24T05:02:02+08:00",
     "raw": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
-    "age_h": 12.0
+    "age_h": 12.4
    },
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -1810,7 +2328,7 @@
     "weight": 8,
     "time": "2026-12-24T05:37:12+08:00",
     "raw": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-    "age_h": 11.4
+    "age_h": 11.9
    },
    {
     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
@@ -1820,7 +2338,7 @@
     "weight": 8,
     "time": "2026-12-24T05:55:01+08:00",
     "raw": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
-    "age_h": 11.1
+    "age_h": 11.6
    },
    {
     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -1830,7 +2348,7 @@
     "weight": 8,
     "time": "2026-12-24T06:12:49+08:00",
     "raw": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
-    "age_h": 10.8
+    "age_h": 11.3
    },
    {
     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -1840,7 +2358,7 @@
     "weight": 8,
     "time": "2026-12-24T06:19:53+08:00",
     "raw": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
-    "age_h": 10.7
+    "age_h": 11.1
    },
    {
     "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
@@ -1850,7 +2368,7 @@
     "weight": 8,
     "time": "2026-12-24T07:58:09+08:00",
     "raw": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
-    "age_h": 9.1
+    "age_h": 9.5
    },
    {
     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
@@ -1860,7 +2378,7 @@
     "weight": 8,
     "time": "2026-12-24T08:27:47+08:00",
     "raw": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-    "age_h": 8.6
+    "age_h": 9.0
    },
    {
     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
@@ -1870,7 +2388,7 @@
     "weight": 8,
     "time": "2026-12-24T08:40:47+08:00",
     "raw": "Bitmine is down about 51% this year, while ether is down 48%.",
-    "age_h": 8.4
+    "age_h": 8.8
    },
    {
     "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
@@ -1880,7 +2398,7 @@
     "weight": 8,
     "time": "2026-12-24T14:00:02+08:00",
     "raw": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
-    "age_h": 3.1
+    "age_h": 3.5
    },
    {
     "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
@@ -1890,7 +2408,7 @@
     "weight": 8,
     "time": "2026-12-24T14:07:43+08:00",
     "raw": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
-    "age_h": 2.9
+    "age_h": 3.3
    },
    {
     "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
@@ -1900,107 +2418,7 @@
     "weight": 8,
     "time": "2026-12-24T14:41:17+08:00",
     "raw": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-    "age_h": 2.4
-   },
-   {
-    "title": "商务部新闻发言人就中美同意吉隆坡经贸磋商联合安排延期发表谈话",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754037.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T13:05:23+08:00",
-    "raw": "2026年是中美关系历史性、标志性的一年。习近平主席和特朗普总统4次会晤，确立了基于尊重、公平、对等的建设性战略稳定关系新定位，为双边经贸关系发展指明方向。",
-    "age_h": 4.0
-   },
-   {
-    "title": "（年终特稿）2600万个充电枪算出中国能源安全账",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754038.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T13:21:00+08:00",
-    "raw": "中新社北京12月24日电 (记者 王梦瑶)傍晚时分，城市街头的车流渐渐散入小区。电动汽车停稳，车主插上充电枪，转身回家。这看似寻常的下班一幕，背后连接着一笔中国能源安全账。",
-    "age_h": 3.7
-   },
-   {
-    "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754040.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T13:29:20+08:00",
-    "raw": "中新社北京12月24日电 据中国商务部24日消息，在中美两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月10日延长至2027年7月10日。",
-    "age_h": 3.6
-   },
-   {
-    "title": "用AI写总结，是偷懒还是提效？",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754050.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T13:54:06+08:00",
-    "raw": "年终写总结AI成“标配” 去“AI味儿”却又成新工序",
-    "age_h": 3.2
-   },
-   {
-    "title": "中央企业资产总额首次突破百万亿元",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754052.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T14:02:50+08:00",
-    "raw": "新华社权威快报｜中央企业资产总额首次突破百万亿元",
-    "age_h": 3.0
-   },
-   {
-    "title": "广州南北快速通道迎新节点 沙湾水道特大桥主墩开钻",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754054.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T14:16:41+08:00",
-    "raw": "中新网广州12月24日电 (记者 蔡敏婕)位于广州的黄埔至南沙东部快速通道关键性工程沙湾水道特大桥主墩24日开钻，标志着项目实体工程建设启动。",
     "age_h": 2.8
-   },
-   {
-    "title": "惠州LNG接收站二期项目主体工程全面动工",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754056.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T14:16:57+08:00",
-    "raw": "中新网惠州12月24日电 (记者 孙秋霞)惠州LNG接收站二期项目主体工程23日在惠东县平海镇动工，标志着粤港澳大湾区天然气产供储销体系关键枢纽工程由前期筹备转入全面建设阶段。",
-    "age_h": 2.8
-   },
-   {
-    "title": "从制造到研发 外企加码投资浙江拥抱新机遇",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754069.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T14:30:12+08:00",
-    "raw": "中新网嘉兴12月24日电(奚金燕 蓝伊旎)12月23日，韩国三养食品在中国的首座生产基地于浙江嘉兴投产，项目总投资约10亿元人民币，规划8条现代化生产线，标志着其迈入在华本土化经营新阶段。",
-    "age_h": 2.6
-   },
-   {
-    "title": "自12月24日24时起，国内汽、柴油价格每吨分别下调275元、270元",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754081.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T15:02:18+08:00",
-    "raw": "中新网12月24日电 据国家发改委网站消息，上次国内成品油价格调整以来，国际市场原油价格剧烈震荡，本次调价的前10个工作日平均价格低于上次调价前10个工作日平均价格。根据国际市场油价变化情况，自12月24日24时起，国内汽、柴油(标准品)价格每吨分别下调275元、270元。",
-    "age_h": 2.0
-   },
-   {
-    "title": "A股收评：超2900只个股飘红，三大指数集体收涨",
-    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754084.shtml",
-    "source": "中新网·财经",
-    "cat": "财经与投资",
-    "weight": 7,
-    "time": "2026-12-24T15:12:15+08:00",
-    "raw": "A股收评：有惊无险日，超2900只个股飘红，三大指数集体收涨；半导体、电器元器件、贵金属走高，人形机器人概念爆发；酒类、房地产下跌",
-    "age_h": 1.9
    },
    {
     "title": "中国今年粮食收购量预计保持在4亿吨水平",
@@ -2010,7 +2428,7 @@
     "weight": 7,
     "time": "2026-12-24T15:19:19+08:00",
     "raw": "中新社北京12月24日电 (记者 陈溯)记者24日从中国国家粮食和物资储备局获悉，预计中国今年全年粮食收购量保持在4亿吨水平。",
-    "age_h": 1.7
+    "age_h": 2.2
    },
    {
     "title": "粤见先进制造：一块板卡连全球 一条产业链撑起广州显示",
@@ -2020,7 +2438,7 @@
     "weight": 7,
     "time": "2026-12-24T15:26:46+08:00",
     "raw": "中新网广州12月24日电 (记者 张璐)在广州黄埔，一个新型显示产业的核心承载区，142家规上企业串起上下游链条、聚链成群，构建起协同发展的产业生态。一批本土民营企业依托科技创新，从关键零部件自主突破，走向整机品牌出海，在全球市场站稳脚跟。",
-    "age_h": 1.6
+    "age_h": 2.0
    },
    {
     "title": "前十月城镇新增就业超千万 “产业树”长出更多“就业果”",
@@ -2030,7 +2448,7 @@
     "weight": 7,
     "time": "2026-12-24T15:47:21+08:00",
     "raw": "今年以来，针对经济发展中遇到的难题和老百姓关心的民生问题，国家陆续出台了一系列政策措施。一项项政策落地见效，为经济发展增添了新的活力。从今天起，总台新闻频道推出系列报道《政策落地看变化》。年终岁尾，一起跟随记者走进企业、社区和乡村，看看这一年来，在各项政策的支持下，企业抓住了哪些新的发展机遇，老百姓的工作和生活又有了哪些实实在在的变化。",
-    "age_h": 1.3
+    "age_h": 1.7
    },
    {
     "title": "警惕！所谓“经济寒冬论”是流感病毒",
@@ -2040,7 +2458,7 @@
     "weight": 7,
     "time": "2026-12-24T15:50:05+08:00",
     "raw": "回望2026年，中国经济稳健前行，动能向新、结构向优态势更趋明显，在变乱交织的世界中，可谓“风景这边独好”。这样的成绩来之不易。",
-    "age_h": 1.2
+    "age_h": 1.6
    },
    {
     "title": "商务部：中国不是欧洲面临问题的制造者，而是解决问题的同路人",
@@ -2050,7 +2468,7 @@
     "weight": 7,
     "time": "2026-12-24T15:53:25+08:00",
     "raw": "中新网12月24日电 商务部24日举行例行新闻发布会。会上，有记者提问：我们关注到，近日，商务部召开了欧盟企业圆桌会，听取在华商会和企业的意见及诉求，请问发言人能否介绍详细情况？",
-    "age_h": 1.2
+    "age_h": 1.6
    },
    {
     "title": "到2030年，基本建成国家多式联运基础设施体系：攻坚多式联运 推动物流降本",
@@ -2060,7 +2478,7 @@
     "weight": 7,
     "time": "2026-12-24T15:58:12+08:00",
     "raw": "到2030年，基本建成国家多式联运基础设施体系",
-    "age_h": 1.1
+    "age_h": 1.5
    },
    {
     "title": "今年前11月中国粮食价格波幅远小于国际水平",
@@ -2070,7 +2488,7 @@
     "weight": 7,
     "time": "2026-12-24T15:58:46+08:00",
     "raw": "中新社北京12月24日电 (记者 陈溯)记者24日从中国国家粮食和物资储备局获悉，今年前11月中国粮食价格波幅远小于同期国际市场价格波幅。",
-    "age_h": 1.1
+    "age_h": 1.5
    },
    {
     "title": "货运量超500万吨 平陆运河交出通航百日答卷",
@@ -2080,7 +2498,7 @@
     "weight": 7,
     "time": "2026-12-24T16:01:20+08:00",
     "raw": "今年9月，西部陆海新通道骨干工程——平陆运河建成通航，为广西进一步向海图强、开放发展注入了新动能。今天(24日)是平陆运河通航的第100天，这条通江达海的运河，给广西和西南地区带来了哪些改变？",
-    "age_h": 1.0
+    "age_h": 1.5
    },
    {
     "title": "我国将开展数据赋能服务业扩能提质行动",
@@ -2090,7 +2508,7 @@
     "weight": 7,
     "time": "2026-12-24T16:02:48+08:00",
     "raw": "央视网消息(新闻联播)：记者12月23日从国家发展改革委了解到，我国将开展数据赋能服务业扩能提质行动。在生产性服务业方面，强化科技服务数智化能力，布局建设一批数据领域概念验证和中试平台；加快智能立体仓库、智能装卸设备、无人配送车等推广应用；推动绿色循环回收数字化，鼓励提供智能回收箱、预约上门回收等服务。在生活性服务业方面，我国还将构建数智便民服务圈；鼓励具备条件的地方探索建设智慧养老院；打造智能辅助诊疗系统，推广智能健康助手应用，创新居家诊疗、个性化药械研制等服务模式。",
-    "age_h": 1.0
+    "age_h": 1.4
    },
    {
     "title": "商务部：明年将进一步优化消费品以旧换新政策实施机制",
@@ -2100,7 +2518,7 @@
     "weight": 7,
     "time": "2026-12-24T16:03:20+08:00",
     "raw": "在商务部今天举行的例行新闻发布会上，新闻发言人介绍，2027年商务部将把实施扩大内需战略和就业优先战略摆在突出位置，强化精准分类施策，推动消费扩容提质，进一步巩固消费对经济发展的主引擎作用。",
-    "age_h": 1.0
+    "age_h": 1.4
    },
    {
     "title": "中国贸促会回应美国国会审议通过《2026年出口管制现代化法案》",
@@ -2110,120 +2528,40 @@
     "weight": 7,
     "time": "2026-12-24T16:19:37+08:00",
     "raw": "中新网12月24日电 据中国国际贸易促进委员会官网消息，中国贸促会新闻发言人24日就美国国会审议通过《2026年出口管制现代化法案》发表谈话。",
-    "age_h": 0.7
-   }
-  ],
-  "政策与地缘": [
+    "age_h": 1.1
+   },
    {
     "title": "油价迎年内最后一次调整 加满一箱油预计省10.5元",
     "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754138.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
+    "source": "中新网·财经",
+    "cat": "财经与投资",
+    "weight": 7,
     "time": "2026-12-24T16:24:37+08:00",
     "raw": "中新网北京12月24日电(记者 张尼)据国家发改委消息，根据国际市场油价变化情况，自12月24日24时起，国内汽、柴油(标准品)价格每吨分别下调275元、270元。",
-    "age_h": 0.6
-   },
-   {
-    "title": "2027年度载人航天飞行任务标识征集活动启动",
-    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754141.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:25:29+08:00",
-    "raw": "中新网12月24日电 据“中国载人航天”微信公众号消息，12月24日，中国载人航天工程办公室启动2027年度载人航天飞行任务标识征集活动。",
-    "age_h": 0.6
-   },
-   {
-    "title": "聚焦数字经济、人工智能等领域，新职业征集启动！",
-    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754153.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:26:25+08:00",
-    "raw": "记者从人力资源社会保障部了解到，2027年度新职业征集工作今天启动，面向社会各级各类法人单位和个人开放申报，征集持续到2027年1月21日。",
-    "age_h": 0.6
-   },
-   {
-    "title": "从神舟、天舟到梦舟、轻舟、揽月，2027年度中国载人航天飞行任务公布",
-    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754157.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:31:02+08:00",
-    "raw": "中新网北京12月24日电 中国载人航天工程办公室24日发布2027年度载人航天飞行任务标识征集活动公告，并公布了2027年度载人航天飞行任务基本情况。根据公告，2027年，中国将开展神舟二十五号、神舟二十六号载人飞行任务，天舟十一号飞行任务，嫦娥七号飞行任务，以及梦舟一号、轻舟一号、长征十号运载火箭技术验证、揽月一号飞行试验任务。",
-    "age_h": 0.5
-   },
-   {
-    "title": "宁夏西吉县6名地震伤员已全部出院",
-    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754158.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:31:18+08:00",
-    "raw": "12月14日甘肃会宁5.8级地震共造成宁夏固原市西吉县6名群众受伤。地震当天，6名伤员被及时送往医院救治。据介绍，6名伤员病情分级均为轻症，其中3人在入院三天内出院，另外3人分别于21日、23日、24日出院。目前，西吉县地震灾害伤员已全部出院。",
-    "age_h": 0.5
-   },
-   {
-    "title": "检察机关依法分别对刘升勤、高尚、段庆、张爱红提起公诉",
-    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754156.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:32:52+08:00",
-    "raw": "中新网12月24日电 据最高人民检察院微信公众号消息，日前，检察机关依法分别对刘升勤、高尚、段庆、张爱红提起公诉。",
-    "age_h": 0.5
+    "age_h": 1.1
    },
    {
     "title": "东方雨虹董事长李卫国的“四个尽可能”，说透了穿越周期的底层逻辑",
     "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754083.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
+    "source": "中新网·财经",
+    "cat": "财经与投资",
+    "weight": 7,
     "time": "2026-12-24T16:36:22+08:00",
     "raw": "“尽可能努力一点，尽可能节省一点，尽可能专注本公司主业，尽可能把该赚的钱赚到手。”",
+    "age_h": 0.9
+   },
+   {
+    "title": "广东：到2028年底规上工业企业实现AI应用全覆盖",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754190.shtml",
+    "source": "中新网·财经",
+    "cat": "财经与投资",
+    "weight": 7,
+    "time": "2026-12-24T17:02:32+08:00",
+    "raw": "中新社广州12月24日电 (记者 程景伟)广东省副省长王胜24日在省政府举行的新闻发布会上称，全省规模以上工业企业到2027年底将实现数字化转型全覆盖，到2028年底将实现人工智能应用全覆盖。",
     "age_h": 0.4
-   },
-   {
-    "title": "赓续立德树人初心 东南大学原创话剧《燃灯》焕新上演",
-    "link": "https://www.chinanews.com.cn/edu/2026/12-24/10754170.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:50:03+08:00",
-    "raw": "中新网南京12月24日电(吴涵玉 徐珊珊)东南大学原创话剧《燃灯》23日在九龙湖校区焦廷标馆焕新展演。该剧以中国工程院院士孙伟为原型，讲述其毕生致力于中国土木工程材料教育与科技事业的故事，生动诠释“燃灯启智、铸材明德、求真创新、至诚报国”的“燃灯”精神。",
-    "age_h": 0.2
-   },
-   {
-    "title": "今年中国五类火灾隐患和消防安全违法行为突出",
-    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754146.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:50:59+08:00",
-    "raw": "中新社北京12月24日电 (记者 郭超凯)中国国家消防救援局新闻发言人、消防监督司副司长王天瑞24日在北京表示，目前，今年全国共发生重大火灾3起、较大火灾61起。",
-    "age_h": 0.2
-   },
-   {
-    "title": "百年越剧何以至今仍能触动人心？",
-    "link": "https://www.chinanews.com.cn/cul/2026/12-24/10754139.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:51:53+08:00",
-    "raw": "中新网北京12月24日电(记者 刘越)12月22日晚，由浙江省文化广电和旅游厅指导、浙江小百花越剧院主办的“致越剧·正青春”致敬越剧诞生120周年主题晚会在北京中央歌剧院上演。作为“传百廿越韵 承时代新声”系列活动的集中呈现，这台荟萃越剧120年艺术精华的晚会，向首都观众全景呈现了越剧百廿传承发展的整体风貌。",
-    "age_h": 0.2
-   },
-   {
-    "title": "上海：行业协会携手平台发布“上海的士”探索巡网融合",
-    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754089.shtml",
-    "source": "中新网·要闻",
-    "cat": "政策与地缘",
-    "weight": 8,
-    "time": "2026-12-24T16:53:39+08:00",
-    "raw": "中新网上海12月24日电 (记者 陈静)24日，上海市出租汽车暨汽车租赁行业协会与高德打车共同发布“上海的士”项目。",
-    "age_h": 0.2
-   },
+   }
+  ],
+  "政策与地缘": [
    {
     "title": "中国科学院院士俞大鹏：应追求“有用的量子优越性”",
     "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754090.shtml",
@@ -2232,7 +2570,7 @@
     "weight": 8,
     "time": "2026-12-24T16:53:59+08:00",
     "raw": "中新网上海12月24日电 (记者 陈静)2026量子产业大会(下称：大会)23日在上海举办。中国科学院院士俞大鹏指出，当前的量子优越性多集中于特定数学问题，缺乏通用性，仍属于专用量子模拟器，下一阶段应追求“有用的量子优越性”。",
-    "age_h": 0.2
+    "age_h": 0.6
    },
    {
     "title": "致敬，奋战开局之年的科学家们",
@@ -2242,7 +2580,7 @@
     "weight": 8,
     "time": "2026-12-24T16:56:47+08:00",
     "raw": "致敬，奋战开局之年的科学家们(弘扬科学家精神·年终特别报道)",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "第172次中老缅泰湄公河联合巡逻执法行动启动",
@@ -2252,7 +2590,7 @@
     "weight": 8,
     "time": "2026-12-24T16:59:07+08:00",
     "raw": "新华社昆明12月24日电(记者庄北宁)记者从云南省公安厅水上巡逻总队获悉，12月23日，中方53107艇、53108艇、53109艇、老方001艇和缅方171艇组成编队从中国西双版纳关累警务码头启航，开启第172次中老缅泰湄公河联合巡逻执法行动。",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "（乡村行·看振兴）科技入桑园 广西宾阳蚕桑产业走出生态增收路",
@@ -2262,7 +2600,7 @@
     "weight": 8,
     "time": "2026-12-24T16:59:21+08:00",
     "raw": "中新网南宁12月24日电 题：科技入桑园 广西宾阳蚕桑产业走出生态增收路",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "广东发布会释放信号：广货升级瞄准美好生活",
@@ -2272,7 +2610,7 @@
     "weight": 8,
     "time": "2026-12-24T16:59:21+08:00",
     "raw": "中新网广州12月24日电 (记者 殷春永 程景伟)“凡是能够实现和满足人民对美好生活向往的产品和服务永远有市场。”在广东省人民政府新闻办公室24日举行的新闻发布会上，广东省副省长王胜称，广东传统制造业，比如家电、家居、纺织服装、食品玩具等传统制造业在为实现人民对美好生活向往上发挥着重要作用。",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "广东：到2028年底全省规上工业企业实现AI应用全覆盖",
@@ -2282,7 +2620,7 @@
     "weight": 8,
     "time": "2026-12-24T16:59:31+08:00",
     "raw": "中新网广州12月24日电 (记者 殷春永 程景伟)广东省人民政府新闻办公室24日在广州举行新闻发布会，广东省副省长王胜在会上称，广东全省规模以上工业企业到2027年底将实现数字化转型全覆盖，到2028年底将实现人工智能应用全覆盖。",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "一副翻译耳机、一张菜单 重庆入境游便利化功夫下在细微处",
@@ -2292,7 +2630,7 @@
     "weight": 8,
     "time": "2026-12-24T17:00:08+08:00",
     "raw": "中新网重庆12月24日电 题：一副翻译耳机、一张菜单 重庆入境游便利化功夫下在细微处",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "贵州凯里：为特殊儿童搭建起“医教康”融合模式",
@@ -2302,7 +2640,7 @@
     "weight": 8,
     "time": "2026-12-24T17:00:10+08:00",
     "raw": "中新网贵州凯里12月24日电 (曾琪男)上午先做经颅磁治疗，再进教室上课；午休后进行言语训练和物理治疗，放学后再接受中医特色康复。在贵州省黔东南苗族侗族自治州凯里市中医医院的特殊教育教学点，治疗、康复训练和课堂学习被安排在同一张课表上，这一新模式，让特殊儿童无需在医院和学校之间来回奔波。",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "2026年前11月贵州农村快递投递量4.94亿件",
@@ -2312,7 +2650,7 @@
     "weight": 8,
     "time": "2026-12-24T17:00:12+08:00",
     "raw": "中新网贵阳12月24日电 (石小杰)贵州省政府新闻办24日举行贵州深化农村客货邮融合发展新闻发布会。贵州省交通运输厅党委委员、副厅长黄强在发布会上说，2026年1月至11月，贵州省农村快递投递量4.94亿件，其中35个重点县占比约48%，农村寄递服务逐步从“有没有”向“好不好、稳不稳”转变。",
-    "age_h": 0.1
+    "age_h": 0.5
    },
    {
     "title": "广西加快构建“北上广研发+广西集成+东盟应用”科创新路径",
@@ -2322,7 +2660,7 @@
     "weight": 8,
     "time": "2026-12-24T17:00:26+08:00",
     "raw": "中新网南宁12月24日电(记者 杨陈)广西官方24日召开新闻发布会介绍，2026年，广西加快构建“北上广研发+广西集成+东盟应用”科技创新路径，因地制宜发展新质生产力，全社会研发经费投入同比增长9.9%、排全国第9位。",
-    "age_h": 0.0
+    "age_h": 0.5
    },
    {
     "title": "安徽加强未来产业立法研究 推动涉外法律服务更可及",
@@ -2332,7 +2670,7 @@
     "weight": 8,
     "time": "2026-12-24T17:01:22+08:00",
     "raw": "中新网合肥12月24日电 (记者 张俊)记者24日从安徽省人民政府新闻办公室举行的新闻发布会上获悉，安徽将加强量子科技、具身智能等未来产业立法研究；推动涉外法律服务更可及，为皖企架好“出海桥梁”。",
-    "age_h": 0.0
+    "age_h": 0.5
    },
    {
     "title": "2026年重庆企业“体系出海”",
@@ -2342,7 +2680,7 @@
     "weight": 8,
     "time": "2026-12-24T17:01:22+08:00",
     "raw": "中新网重庆12月24日电(闫沁波)2026年，重庆企业出海的故事，发生在港口之外的许多地方。",
-    "age_h": 0.0
+    "age_h": 0.5
    },
    {
     "title": "湖南“90后”小伙扎根广西深山14载 守护桥隧路基安全",
@@ -2352,7 +2690,7 @@
     "weight": 8,
     "time": "2026-12-24T17:01:24+08:00",
     "raw": "中新网广西柳州12月24日电 题：湖南“90后”小伙扎根广西深山14载 守护桥隧路基安全",
-    "age_h": 0.0
+    "age_h": 0.5
    },
    {
     "title": "双节期间广深港高铁跨境客流预计达93.1万人次",
@@ -2362,17 +2700,107 @@
     "weight": 8,
     "time": "2026-12-24T17:01:26+08:00",
     "raw": "中新网深圳12月24日电(索有为 马鑫宇 麦静雯)随着元旦节日和香港公众假期临近，深港两地跨境出行需求显著攀升。据深圳铁路24日发布的消息，双节期间(2026年12月24日至27日、2027年1月1日至3日)，广深港高铁预计运送跨境客流达93.1万人次，其中香港西九龙站往内地方向客流预计45.1万人次，内地往香港西九龙站方向客流预计48万人次。",
-    "age_h": 0.0
+    "age_h": 0.5
    },
    {
-    "title": "美收紧芯片出口管制得不偿失",
-    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10753916.shtml",
-    "source": "中新网·国际",
+    "title": "73岁香港“鬼网猎人”陈天明：做守护深海的“火车头”",
+    "link": "https://www.chinanews.com.cn/dwq/2026/12-24/10754145.shtml",
+    "source": "中新网·要闻",
     "cat": "政策与地缘",
-    "weight": 7,
-    "time": "2026-12-24T09:49:12+08:00",
-    "raw": "美东时间12月21日，美国国会审议通过《2026年出口管制现代化法案》。该法案整合了此前提出的多项芯片出口管制提案，涵盖先进芯片出口审批、芯片流向核验、半导体制造设备出口管制等方面，被业界普遍认为是近年来美国针对人工智能(AI)芯片出口管制最全面的一次收紧。",
-    "age_h": 7.2
+    "weight": 8,
+    "time": "2026-12-24T17:02:30+08:00",
+    "raw": "中新社香港12月24日电 题：73岁香港“鬼网猎人”陈天明：做守护深海的“火车头”",
+    "age_h": 0.4
+   },
+   {
+    "title": "两岸（平潭）职业资格一体化服务中心深圳分中心成立",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754191.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:02:34+08:00",
+    "raw": "中新社深圳12月24日电 (记者 索有为)两岸(平潭)职业资格一体化服务中心深圳分中心24日正式成立，这是深圳设立的服务广大台胞台企的又一重要平台。",
+    "age_h": 0.4
+   },
+   {
+    "title": "北京向民间资本推介102个项目 总投资超1080亿元",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754192.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:02:36+08:00",
+    "raw": "中新社北京12月24日电 (记者 吕少威)记者24日从北京市发展和改革委员会获悉，今年北京拟向民间资本公开推介的第二批重点领域项目共102个，总投资约1082亿元人民币，拟引入民间资本投资约499亿元。",
+    "age_h": 0.4
+   },
+   {
+    "title": "银川数字经济积蓄发展新动能 规上企业151家",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754193.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:02:42+08:00",
+    "raw": "中新社银川12月24日电 (记者 李佩珊)“我们抢抓‘东数西算’战略机遇，数字经济规模持续壮大，获批中国西北首个国家人工智能产业创新应用先导区，以数字赋能带动产业迭代升级。”12月24日，宁夏银川市代市长马秀兰在银川如是说。",
+    "age_h": 0.4
+   },
+   {
+    "title": "医学专家：创新药物广泛应用推动中国肿瘤整体治疗水平跃升",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-24/10754194.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:03:48+08:00",
+    "raw": "中新社北京12月24日电 (记者 李纯)中国医学科学院肿瘤医院副院长李宁24日在北京表示，创新药物的广泛应用，切实推动了中国肿瘤整体治疗水平的跃升。",
+    "age_h": 0.4
+   },
+   {
+    "title": "维森特·索托宣誓就任菲律宾第16任副总统",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754176.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:03:48+08:00",
+    "raw": "中新网马尼拉12月24日电 据菲律宾媒体报道，菲律宾新任副总统维森特·索托24日宣誓就职，接替此前遭弹劾定罪并免职的莎拉·杜特尔特，任期至2028年6月30日。",
+    "age_h": 0.4
+   },
+   {
+    "title": "香江观澜：“香港女儿”黎家盈，为香港青年种下新的种子",
+    "link": "https://www.chinanews.com.cn/dwq/2026/12-24/10754197.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:03:52+08:00",
+    "raw": "中新社香港12月24日电 题：“香港女儿”黎家盈，为香港青年种下新的种子",
+    "age_h": 0.4
+   },
+   {
+    "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
+    "link": "https://www.chinanews.com.cn/gn/2026/12-24/10754202.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:07:12+08:00",
+    "raw": "中央纪委国家监委网站讯 元旦、春节将至，落实中央八项规定精神必须“咬定青山不放松”，寸步不让、一抓到底。日前，中央纪委国家监委对6起违反中央八项规定精神典型问题进行公开通报。具体如下：",
+    "age_h": 0.4
+   },
+   {
+    "title": "笔墨不枯燥 吉林大学共创式书法课圈粉学生",
+    "link": "https://www.chinanews.com.cn/cul/2026/12-24/10754093.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:10:52+08:00",
+    "raw": "中新网长春12月24日电 (记者 郭佳)在吉林大学，书法课不总是从执笔、临摹开始。学生可以畅所欲言、大胆提问，也可以将自己的创意带进课堂；老师顺着年轻人的兴趣，会把话题引向笔墨背后的艺术与历史。",
+    "age_h": 0.3
+   },
+   {
+    "title": "新冷空气将致广东部分地区出现0℃以下低温天气",
+    "link": "https://www.chinanews.com.cn/sh/2026/12-24/10754198.shtml",
+    "source": "中新网·要闻",
+    "cat": "政策与地缘",
+    "weight": 8,
+    "time": "2026-12-24T17:13:18+08:00",
+    "raw": "中新网广州12月24日电 (记者 王坚)来自北方的新一股中等偏强冷空气24日白天开始影响粤北，将终止广东的气温回升，并让广东再次出现明显的气温下降，部分地区将出现0℃以下低温天气，农业、畜牧、水产业需积极采取防寒防冻措施。",
+    "age_h": 0.3
    },
    {
     "title": "日本学者：日政府“再军事化”影响向多个领域扩散",
@@ -2382,7 +2810,7 @@
     "weight": 7,
     "time": "2026-12-24T09:53:35+08:00",
     "raw": "视频丨日本学者：日政府“再军事化”影响向多个领域扩散",
-    "age_h": 7.2
+    "age_h": 7.6
    },
    {
     "title": "记者手记丨从稻田到路灯 中印尼地方合作点亮巴厘乡村",
@@ -2392,7 +2820,7 @@
     "weight": 7,
     "time": "2026-12-24T10:09:20+08:00",
     "raw": "新华社印度尼西亚巴厘岛12月23日电 记者手记｜从稻田到路灯 中印尼地方合作点亮巴厘乡村",
-    "age_h": 6.9
+    "age_h": 7.3
    },
    {
     "title": "海外博主看中国 | 中国——让我看见人类的更多可能",
@@ -2402,7 +2830,7 @@
     "weight": 7,
     "time": "2026-12-24T10:14:42+08:00",
     "raw": "随着越来越多外国游客走进中国，他们对中国的认识也在发生变化。澳大利亚旅行博主纳吉布在分享自己的中国旅行见闻时，从中国普通人的日常生活谈到中国现代化的发展成就，并坦言，中国之行让他重新审视自己过去对西方社会和现代文明的认知。",
-    "age_h": 6.8
+    "age_h": 7.2
    },
    {
     "title": "2026年，世界都在流行什么词？全球年度字词盘点来了",
@@ -2412,7 +2840,7 @@
     "weight": 7,
     "time": "2026-12-24T10:20:38+08:00",
     "raw": "中新网12月24日电 2026年即将过去，世界各地的人们如何形容这一年？随着多国年度汉字和年度词汇评选结果陆续揭晓，不同的年度字词描绘出各地民众这一年的切身感受，也折射出世界正在经历的变化。",
-    "age_h": 6.7
+    "age_h": 7.1
    },
    {
     "title": "菲律宾中部朗布隆省近一个月逾250只海龟死亡",
@@ -2422,7 +2850,7 @@
     "weight": 7,
     "time": "2026-12-24T10:54:59+08:00",
     "raw": "中新社马尼拉12月24日电(记者 周璟)据菲律宾媒体23日报道，菲中部朗布隆省近一个月以来发现逾250只海龟死亡，包括绿海龟、玳瑁和丽龟等珍稀物种。目前，相关部门尚未查明海龟大量死亡的原因。",
-    "age_h": 6.1
+    "age_h": 6.6
    },
    {
     "title": "波兰采购价值约20亿美元火控雷达",
@@ -2432,7 +2860,7 @@
     "weight": 7,
     "time": "2026-12-24T10:55:33+08:00",
     "raw": "中新社北京12月24日电 华沙消息：波兰军备局23日签署合同，采购46部多功能火控雷达，价值约83亿兹罗提(约合20亿美元)。",
-    "age_h": 6.1
+    "age_h": 6.6
    },
    {
     "title": "法国2027年举债规模预计将达3400亿欧元",
@@ -2442,7 +2870,7 @@
     "weight": 7,
     "time": "2026-12-24T10:56:01+08:00",
     "raw": "中新网巴黎12月24日电(龚梦婷)据法国媒体报道，法国官方机构当地时间22日表示，在财政赤字高企和利率飙升的背景下，法国预计将于2027年在市场上举债3400亿欧元。这一金额打破了2026年创下的3100亿欧元年度发债纪录。",
-    "age_h": 6.1
+    "age_h": 6.5
    },
    {
     "title": "新加坡警方开枪击毙危险驾驶巴士司机",
@@ -2452,7 +2880,7 @@
     "weight": 7,
     "time": "2026-12-24T10:59:41+08:00",
     "raw": "中新社北京12月24日电 新加坡消息：新加坡警方24日凌晨发布消息称，一名40岁的印度籍巴士司机23日晚在多条高速公路上危险驾驶，并连续撞击其他车辆。警方在多次警告无效后开枪制止，该司机随后因伤势过重死亡。",
-    "age_h": 6.1
+    "age_h": 6.5
    },
    {
     "title": "墨西哥作家因“读者杀人”遭逮捕引发众怒 检方撤销指控",
@@ -2462,7 +2890,7 @@
     "weight": 7,
     "time": "2026-12-24T11:00:35+08:00",
     "raw": "中新网北京12月24日电 墨西哥城消息：当地时间23日，在恐怖小说作家塞尔吉奥-赫苏斯·罗德里格斯被捕引发强烈抗议后，墨西哥检方撤销了对他的刑事指控。此前，检方指控他的一部小说煽动谋杀。",
-    "age_h": 6.0
+    "age_h": 6.5
    },
    {
     "title": "墨西哥恰帕斯州发生客车坠沟事故致十余人死亡",
@@ -2472,7 +2900,7 @@
     "weight": 7,
     "time": "2026-12-24T11:02:15+08:00",
     "raw": "中新社北京12月24日电 墨西哥城消息：当地时间23日，墨西哥恰帕斯州发生一起公共客车坠沟事故，造成十余人死亡。",
-    "age_h": 6.0
+    "age_h": 6.4
    },
    {
     "title": "筑墙设卡，暴露霸权焦虑 | 新漫评",
@@ -2482,7 +2910,7 @@
     "weight": 7,
     "time": "2026-12-24T13:14:23+08:00",
     "raw": "当地时间12月17日，美国众议院以405票赞成、7票反对的结果，通过《2026年网联汽车安全法案》，拟至少在2042年之前将中国汽车拒之门外。此前一天，参议院已通过该法案。",
-    "age_h": 3.8
+    "age_h": 4.2
    },
    {
     "title": "朝鲜发布备忘录揭露日本新军国主义危险意图",
@@ -2492,7 +2920,7 @@
     "weight": 7,
     "time": "2026-12-24T13:15:33+08:00",
     "raw": "中新社北京12月24日电 平壤消息：朝中社24日报道，朝鲜外务省22日发布备忘录，揭露日本新军国主义的危险意图。",
-    "age_h": 3.8
+    "age_h": 4.2
    },
    {
     "title": "阿富汗称对巴基斯坦发动报复性空袭",
@@ -2502,7 +2930,7 @@
     "weight": 7,
     "time": "2026-12-24T13:16:05+08:00",
     "raw": "中新社北京12月24日电 综合消息：阿富汗军方当地时间23日晚对巴基斯坦开伯尔—普什图省北瓦济里斯坦地区发动报复性空袭，摧毁一处联合情报设施。",
-    "age_h": 3.8
+    "age_h": 4.2
    },
    {
     "title": "巴西外交部谴责美国威胁对古巴动武言论",
@@ -2512,7 +2940,7 @@
     "weight": 7,
     "time": "2026-12-24T13:16:41+08:00",
     "raw": "中新社北京12月24日电 巴西利亚消息：巴西外交部当地时间23日发表声明，谴责美国近期威胁对古巴使用武力的言论。",
-    "age_h": 3.8
+    "age_h": 4.2
    },
    {
     "title": "日媒：美军驻留经费日方负担全貌曝光 总额约1.66万亿日元",
@@ -2522,7 +2950,7 @@
     "weight": 7,
     "time": "2026-12-24T13:38:23+08:00",
     "raw": "中新网12月24日电 据日本共同社报道， 关于日美两国政府达成实质性协议的2027年度起5年间的驻日美军驻留经费，日方承担部分于23日曝光。在建造“驻日美军新司令部办公楼”相关费用上，列入了2250亿日元。",
-    "age_h": 3.4
+    "age_h": 3.8
    },
    {
     "title": "朝鲜发布备忘录 揭批日本加速转向战争国家罪行",
@@ -2532,7 +2960,7 @@
     "weight": 7,
     "time": "2026-12-24T13:38:33+08:00",
     "raw": "中新网12月24日电 据朝中社24日报道，朝鲜外务省日前发布备忘录，揭露日本自战败以来借国际形势变化不断将军事安全政策向攻击型转变、逐步摆脱战败国政治军事束缚、加速转向战争国家的罪行，以及日本新军国主义的危险性。",
-    "age_h": 3.4
+    "age_h": 3.8
    },
    {
     "title": "特朗普：俄乌圣诞停火已生效 期待双方全面履行承诺",
@@ -2542,7 +2970,7 @@
     "weight": 7,
     "time": "2026-12-24T14:15:39+08:00",
     "raw": "中新网12月24日电 综合报道，美国总统特朗普当地时间23日在社交媒体上发文称，俄罗斯与乌克兰之间的圣诞停火已生效，期待俄乌双方全面履行停火承诺。",
-    "age_h": 2.8
+    "age_h": 3.2
    },
    {
     "title": "也门政府军与胡塞武装在塔伊兹省持续激战",
@@ -2552,7 +2980,7 @@
     "weight": 7,
     "time": "2026-12-24T14:40:13+08:00",
     "raw": "中新社北京12月24日电 萨那消息：也门政府军当地时间23日通报称，在该国西南部塔伊兹省击退也门胡塞武装多轮进攻。随着本月以来当地战事升级，也门政府23日呼吁联合国安理会紧急介入，推动解除胡塞武装对该省城市的封锁。",
-    "age_h": 2.4
+    "age_h": 2.8
    },
    {
     "title": "西藏偏远又封闭？巴基斯坦记者：假消息！｜新闻会客厅",
@@ -2562,7 +2990,7 @@
     "weight": 7,
     "time": "2026-12-24T14:40:51+08:00",
     "raw": "中新网北京12月24日电 题：西藏偏远又封闭？巴基斯坦记者：假消息！",
-    "age_h": 2.4
+    "age_h": 2.8
    },
    {
     "title": "尹锡悦涉嫌违法接受民调服务案终审被判无罪",
@@ -2572,7 +3000,7 @@
     "weight": 7,
     "time": "2026-12-24T14:45:49+08:00",
     "raw": "中新网12月24日电 据韩联社报道，韩国前总统尹锡悦涉嫌违法接受民调服务案24日迎来终审宣判，尹锡悦被判无罪。",
-    "age_h": 2.3
+    "age_h": 2.7
    },
    {
     "title": "绍什基奇被提名为塞尔维亚总理候选人",
@@ -2582,7 +3010,7 @@
     "weight": 7,
     "time": "2026-12-24T15:07:48+08:00",
     "raw": "中新网12月24日电 综合外媒报道，塞尔维亚代总统丘皮奇23日提名塞国家银行前行长德扬·绍什基奇为总理候选人。",
-    "age_h": 1.9
+    "age_h": 2.3
    },
    {
     "title": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
@@ -2592,7 +3020,7 @@
     "weight": 7,
     "time": "2026-12-24T16:14:37+08:00",
     "raw": "中新网12月24日电 据路透社报道，当地时间23日，乌克兰总统泽连斯基接受美国Axios新闻网采访时表示，乌方已告知特朗普政府，愿意将与俄罗斯的节日停火延长至1月8日之后。",
-    "age_h": 0.8
+    "age_h": 1.2
    },
    {
     "title": "巴基斯坦西北部一村庄发生爆炸 至少10人死亡",
@@ -2602,7 +3030,7 @@
     "weight": 7,
     "time": "2026-12-24T16:15:29+08:00",
     "raw": "中新网12月24日电 综合外媒报道，当地时间24日，巴基斯坦西北部一村庄发生爆炸，造成至少10人死亡、多人受伤。",
-    "age_h": 0.8
+    "age_h": 1.2
    }
   ]
  }
