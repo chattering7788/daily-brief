@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sources import PER_SECTION
+from sources import TOTAL_MIN, TOTAL_MAX, FALLBACK_PER
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(BASE, "data")
@@ -79,9 +79,13 @@ def build_prompt(cands):
 
 {listing}
 
-读者只要「能变成行动或钱」的信息，纯新闻价值的东西一律不要。任务：
+读者只要「能变成行动或钱」的信息，纯新闻价值的东西一律不要。
 
-1. 每个板块只选 {PER_SECTION} 条，共 {PER_SECTION * 4} 条。筛选标准从「重要」换成「可操作」：
+1. 条数不固定，先判断重要性和影响范围，再决定每个板块写几条：
+   - 出现「重大」事件（影响全球或多国、改变规则、金额巨大、技术代际突破）时，该板块可以写到 6-8 条；
+   - 平稳的日子，该板块 2-3 条就够，宁缺毋滥；
+   - 全篇总数控制在 {TOTAL_MIN}-{TOTAL_MAX} 条之间，不要为了凑数把次要信息写进来。
+   筛选标准是「可操作」，不是「重要」：
    - 套利窗口：技术破解/解锁带来的价值重估、区域价差、停产涨价、抢跑发售、监管截止日、
      以及因时区差产生的可操作窗口（海外已发生、国内还没反应的时间差）。
      判断依据是「有人已经因此赚到钱」或「现在动手还来得及」。
@@ -89,18 +93,23 @@ def build_prompt(cands):
    - 财经与投资：只留有数字和因果的（价差、资金流向、政策落地），不要股价点评和"专家称"。
    - 政策与地缘：只留会改变商业预期的（管制、关税、监管落地、冲突升级），不要礼节性外事活动。
    注意时区：所有时间都要换算成北京时间，并写明"你看到时已经过去多久"。
-2. 每条写一个中文标题（不超过 30 字，不要照译英文语序），
-   再写 50-80 字摘要：说清发生了什么 + 为什么值得关注 / 怎么用。不要复述标题，不要"据悉""据报道"。
-3. 「套利窗口」板块的每一条，额外加一个 window 字段（12 字以内），说明窗口状态，
+2. 每条必须打两个标签，这是读者判断"要不要看"的主要依据：
+   - level：「重大」/「重要」/「参考」三选一。重大 = 会改变格局、涉及巨额资金、或规则变更。
+   - scope：「全球」/「区域」/「行业」/「公司」四选一，表示影响波及范围。
+   同一板块内按 level 从重到轻排列。
+3. 摘要长度跟着 level 走：重大 80-120 字（要写清影响和后续关注点），重要 50-80 字，参考 40-60 字。
+   说清发生了什么 + 为什么值得关注 / 怎么用。不要复述标题，不要"据悉""据报道"。
+4. 「套利窗口」板块的每一条，额外加一个 window 字段（12 字以内），说明窗口状态，
    例如 "窗口已关闭"、"还剩约 3 天"、"价差仍在扩大"、"国内尚未跟进"。其他板块不用这个字段。
-4. 额外写 3 条「今日要点」，每条 60-90 字，只讲最该知道的三件事。
+5. 额外写 3 条「今日要点」，每条 60-90 字，只讲最该知道的三件事。
 
 只输出 JSON，不要任何解释和 markdown 代码块，结构：
 {{
   "brief": ["要点1", "要点2", "要点3"],
   "sections": [
-    {{"name": "AI 与前沿技术", "items": [
-      {{"title": "中文标题", "summary": "摘要", "source": "来源名", "tag": "2-4字标签", "url": "原文链接", "window": "仅套利窗口板块填"}}
+    {{"name": "套利窗口", "items": [
+      {{"title": "中文标题", "summary": "摘要", "source": "来源名", "tag": "2-4字标签",
+        "level": "重大", "scope": "全球", "url": "原文链接", "window": "仅套利窗口板块填"}}
     ]}}
   ]
 }}
@@ -163,12 +172,14 @@ def fallback(cands):
     sections = []
     for name, en in SECTIONS:
         items = []
-        for it in sorted(cands.get(name, []), key=score, reverse=True)[:PER_SECTION]:
+        for it in sorted(cands.get(name, []), key=score, reverse=True)[:FALLBACK_PER]:
             items.append({
                 "title": it["title"],
                 "summary": (it.get("raw") or "")[:140] or "（待摘要）",
                 "source": it["source"],
                 "tag": name[:2],
+                "level": "参考",
+                "scope": "行业",
                 "url": it["link"],
                 "time": f"{int(it['age_h'])} 小时前" if it.get("age_h") else "今日",
                 "window": "",

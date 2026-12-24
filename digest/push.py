@@ -34,7 +34,9 @@ def build_markdown(d):
     for sec in d["sections"]:
         lines.append(f"### {sec['name']}（{len(sec['items'])} 条）")
         for it in sec["items"]:
-            lines.append(f"- **{it['title']}**　<sub>{it['source']}</sub>")
+            lv = it.get("level", "")
+            mark = "【重大】" if lv == "重大" else ""
+            lines.append(f"- {mark}**{it['title']}**　<sub>{it['source']} · {it.get('scope','')}</sub>")
             if it.get("summary"):
                 lines.append(f"  {it['summary']}")
         lines.append("")
@@ -55,7 +57,8 @@ def build_plain(d):
     for sec in d["sections"]:
         parts.append(f"【{sec['name']}】")
         for it in sec["items"]:
-            parts.append(f"· {it['title']}")
+            mark = "[重大] " if it.get("level") == "重大" else ""
+            parts.append(f"· {mark}{it['title']}")
         parts.append("")
     if os.getenv("PAGES_URL"):
         parts.append(os.getenv("PAGES_URL"))

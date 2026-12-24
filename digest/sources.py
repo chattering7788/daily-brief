@@ -111,5 +111,7 @@ HN_API = "https://hacker-news.firebaseio.com/v0"
 # 本机自有代理时可填，如 "http://127.0.0.1:7890"；留空则直连
 PROXY = ""
 
-# 每个板块最多放几条
-PER_SECTION = 4
+# 每日总条数的软性区间：重大事件多时放宽，平淡时收窄
+TOTAL_MIN, TOTAL_MAX = 14, 24
+# 兜底模式（无 LLM）下每板块取几条
+FALLBACK_PER = 4

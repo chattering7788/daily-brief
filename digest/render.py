@@ -52,6 +52,11 @@ article h3 a:hover{color:#9c3a2f}
 article p{font-size:14px;color:#4d4741;line-height:1.82}
 .meta{margin-top:10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:11px;color:#918879}
 .meta .src{background:#eee9e1;color:#5c554d;padding:2px 8px;border-radius:2px;letter-spacing:.03em}
+.meta .lv{padding:2px 8px;border-radius:2px;letter-spacing:.05em;font-weight:500}
+.meta .lv1{background:#9c3a2f;color:#fff}
+.meta .lv2{background:#f0dcd8;color:#8c2f24}
+.meta .lv3{background:#f2eee7;color:#8a8175}
+.meta .sc{border:1px solid #d9d1c6;color:#6f6862;padding:1px 7px;border-radius:2px;letter-spacing:.04em}
 .meta .tag{color:#9c3a2f;border:1px solid #dcc9c4;padding:1px 7px;border-radius:2px;letter-spacing:.04em}
 .meta .dot{color:#cfc6b9}
 .meta .win{background:#f3e9e6;color:#9c3a2f;padding:2px 8px;border-radius:2px;letter-spacing:.04em}
@@ -89,6 +94,9 @@ def render(d):
     for sec in d["sections"]:
         arts = []
         for i, it in enumerate(sec["items"], 1):
+            lv = it.get("level", "")
+            lv_cls = {"重大": "lv1", "重要": "lv2"}.get(lv, "lv3")
+            sc = it.get("scope", "")
             arts.append(f"""
       <article>
         <div class="num">{i:02d}</div>
@@ -96,6 +104,8 @@ def render(d):
           <h3><a href="{esc(it.get('url',''))}" target="_blank" rel="noopener">{esc(it['title'])}</a></h3>
           <p>{esc(it['summary'])}</p>
           <div class="meta">
+            <span class="lv {lv_cls}">{esc(lv)}</span>
+            <span class="sc">{esc(sc)}</span>
             <span class="src">{esc(it['source'])}</span>
             <span>{esc(it.get('time','今日'))}</span>
             <span class="dot">·</span>
