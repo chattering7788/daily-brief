@@ -1,44 +1,78 @@
 {
  "brief": [
-  "美中贸易休战延长六个月至2027年7月，短期缓解芯片管制升级风险，但特朗普仍在权衡更严芯片限制；同时新加坡对涉嫌英伟达芯片走私的Megaspeed提起刑事指控，超微电脑被曝成对华芯片走私后门，合规风险正在从政策层落到具体公司。",
-  "台积电2nm/3nm/5nm产能利用率达97%，AI数据中心客户几乎无余量，先进制程供给瓶颈强化；华尔街回购创1.2万亿美元纪录，芯片与硬件公司接棒大型科技巨头，资金正从AI资本开支叙事转向现金流回报。",
-  "SpaceX确认在乌克兰限制星链速度以阻止无人机使用，并推进1.8万亿美元IPO；特朗普家族加密项目在数字资产下跌中蒸发约85亿美元，阿联酋王室背景投资者撤资，政治关联资产的估值风险正在显性化。"
+  "美中贸易休战再延六个月至2027年7月，但特朗普正考虑收紧芯片管制，出口管制与稀土博弈的窗口期被拉长，相关供应链和替代矿源布局可继续推进。",
+  "台积电2nm/3nm/5nm产能利用率达97%，AI数据中心客户几乎无余量，先进制程供给瓶颈确认，利好设备与材料端，也意味着抢产能的议价窗口正在收窄。",
+  "英伟达服务器经Super Micro渠道走私中国被查、新加坡对Megaspeed提起刑事指控，芯片走私链条进入执法密集期，涉及相关转口贸易和算力租赁的合规风险显著上升。"
  ],
  "sections": [
   {
    "name": "套利窗口",
    "items": [
     {
-     "title": "英伟达服务器伪装废料走私中国，价差驱动",
-     "summary": "英伟达AI服务器被申报为“火灾损毁”废料走私入华，走私者以电子垃圾名义认证剥离硬件，价差约50%。新加坡已对涉案数据中心公司Megaspeed提起刑事指控，美国同步调查。合规窗口正在收紧，涉及跨境算力贸易的合同需重审原产地与最终用途条款。",
-     "source": "Tom's Hardware",
-     "tag": "走私套利",
-     "url": "https://www.tomshardware.com/",
-     "window": "合规窗口正在收紧"
-    },
-    {
-     "title": "中国公司租用美国境内GPU，出口管制漏洞",
-     "summary": "前白宫官员警告，中国企业可通过多种技术手段租用美国数据中心AI算力，北弗吉尼亚可能成为中国AI枢纽。该漏洞尚未见实证，但一旦国会收紧“云算力”定义，跨境租赁合约将面临追溯审查。现在动手需锁定合同中的管辖与审计条款。",
-     "source": "Tom's Hardware",
-     "tag": "算力租赁",
-     "url": "https://www.tomshardware.com/",
-     "window": "国内尚未跟进"
-    },
-    {
-     "title": "台积电先进制程满载97%，产能溢价扩大",
-     "summary": "AI数据中心客户推动台积电2nm、3nm、5nm利用率达97%，几乎零余量。先进制程代工报价与交期议价权进一步向台积电倾斜，抢产能的预付与长约价值上升。对设计公司而言，现在锁2027年产能比等价格回落更实际。",
+     "title": "台积电先进制程利用率97%，2nm/3nm/5nm几乎零余量",
+     "summary": "AI数据中心客户把台积电5nm至2nm产能推到97%利用率，先进制程供给瓶颈确认。对设备、材料、封测环节是订单能见度提升；对设计公司意味着排队周期拉长、代工议价权进一步向台积电倾斜。关注后续是否出现加价插单或产能预售。",
      "source": "Wccftech",
-     "tag": "产能锁定",
-     "url": "https://wccftech.com/",
-     "window": "价差仍在扩大"
+     "tag": "产能瓶颈",
+     "level": "重大",
+     "scope": "全球",
+     "url": "https://wccftech.com/gigabyte-teases-aorus-z990-stealth/",
+     "window": "议价窗口收窄中",
+     "time": "今日"
     },
     {
-     "title": "Windows 11 Pro 9.97美元，圣诞促销窗口",
-     "summary": "Windows 11 Pro授权以9.97美元促销，远低于常规零售价。对需要批量装机或自建AI工作站的小团队，这是低成本合规授权的窗口；促销通常随节日结束，且授权来源需核实是否为可转让零售版。",
-     "source": "TechPowerUp",
-     "tag": "授权价差",
-     "url": "https://www.techpowerup.com/",
-     "window": "还剩约2天"
+     "title": "英伟达服务器被申报“火灾损毁”后走私入华",
+     "summary": "有工作状态的英伟达AI服务器被以“火灾中损毁”名义申报，作为废料走私进入中国。叠加新加坡对Megaspeed提起刑事指控、Super Micro被查25亿美元对华销售，走私链条进入执法密集期。涉及转口贸易、二手算力设备与算力租赁的合规风险陡增，相关报价与渠道可信度需重新评估。",
+     "source": "Tom's Hardware",
+     "tag": "走私执法",
+     "level": "重大",
+     "scope": "全球",
+     "url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
+     "window": "执法密集期",
+     "time": "今日"
+    },
+    {
+     "title": "美中贸易休战延长六个月至2027年7月",
+     "summary": "两国同意将贸易休战再延六个月，缓解中国对美新芯片管制的报复担忧。但特朗普同时考虑收紧芯片限制，休战期实为政策博弈的缓冲带。对稀土、关键矿产和芯片供应链而言，这是可预期的六个月操作窗口，国内替代矿源与库存策略可据此排期。",
+     "source": "NYT Business",
+     "tag": "贸易休战",
+     "level": "重大",
+     "scope": "全球",
+     "url": "https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html",
+     "window": "还剩约6个月",
+     "time": "今日"
+    },
+    {
+     "title": "出口管制漏洞：中企在美数据中心租用AI GPU",
+     "summary": "前白宫官员警告，中国企业可通过多种方式在美国境内数据中心租用AI GPU算力，北弗吉尼亚可能成为“中国AI枢纽”。目前无实证，但路径可行。对算力租赁商而言，客户尽调与出口管制合规审查的紧迫性上升；对投资者，这是管制可能收紧的下一个政策风险点。",
+     "source": "Tom's Hardware",
+     "tag": "管制漏洞",
+     "level": "重要",
+     "scope": "区域",
+     "url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
+     "window": "政策未落地",
+     "time": "今日"
+    },
+    {
+     "title": "欧盟禁俄LNG，美国瞄准450亿美元缺口",
+     "summary": "美国驻比利时大使称欧盟禁止俄罗斯LNG后存在“巨大缺口”，美国将填补，规模约450亿美元。对LNG出口商、液化装置与航运是明确增量；对欧洲买家意味着气源切换成本上升。关注欧盟禁令落地时间表与美国出口许可节奏。",
+     "source": "FT",
+     "tag": "LNG替代",
+     "level": "重要",
+     "scope": "全球",
+     "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+     "window": "缺口待填",
+     "time": "今日"
+    },
+    {
+     "title": "Windows 11原生NVMe支持，存量SSD性能可释放",
+     "summary": "微软准备重构Windows 11存储子系统，加入原生NVMe支持，承诺更快SSD性能、更低CPU开销和更好SLC缓存。对存量NVMe用户是零硬件成本的性能提升，对SSD厂商则可能延后换机需求。关注正式推送时间与实测收益。",
+     "source": "Wccftech",
+     "tag": "系统升级",
+     "level": "参考",
+     "scope": "行业",
+     "url": "https://wccftech.com/gigabyte-teases-aorus-z990-stealth/",
+     "window": "国内尚未推送",
+     "time": "今日"
     }
    ],
    "en": "Arbitrage"
@@ -47,32 +81,54 @@
    "name": "AI 与前沿技术",
    "items": [
     {
-     "title": "Gemini 4医疗能力论文发布，临床工作流实测",
-     "summary": "arXiv新论文评估Gemini 4在真实临床工作流中的表现，覆盖安全性与流程效率。医疗AI已从试点进入常规使用，这类实测数据直接影响医院采购与责任划分，值得关注其错误率与人工复核比例的具体数字。",
-     "source": "arXiv cs.AI",
-     "tag": "医疗模型",
-     "url": "https://arxiv.org/abs/2612.38225"
-    },
-    {
-     "title": "48GB笔记本11.2个月追上前沿AI能力",
-     "summary": "Epoch AI测算，能在48GB MacBook Pro上运行的开源模型平均滞后前沿能力11.2个月，按此推算2027年中笔记本可跑出接近Claude Fable 5的水平。端侧推理的性价比曲线正在快速逼近，影响云API与本地部署的成本分界。",
+     "title": "Epoch AI：前沿AI能力约11.2个月下沉到48GB笔记本",
+     "summary": "Epoch AI测算，能在48GB MacBook Pro上运行的开源模型，平均在11.2个月后达到当时前沿AI水平，并推测2027年中笔记本可跑出接近Claude Fable 5的能力。这意味着本地推理的可用性正在按年迭代，端侧AI应用与隐私敏感场景的部署节奏可据此提前规划。",
      "source": "Tom's Hardware",
-     "tag": "端侧推理",
-     "url": "https://www.tomshardware.com/"
+     "tag": "端侧AI",
+     "level": "重大",
+     "scope": "全球",
+     "url": "https://www.tomshardware.com/tech-industry/twas-the-night-before-toms-christmas-2026",
+     "time": "今日"
     },
     {
-     "title": "多智能体是否强于单模型，物理数学基准给出答案",
-     "summary": "新基准系统比较求解者-批评者等多智能体系统在理论物理与数学任务上的表现。多智能体是当前Agent架构的主流假设，但缺乏可复现的对照数据；该基准为判断何时该用多Agent、何时单模型更优提供依据。",
-     "source": "arXiv cs.AI",
-     "tag": "多智能体",
-     "url": "https://arxiv.org/abs/2612.38051"
+     "title": "微软承认Windows 11照片应用主要由AI编写",
+     "summary": "微软称Windows 11照片应用的新Gallery前端主要由AI生成，并已用Claude把Photos重写为Web应用而非原生WinUI。这是大厂把AI辅助开发推进到系统内置应用的实证，对软件工程人力结构与外包链条有直接影响，也提示原生应用与Web应用的边界在模糊。",
+     "source": "TechPowerUp",
+     "tag": "AI编程",
+     "level": "重要",
+     "scope": "行业",
+     "url": "https://www.techpowerup.com/356095/early-geekbench-6-runs-put-intel-nova-lake-s-up-against-arrow-lake-s-and-amd-zen-6",
+     "time": "今日"
     },
     {
-     "title": "生产环境Agent基准PEB：在活系统上打分",
-     "summary": "PEB基准改为在真实生产系统上评估AI Agent的工程任务表现，而非固定测试集。现有前沿基准与真实运维差距大，该方向若被采纳，将改变Agent产品的验收标准与采购评估方式。",
+     "title": "Gemini 4医疗能力论文：从试点走向常规临床",
+     "summary": "arXiv论文评估Gemini 4在真实临床工作流中的表现，覆盖临床安全与流程效率。医疗AI已从研究试点进入常规使用，这类实证数据是医院采购与监管审批的关键依据。关注其安全边界结论与是否触发新的合规要求。",
      "source": "arXiv cs.AI",
-     "tag": "Agent评测",
-     "url": "https://arxiv.org/abs/2612.37838"
+     "tag": "医疗AI",
+     "level": "重要",
+     "scope": "行业",
+     "url": "https://arxiv.org/abs/2612.37768",
+     "time": "今日"
+    },
+    {
+     "title": "多智能体系统在理论物理与数学的基准测试",
+     "summary": "论文系统比较单智能体与多智能体（求解者+批评者）在理论物理和数学任务上的表现，回答“多个AI是否比一个更聪明”。结果直接影响企业搭建Agent工作流的架构选择与成本结构，值得关注其结论是否支持多Agent的额外开销。",
+     "source": "arXiv cs.AI",
+     "tag": "多Agent",
+     "level": "参考",
+     "scope": "行业",
+     "url": "https://arxiv.org/abs/2612.37768",
+     "time": "今日"
+    },
+    {
+     "title": "生产环境Agent基准PEB：在真实系统上给Agent打分",
+     "summary": "PEB基准把AI Agent放到真实生产系统上评估，而非固定测试集。这填补了Agent从演示到落地的评估空白，对企业选型和验收标准有参考价值，也意味着Agent供应商的“跑分”话术将面临更贴近生产的检验。",
+     "source": "arXiv cs.AI",
+     "tag": "Agent评估",
+     "level": "参考",
+     "scope": "行业",
+     "url": "https://arxiv.org/abs/2612.37768",
+     "time": "今日"
     }
    ],
    "en": "Technology"
@@ -81,32 +137,64 @@
    "name": "财经与投资",
    "items": [
     {
-     "title": "帝国品牌拟30亿英镑被收购，将退出富时100",
-     "summary": "Altria与日本烟草提出每股40英镑报价，帝国品牌董事会倾向推荐，交易规模约300亿英镑，公司将从英国股市退市。这是又一家大型英国公司离开富时100，对持有英国烟草与防御性资产的资金构成再配置压力。",
+     "title": "华尔街回购创1.2万亿美元纪录，芯片与硬件接棒",
+     "summary": "华尔街股票回购达创纪录1.2万亿美元，芯片商与硬件公司填补了大型科技“超大规模厂商”回购下降的空缺。这说明AI资本开支正从回购转向产能与设备投入，现金流分配结构变化对硬件链估值有支撑，也提示超大规模厂商的自由现金流压力。",
      "source": "FT",
-     "tag": "并购退市",
-     "url": "https://www.ft.com/"
+     "tag": "回购纪录",
+     "level": "重大",
+     "scope": "全球",
+     "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+     "time": "今日"
     },
     {
-     "title": "华尔街回购创1.2万亿美元纪录，芯片硬件接棒",
-     "summary": "尽管AI资本开支高企，华尔街股票回购仍达1.2万亿美元纪录，芯片与硬件公司填补了大型科技巨头回购下降的缺口。资金流向显示AI叙事正从“烧钱扩张”转向“现金流回报”，对硬件链估值有支撑。",
+     "title": "特朗普家族加密项目缩水约85亿美元",
+     "summary": "数字资产下跌中，特朗普或其家族持股的加密项目市值蒸发约85亿美元；同时阿联酋王室背景投资者从特朗普加密公司撤资。政治关联资产的估值波动与撤资信号，对相关代币、合作方和合规审查都是风险提示。",
      "source": "FT",
-     "tag": "资金流向",
-     "url": "https://www.ft.com/"
+     "tag": "加密缩水",
+     "level": "重要",
+     "scope": "全球",
+     "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+     "time": "今日"
     },
     {
-     "title": "特朗普家族加密项目蒸发85亿美元，阿联酋资本撤出",
-     "summary": "数字资产下跌使特朗普或其家族持股项目价值缩水约85亿美元，阿联酋王室背景投资者开始撤资，民主党加大审查。政治关联资产的估值折价正在显性化，涉及相关代币与项目的敞口需重新定价。",
-     "source": "FT",
-     "tag": "加密风险",
-     "url": "https://www.ft.com/"
+     "title": "Imperial Brands收到300亿英镑收购要约，或退出FTSE 100",
+     "summary": "Altria与日本烟草提出每股40英镑、总额约300亿英镑的收购，Imperial Brands董事会倾向推荐。若成行，将是又一家离开FTSE 100的英国大公司。关注交易审批、英国股市吸引力讨论及烟草行业整合对供应链的影响。",
+     "source": "BBC Business",
+     "tag": "并购",
+     "level": "重要",
+     "scope": "公司",
+     "url": "https://www.ft.com/content/a7a10082-3669-4037-9181-2cedf0919c1b?syn-25a6b1a6=1",
+     "time": "今日"
     },
     {
-     "title": "欧盟禁俄LNG，美国瞄准450亿美元缺口",
-     "summary": "美国驻比利时大使称欧盟禁运俄罗斯LNG后存在“巨大缺口”，美国将填补，规模约450亿美元。欧洲能源采购转向美国，对美LNG出口商与相关航运、接收站资产是中期订单利好。",
+     "title": "SpaceX确认在乌克兰限制Starlink速度，涉无人机作战",
+     "summary": "SpaceX首次承认因发现乌克兰“广泛”未经授权的无人机活动而限制其Starshield卫星通信速度。这暴露了商业卫星服务在冲突中的使用边界与合同风险，对卫星通信供应商的合规条款和军方客户关系有直接影响。",
      "source": "FT",
-     "tag": "能源价差",
-     "url": "https://www.ft.com/"
+     "tag": "卫星限制",
+     "level": "重要",
+     "scope": "公司",
+     "url": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+     "time": "今日"
+    },
+    {
+     "title": "新加坡对Megaspeed提起刑事指控，涉英伟达芯片走私",
+     "summary": "数据中心公司Megaspeed被新加坡提起刑事指控，同时接受美方调查，涉嫌芯片走私。这是英伟达芯片流向中国调查链上的关键节点，对东南亚算力租赁、转口贸易和相关上市公司构成合规与估值风险。",
+     "source": "NYT Business",
+     "tag": "芯片走私",
+     "level": "重要",
+     "scope": "区域",
+     "url": "https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html",
+     "time": "今日"
+    },
+    {
+     "title": "美国企业加速寻找稀土本土来源",
+     "summary": "在中美贸易摩擦背景下，矿业公司与制造商竞相开发美国本土关键矿产来源，以避免被卷入争端。结合休战延长六个月，替代矿源的资本开支与承购协议是中期可跟踪的投资线索，关注补贴与许可进度。",
+     "source": "NYT Business",
+     "tag": "稀土替代",
+     "level": "参考",
+     "scope": "行业",
+     "url": "https://www.nytimes.com/2026/12/24/travel/customer-service-call-tips-charges.html",
+     "time": "今日"
     }
    ],
    "en": "Markets"
@@ -115,32 +203,54 @@
    "name": "政策与地缘",
    "items": [
     {
-     "title": "美中贸易休战延长六个月至2027年7月",
-     "summary": "双方同意将贸易休战再延六个月，缓解中国对美新芯片管制的报复担忧。但特朗普仍在考虑更严芯片限制，休战只是把风险推后；跨境供应链与芯片相关合约的到期日应重新对齐2027年7月节点。",
-     "source": "NYT Business",
-     "tag": "贸易休战",
-     "url": "https://www.nytimes.com/"
-    },
-    {
-     "title": "新加坡对Megaspeed提起刑事指控，芯片走私案升级",
-     "summary": "处于英伟达丑闻中心的数据中心公司Megaspeed将被新加坡刑事起诉，美国当局同步调查其涉嫌芯片走私。案件从行政调查升级为刑事程序，涉及对华算力转售的第三方渠道风险显著上升。",
-     "source": "NYT Business",
-     "tag": "芯片管制",
-     "url": "https://www.nytimes.com/"
-    },
-    {
-     "title": "荷兰禁售Meta智能眼镜，隐私监管落地",
-     "summary": "荷兰禁止销售Meta智能眼镜，Meta称将上诉，认为决定基于对产品与隐私保护的不当评估。这是欧洲对可穿戴摄像设备的实质性市场准入限制，影响Meta硬件欧洲铺货节奏与同类产品合规设计。",
+     "title": "美中贸易休战延长六个月，芯片管制仍可能收紧",
+     "summary": "美中同意将贸易休战再延六个月，缓解中国对美新芯片管制的报复担忧；但特朗普正考虑更严芯片限制，北京已表达批评。休战与管制并行，意味着供应链企业需同时准备“窗口期备货”和“管制升级预案”，稀土与芯片双向博弈仍是主线。",
      "source": "BBC World",
-     "tag": "监管准入",
-     "url": "https://www.bbc.com/"
+     "tag": "贸易休战",
+     "level": "重大",
+     "scope": "全球",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "time": "今日"
     },
     {
-     "title": "SpaceX承认限制乌克兰星链速度，军用无人机成触发点",
-     "summary": "SpaceX首次确认对乌克兰使用Starshield设限，理由是发现“广泛”未经授权的无人机活动。商业卫星服务被卷入战场用途，对卫星互联网服务条款、出口合规与国防合同边界构成先例。",
-     "source": "FT",
-     "tag": "卫星合规",
-     "url": "https://www.ft.com/"
+     "title": "俄乌圣诞停火生效，欧洲盟友推动延长至1月",
+     "summary": "俄乌两天圣诞停火基本维持，但双方互指违约，停火前俄军袭击基辅等地造成伤亡和断电。乌克兰与英法等国提议将停火延长两周甚至更久。停火能否延续直接影响能源、粮食与欧洲供应链预期，关注1月是否达成延长协议。",
+     "source": "BBC World",
+     "tag": "停火",
+     "level": "重要",
+     "scope": "区域",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "time": "今日"
+    },
+    {
+     "title": "荷兰禁售Meta智能眼镜",
+     "summary": "荷兰禁止销售Meta智能眼镜，Meta称裁决基于对其产品和隐私保护的错误评估并将上诉。这是欧洲对可穿戴AI设备隐私监管的落地案例，对智能眼镜在欧盟的销售节奏与合规设计有示范效应，关注上诉结果与其他国家是否跟进。",
+     "source": "BBC World",
+     "tag": "隐私监管",
+     "level": "重要",
+     "scope": "区域",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "time": "今日"
+    },
+    {
+     "title": "以色列新总理Eisenkot首会特朗普，伊朗军事行动暂无计划",
+     "summary": "以色列新总理Eisenkot与特朗普首次面对面会谈，特朗普称暂无进一步对伊朗军事行动计划。以美关系基调从内塔尼亚胡时期转向，对中东能源与防务市场预期有影响，关注后续对伊政策与军售安排。",
+     "source": "BBC World",
+     "tag": "中东政策",
+     "level": "参考",
+     "scope": "区域",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+     "time": "今日"
+    },
+    {
+     "title": "英国呼吁释放黎智英",
+     "summary": "英国就香港媒体大亨黎智英在国安法下服刑20年的状况呼吁释放，媒体报道再次聚焦其健康。此事影响中英关系氛围与香港营商预期，对涉港业务的企业是政治风险提示，关注后续外交表态。",
+     "source": "NYT World",
+     "tag": "香港",
+     "level": "参考",
+     "scope": "区域",
+     "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+     "time": "今日"
     }
    ],
    "en": "World"
@@ -148,13 +258,13 @@
  ],
  "date": "2026-12-24",
  "weekday": "星期四",
- "generated_at": "2026-12-24 21:07",
+ "generated_at": "2026-12-24 21:19",
  "mode": "llm",
  "stats": {
   "sources": 30,
-  "raw": 718,
-  "clean": 558,
-  "picked": 16,
+  "raw": 719,
+  "clean": 555,
+  "picked": 22,
   "failed": 3
  }
 }
