@@ -36,8 +36,12 @@ DOMESTIC = [
     {"name": "中新网·国际", "cat": "政策与地缘", "weight": 8,
      "url": "https://www.chinanews.com.cn/rss/world.xml"},
 
-    # ---- 事件与价差 ----
-    {"name": "ServeTheHome", "cat": "事件与价差", "weight": 7,
+    # ---- 存储与显卡 ----
+    {"name": "DigiTimes", "cat": "存储与显卡", "weight": 9,
+     "url": "https://www.digitimes.com/rss/daily.xml"},
+    {"name": "快科技", "cat": "存储与显卡", "weight": 7,
+     "url": "https://rss.mydrivers.com/rss.aspx?Tid=1", "gate": "chip_price"},
+    {"name": "ServeTheHome", "cat": "存储与显卡", "weight": 7,
      "url": "https://www.servethehome.com/feed/"},
 ]
 
@@ -80,7 +84,7 @@ OVERSEAS = [
      "url": "https://openai.com/news/rss.xml"},
     {"name": "arXiv cs.AI", "cat": "产业与技术", "weight": 6,
      "url": "https://rss.arxiv.org/rss/cs.AI"},
-    {"name": "Tom's Hardware", "cat": "产业与技术", "weight": 7,
+    {"name": "Tom's Hardware", "cat": "存储与显卡", "weight": 8,
      "url": "https://www.tomshardware.com/feeds/all"},
 
     # ---- 政策与地缘 ----
@@ -93,12 +97,11 @@ OVERSEAS = [
     {"name": "Google News·世界", "cat": "政策与地缘", "weight": 7,
      "url": "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en"},
 
-    # ---- 事件与价差 ----
-    {"name": "Wccftech", "cat": "事件与价差", "weight": 8,
+    {"name": "Wccftech", "cat": "存储与显卡", "weight": 8,
      "url": "https://wccftech.com/feed/"},
-    {"name": "TechPowerUp", "cat": "事件与价差", "weight": 8,
+    {"name": "TechPowerUp", "cat": "存储与显卡", "weight": 8,
      "url": "https://www.techpowerup.com/rss/news"},
-    {"name": "Phoronix", "cat": "事件与价差", "weight": 7,
+    {"name": "Phoronix", "cat": "存储与显卡", "weight": 6,
      "url": "https://www.phoronix.com/rss.php"},
 ]
 
@@ -114,11 +117,16 @@ GITHUB_SEARCH = "https://api.github.com/search/repositories"
 # 工具仓库里，媒体报道通常晚半天到数天，等媒体出稿价格窗口可能已经关了。
 # ---------------------------------------------------------------------------
 RADAR_HN_QUERIES = [
+    # 显卡解锁 / 魔改
     "170HX", "CMP 170HX", "GA100", "vram mod", "vram unlock",
     "GPU unlock", "bios mod", "e-waste GPU", "RTX 4090 48GB", "mining GPU unlock",
+    # 内存 / 显存 供需与价格
+    "DRAM price", "NAND price", "HBM shortage", "memory shortage",
+    "DRAM contract price", "GDDR price", "memory price hike",
 ]
 RADAR_GITHUB_QUERIES = [
     "cmp 170hx", "ga100", "hbm unlock", "gpu bios mod", "gpu vram unlock",
+    "vram expand", "memory mod",
 ]
 # GitHub 里游戏 MOD 也爱写 "vram unlock"，按描述里的游戏词排掉
 RADAR_GITHUB_DROP = ("game", "vulkan", "emulator", "bloodborne", "nintendo",

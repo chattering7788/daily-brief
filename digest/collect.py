@@ -45,6 +45,20 @@ def clean(text, limit=400):
     return text[:limit]
 
 
+# 「存储与显卡」板块的噪音源（如快科技）需要双重命中：品类词 + 价格/供需词
+CHIP_WORDS = ("内存", "显存", "显卡", "硬盘", "固态", "存储", "芯片", "晶圆", "面板",
+              "DDR", "HBM", "NAND", "DRAM", "GPU", "SSD", "VRAM", "GDDR")
+PRICE_WORDS = ("涨价", "降价", "跌价", "报价", "合约价", "现货价", "缺货", "停产",
+               "减产", "扩产", "产能", "库存", "出货", "砍单", "调价", "供不应求",
+               "涨", "跌", "短缺", "过剩")
+
+
+def chip_price_ok(title):
+    low = title.lower()
+    return (any(w.lower() in low for w in CHIP_WORDS)
+            and any(w.lower() in low for w in PRICE_WORDS))
+
+
 NOISE = (
     # 国内民生 / 风景软新闻
     "如诗如画", "壮观", "美景", "花海", "游客", "萌宠", "实拍", "图集",
@@ -104,10 +118,14 @@ def fetch_feed(feed):
                             timeout=15, proxies=PROXIES)
         resp.raise_for_status()
         parsed = feedparser.parse(resp.content)
-        for e in parsed.entries[:25]:
+        # 带关键词闸门的源（如快科技）命中率低，要多扫一些再去重
+        cap = 80 if feed.get("gate") else 25
+        for e in parsed.entries[:cap]:
             title = clean(e.get("title", ""), 160)
             link = e.get("link", "")
             if not title or not link or is_noise(title) or len(title) < 8:
+                continue
+            if feed.get("gate") == "chip_price" and not chip_price_ok(title):
                 continue
             items.append({
                 "title": title,
