@@ -105,6 +105,26 @@ OVERSEAS = [
 ALL_FEEDS = DOMESTIC + OVERSEAS
 
 HN_API = "https://hacker-news.firebaseio.com/v0"
+HN_SEARCH = "https://hn.algolia.com/api/v1/search"
+GITHUB_SEARCH = "https://api.github.com/search/repositories"
+
+# ---------------------------------------------------------------------------
+# 社区雷达：抓「媒体转载之前」的原始信号。
+# hx170（CMP 170HX 破解成 80GB A100）这类事件，最早出现在 HN 的低分帖和 GitHub
+# 工具仓库里，媒体报道通常晚半天到数天，等媒体出稿价格窗口可能已经关了。
+# ---------------------------------------------------------------------------
+RADAR_HN_QUERIES = [
+    "170HX", "CMP 170HX", "GA100", "vram mod", "vram unlock",
+    "GPU unlock", "bios mod", "e-waste GPU", "RTX 4090 48GB", "mining GPU unlock",
+]
+RADAR_GITHUB_QUERIES = [
+    "cmp 170hx", "ga100", "hbm unlock", "gpu bios mod", "gpu vram unlock",
+]
+# GitHub 里游戏 MOD 也爱写 "vram unlock"，按描述里的游戏词排掉
+RADAR_GITHUB_DROP = ("game", "vulkan", "emulator", "bloodborne", "nintendo",
+                     "ps1", "retro", "pokemon", "minecraft")
+RADAR_HOURS = 72          # 只回看最近 72 小时
+RADAR_MIN_POINTS = 0      # 0 分也要，早期信号本来就没人投票
 
 # 本机自有代理时可填，如 "http://127.0.0.1:7890"；留空则直连
 PROXY = ""

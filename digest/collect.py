@@ -20,7 +20,9 @@ import requests
 import feedparser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sources import ALL_FEEDS, HN_API, PROXY
+from sources import (ALL_FEEDS, HN_API, PROXY, HN_SEARCH, GITHUB_SEARCH,
+                     RADAR_HN_QUERIES, RADAR_GITHUB_QUERIES, RADAR_GITHUB_DROP,
+                     RADAR_HOURS)
 
 TZ = timezone(timedelta(hours=8))
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -155,6 +157,92 @@ def fetch_hn():
     return items
 
 
+def hits_query(text, q):
+    """Algolia / GitHub 的检索是模糊的，必须回归词元校验，否则会捞出完全无关的帖子。"""
+    low = (text or "").lower()
+    tokens = [t for t in re.split(r"[^\w]+", q.lower()) if len(t) > 2]
+    return bool(tokens) and all(t in low for t in tokens)
+
+
+def fetch_radar():
+    """社区雷达：HN 全文检索 + GitHub 仓库检索，抓媒体转载之前的原始信号。
+
+    与 RSS 的区别：不看编辑选了什么，只看社区有没有人开始讨论。
+    低分帖（0-5 分）恰恰是最早的信号，所以不做分数过滤。
+    """
+    items = []
+    since = int(time.time()) - RADAR_HOURS * 3600
+
+    for q in RADAR_HN_QUERIES:
+        try:
+            r = requests.get(
+                HN_SEARCH,
+                params={"query": q, "tags": "story",
+                        "numericFilters": f"created_at_i>{since}",
+                        "hitsPerPage": 8},
+                headers={"User-Agent": UA}, timeout=15, proxies=PROXIES)
+            r.raise_for_status()
+            for h in r.json().get("hits", []):
+                title = clean(h.get("title") or "", 160)
+                if not title or not hits_query(title, q):
+                    continue
+                items.append({
+                    "title": title,
+                    "link": h.get("url") or f"https://news.ycombinator.com/item?id={h.get('objectID')}",
+                    "source": "HN雷达",
+                    "cat": "事件与价差",
+                    "radar": True,
+                    "weight": 10,
+                    "time": datetime.fromtimestamp(h.get("created_at_i", 0), TZ).isoformat(),
+                    "raw": f"命中关键词「{q}」· {h.get('points', 0)} 分 · "
+                           f"{h.get('num_comments', 0)} 评论 · 社区信号，媒体可能尚未跟进",
+                })
+        except Exception as exc:
+            print(f"  [雷达跳过] HN「{q}」: {type(exc).__name__}")
+
+    for q in RADAR_GITHUB_QUERIES:
+        try:
+            r = requests.get(
+                GITHUB_SEARCH,
+                params={"q": q, "sort": "updated", "order": "desc", "per_page": 5},
+                headers={"User-Agent": UA, "Accept": "application/vnd.github+json"},
+                timeout=15, proxies=PROXIES)
+            r.raise_for_status()
+            for repo in r.json().get("items", []):
+                pushed = repo.get("pushed_at") or ""
+                if pushed[:10] < datetime.fromtimestamp(since, TZ).strftime("%Y-%m-%d"):
+                    continue
+                blob = f"{repo.get('name','')} {repo.get('description') or ''}"
+                if not hits_query(blob, q):
+                    continue
+                if any(w in blob.lower() for w in RADAR_GITHUB_DROP):
+                    continue
+                desc = clean(repo.get("description") or "", 120)
+                items.append({
+                    "title": f"[工具] {repo.get('full_name','')}：{desc or '新出现的硬件解锁项目'}",
+                    "link": repo.get("html_url", ""),
+                    "source": "GitHub雷达",
+                    "cat": "事件与价差",
+                    "radar": True,
+                    "weight": 9,
+                    "time": pushed or None,
+                    "raw": f"命中「{q}」· ★{repo.get('stargazers_count',0)} · "
+                           f"语言 {repo.get('language') or '未知'} · 最近推送 {pushed[:10]}",
+                })
+        except Exception as exc:
+            print(f"  [雷达跳过] GitHub「{q}」: {type(exc).__name__}")
+
+    # 同一事件被多个关键词命中，按标题去重
+    seen, uniq = set(), []
+    for it in items:
+        key = norm_title(it["title"])[:40]
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append(it)
+    return uniq
+
+
 def dedupe(items):
     """标题相似度合并同一事件，保留权重更高 / 更早的那条。"""
     items = sorted(items, key=lambda x: (-x["weight"], x["time"] or ""))
@@ -213,9 +301,16 @@ def main():
         print(f"  [成功]   {'Hacker News':<18} {len(hn)} 条")
         raw.extend(hn)
 
+    radar = fetch_radar()
+    if radar:
+        print(f"  [成功]   {'社区雷达':<18} {len(radar)} 条（媒体转载之前的信号）")
+        raw.extend(radar)
+
     before = len(raw)
     raw = [i for i in raw
-           if i["cat"] != "事件与价差" or any(w in i["title"].lower() for w in PRICE_SIGNAL)]
+           if i.get("radar")
+           or i["cat"] != "事件与价差"
+           or any(w in i["title"].lower() for w in PRICE_SIGNAL)]
     print(f"\n价格/时间差信号过滤：{before} -> {len(raw)} 条")
 
     print(f"\n原始条目 {len(raw)} 条，去重中 ...")
