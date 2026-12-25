@@ -197,6 +197,26 @@ def fill_links(result, cands):
     return result
 
 
+LEVEL_ORDER = {"重大": 0, "重要": 1, "参考": 2}
+
+
+def clamp(result, limit):
+    """模型偶尔会超量，按 level 从重到轻硬裁到上限。"""
+    total = sum(len(sec["items"]) for sec in result["sections"])
+    if total <= limit:
+        return result
+    ranked = sorted(
+        ((LEVEL_ORDER.get(it.get("level"), 3), si, ii)
+         for si, sec in enumerate(result["sections"])
+         for ii, it in enumerate(sec["items"])),
+    )[:limit]
+    keep = {(si, ii) for _, si, ii in ranked}
+    for si, sec in enumerate(result["sections"]):
+        sec["items"] = [it for ii, it in enumerate(sec["items"]) if (si, ii) in keep]
+    print(f"  裁剪：{total} -> {sum(len(s['items']) for s in result['sections'])} 条")
+    return result
+
+
 def fallback(cands):
     """没有 key 时的降级：直接按评分取，标题不翻译。"""
     sections = []
@@ -229,7 +249,7 @@ def main():
         print(f"调用大模型筛选与摘要（{MODEL}）...")
         try:
             result = parse_json(call_llm(build_prompt(cands)))
-            result = fill_links(result, cands)
+            result = clamp(fill_links(result, cands), TOTAL_MAX)
         except Exception as exc:
             print(f"  [降级] 大模型调用失败：{type(exc).__name__}: {exc}")
             result, mode = fallback(cands), "fallback"
