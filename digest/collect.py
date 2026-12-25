@@ -20,7 +20,7 @@ import requests
 import feedparser
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sources import ALL_FEEDS, HN_API, GDELT_API, GDELT_QUERIES, PROXY
+from sources import ALL_FEEDS, HN_API, PROXY
 
 TZ = timezone(timedelta(hours=8))
 BASE = os.path.dirname(os.path.abspath(__file__))
@@ -43,10 +43,31 @@ def clean(text, limit=400):
     return text[:limit]
 
 
-NOISE = ("如诗如画", "壮观", "美景", "花海", "游客", "萌宠", "实拍", "图集",
-         "美食", "打卡", "云墙", "夕阳", "雪景", "秋色", "春色", "老街",
-         "Airworthiness Directives", "Safety Zone", "Fishery of the Gulf",
-         "Drawbridge", "Special Local Regulation")
+NOISE = (
+    # 国内民生 / 风景软新闻
+    "如诗如画", "壮观", "美景", "花海", "游客", "萌宠", "实拍", "图集",
+    "美食", "打卡", "云墙", "夕阳", "雪景", "秋色", "春色", "老街",
+    # 美国行政程序性公告
+    "Airworthiness Directives", "Safety Zone", "Fishery of the Gulf",
+    "Drawbridge", "Special Local Regulation",
+    # 消费促销 / 导购 / 软件授权：与交易无关，一律不要
+    "best buy", "walmart", "costco", "amazon prime day", "black friday",
+    "cyber monday", "deal of the day", "save $", "sale price", "coupon",
+    "discount code", "gift guide", "last-minute gift", "pre-order bonus",
+    "windows 11 pro", "windows 10", "office 202", "antivirus license",
+    "促销", "优惠", "到手价", "百亿补贴", "领券", "秒杀", "折扣",
+    "值得买", "好价", "开箱", "上手体验",
+)
+
+
+# 「事件与价差」只看经济信号，硬件站的纯产品发布一律不进
+PRICE_SIGNAL = (
+    "unlock", "unlocked", "mod ", "modded", "glitch", "jailbreak", "hack", "exploit",
+    "price", "pricing", "msrp", "hike", "price cut", "shortage", "supply", "capacity",
+    "eol", "discontinu", "backorder", "lead time", "tariff", "export", "ban", "recall",
+    "delay", "wafer", "hbm", "dram", "nand", "yield", "inventory", "allocation",
+    "涨价", "降价", "缺货", "停产", "产能", "供货", "断供", "囤", "价差", "解禁",
+)
 
 
 def is_noise(title):
@@ -101,50 +122,13 @@ def fetch_feed(feed):
     return items
 
 
-def fetch_gdelt(max_records=25):
-    """GDELT DOC 2.0：全球 100+ 语言媒体的关键词检索，免费无上限。"""
-    items = []
-    for q, cat in GDELT_QUERIES:
-        params = {
-            "query": f"{q} sourcelang:english",
-            "mode": "artlist",
-            "maxrecords": max_records,
-            "format": "json",
-            "sort": "datedesc",
-        }
-        try:
-            time.sleep(2)
-            r = requests.get(GDELT_API, params=params, headers={"User-Agent": UA},
-                             timeout=25, proxies=PROXIES)
-            r.raise_for_status()
-            if not r.text.lstrip().startswith("{"):
-                raise ValueError("GDELT 返回非 JSON（多为限流）")
-            for a in r.json().get("articles", []):
-                title = clean(a.get("title", ""), 160)
-                if not title:
-                    continue
-                items.append({
-                    "title": title,
-                    "link": a.get("url", ""),
-                    "source": f"GDELT·{q}",
-                    "cat": cat,
-                    "weight": 7,
-                    "time": a.get("seendate", "")[:15] if a.get("seendate") else None,
-                    "raw": clean(f"{a.get('domain','')} · {a.get('sourcecountry','')}", 80),
-                })
-        except Exception as exc:
-            FAILED.append(f"GDELT·{q}")
-            print(f"  [不可达] GDELT·{q}: {type(exc).__name__}")
-    return items
-
-
 def fetch_hn():
     """Hacker News 取前 40 条热帖，补抓详情。"""
     items = []
     try:
         ids = requests.get(f"{HN_API}/topstories.json", timeout=15, proxies=PROXIES).json()[:40]
     except Exception as exc:
-        print(f"  [失败] Hacker News: {type(exc).__name__}")
+        print(f"  [不可达] Hacker News: {type(exc).__name__}")
         return items
 
     def detail(i):
@@ -156,8 +140,8 @@ def fetch_hn():
                 "title": clean(d.get("title", ""), 160),
                 "link": d.get("url") or f"https://news.ycombinator.com/item?id={i}",
                 "source": "Hacker News",
-                "cat": "AI 与前沿技术",
-                "weight": 8,
+                "cat": "产业与技术",
+                "weight": 6,
                 "time": datetime.fromtimestamp(d.get("time", 0), TZ).isoformat(),
                 "raw": f"{d.get('score', 0)} points · {d.get('descendants', 0)} comments",
             }
@@ -215,7 +199,7 @@ def freshness(items):
 def main():
     os.makedirs(DATA, exist_ok=True)
     feeds = ALL_FEEDS
-    print(f"开始采集 {len(feeds)} 个 RSS 源 + Hacker News + GDELT ...")
+    print(f"开始采集 {len(feeds)} 个 RSS 源 + Hacker News ...")
     raw = []
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = [pool.submit(fetch_feed, f) for f in feeds]
@@ -224,10 +208,15 @@ def main():
             if got:
                 print(f"  [成功]   {got[0]['source']:<18} {len(got)} 条")
                 raw.extend(got)
-    for extra in (fetch_hn(), fetch_gdelt()):
-        if extra:
-            print(f"  [成功]   {extra[0]['source']:<18} {len(extra)} 条")
-            raw.extend(extra)
+    hn = fetch_hn()
+    if hn:
+        print(f"  [成功]   {'Hacker News':<18} {len(hn)} 条")
+        raw.extend(hn)
+
+    before = len(raw)
+    raw = [i for i in raw
+           if i["cat"] != "事件与价差" or any(w in i["title"].lower() for w in PRICE_SIGNAL)]
+    print(f"\n价格/时间差信号过滤：{before} -> {len(raw)} 条")
 
     print(f"\n原始条目 {len(raw)} 条，去重中 ...")
     items = dedupe(freshness(raw))
