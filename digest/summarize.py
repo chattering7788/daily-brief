@@ -166,7 +166,7 @@ def call_llm(prompt):
             "model": MODEL,
             "messages": [{"role": "user", "content": prompt}],
             "temperature": 0.35,
-            "max_tokens": 4000,
+            "max_tokens": 8000,
         },
         timeout=180,
     )
@@ -257,12 +257,22 @@ def main():
     mode = "llm"
     if API_KEY:
         print(f"调用大模型筛选与摘要（{MODEL}）...")
-        try:
-            result = parse_json(call_llm(build_prompt(cands)))
-            result = clamp(fill_links(result, cands), TOTAL_MAX)
-        except Exception as exc:
-            print(f"  [降级] 大模型调用失败：{type(exc).__name__}: {exc}")
+        prompt = build_prompt(cands)
+        result = None
+        for attempt in (1, 2):
+            try:
+                raw = call_llm(prompt if attempt == 1 else
+                               prompt + "\n\n注意：上一次输出不是合法 JSON（可能被截断）。"
+                                        "请重新输出完整、括号闭合的 JSON，不要省略任何板块。")
+                result = parse_json(raw)
+                break
+            except Exception as exc:
+                print(f"  [第 {attempt} 次尝试失败] {type(exc).__name__}: {exc}")
+        if result is None:
+            print("  [降级] 两次尝试均失败，改用兜底模式")
             result, mode = fallback(cands), "fallback"
+        else:
+            result = clamp(fill_links(result, cands), TOTAL_MAX)
     else:
         print("未配置 LLM_API_KEY，使用兜底模式（标题不翻译、摘要为原文片段）")
         result, mode = fallback(cands), "fallback"

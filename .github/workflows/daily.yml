@@ -43,9 +43,9 @@ jobs:
         run: |
           git config user.name "daily-brief-bot"
           git config user.email "bot@users.noreply.github.com"
-          git pull --rebase origin main || true
           git add output/ digest/data/
           git diff --staged --quiet || git commit -m "chore: 日报 $(date -u +%F)"
+          git pull --rebase --autostash origin main || true
           git push origin main
 
       - uses: actions/upload-artifact@v4
