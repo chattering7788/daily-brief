@@ -1,31 +1,41 @@
 {
  "brief": [
-  "特朗普确认将签署对华AI芯片及设备出口管制法案，中方威胁「坚决反制」；同时美中仅延长关税休战六个月，半导体管制未松动。存储与算力链面临新一轮断供与反制风险，关注国产替代与稀土出口反制两条线。",
-  "原油回吐战争溢价：油轮遇袭与沙特能源设施受袭曾推升油价，但EIA库存续增80万桶、美国钻机数续升，叠加伊朗革命卫队圣诞威胁，油价短期在风险溢价与累库之间拉锯。",
-  "晶圆代工产能利用率超90%、台积电达97%并酝酿涨价，存储价格已达2025年三季末的5-6倍；CMP 170HX矿卡解锁80GB显存的计算卡工具已在GitHub密集出现，二手卡价值重估窗口正在打开。"
+  "美拟签署《2026年出口管制现代化法案》，中方明确将坚决反制，商务部称其可能引发全球供应链混乱。出口管制升级直接冲击半导体设备、光刻机零部件及稀土磁材等品种，关注反制清单落地节奏与相关板块波动放大。",
+  "两艘油轮在阿曼附近遇袭，中东供应风险溢价重新计入原油，但油价随后回吐部分涨幅。叠加美国计划13年向欧洲销售450亿美元LNG，能源品短期波动加大，关注布伦特期限结构与运费联动。",
+  "存储涨价潮持续：2026年内存价格已达2025年三季末的5-6倍，挤压手机等终端成本；同时CMP 170HX矿卡解锁为A100 80GB的工具链在GitHub密集出现，二手卡价值重估窗口正在打开。"
  ],
  "sections": [
   {
    "name": "宏观与利率",
    "items": [
     {
-     "title": "美债收益率逼近5%，债券投资者重定价通胀前景",
-     "summary": "美国国债收益率维持在5%附近，市场重新定价通胀路径。若收益率站稳5%，将压制成长股估值、抬升全球风险资产贴现率，并支撑美元；关注对A股高估值科技板块与人民币汇率的传导。",
-     "source": "kalkine.co.uk",
-     "tag": "美债利率",
+     "title": "央行：继续实施适度宽松货币政策，推动操作框架改革",
+     "summary": "中国人民银行12月25日明确继续实施适度宽松货币政策，加强宏观政策统筹协调，推动货币政策操作框架改革完善。方向偏松，利好利率债与高股息资产，关注后续降准降息窗口及对银行间资金面的传导。",
+     "source": "中新网·要闻",
+     "tag": "货币政策",
      "level": "重要",
-     "scope": "全球",
-     "url": "",
+     "scope": "区域",
+     "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
      "time": "今日"
     },
     {
-     "title": "美联储三年来首次加息，纳斯达克创历史新高",
-     "summary": "2026年9月美联储三年来首次加息，纳斯达克同期创历史新高。加息终点仍未明确，利率路径的不确定性是当前全球资产定价的核心变量，直接影响贵金属与成长股方向。",
-     "source": "theconnectmoney.co",
-     "tag": "美联储",
+     "title": "证监会与央行、国资委、金融监管总局会商：谋划更多增量政策",
+     "summary": "证监会主席吴清带队赴央行、国资委、金融监管总局交流，各方将谋划出台更多增量政策，完善资本市场稳市机制、深化投融资综合改革。政策预期升温，利好券商与指数权重股，关注具体措施落地时点。",
+     "source": "中新网·财经",
+     "tag": "稳市政策",
      "level": "重要",
-     "scope": "全球",
-     "url": "",
+     "scope": "区域",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755075.shtml",
+     "time": "今日"
+    },
+    {
+     "title": "前11月实际使用外资6616.3亿元，同比降4.6%",
+     "summary": "商务部数据：1-11月全国新设外商投资企业59851家，同比降2.2%；实际使用外资金额6616.3亿元，同比降4.6%。外资流入持续收缩，对人民币汇率与外资重仓股情绪构成边际压力。",
+     "source": "中新网·财经",
+     "tag": "外资数据",
+     "level": "参考",
+     "scope": "区域",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755075.shtml",
      "time": "今日"
     }
    ],
@@ -35,53 +45,53 @@
    "name": "商品与期货",
    "items": [
     {
-     "title": "原油回吐战争溢价：油轮遇袭与沙特设施受袭后涨幅收窄",
-     "summary": "本周油轮遇袭及沙特能源设施遭打击一度推升中东供应风险溢价，但至周三油价回吐涨幅。EIA库存续增80万桶、美国钻机数续升，叠加伊朗革命卫队圣诞威胁 cripple 中东油气生产，短期油价在风险溢价与累库间拉锯。",
-     "source": "OilPrice",
-     "tag": "原油",
+     "title": "两艘油轮阿曼附近遇袭，中东供应风险溢价重燃",
+     "summary": "英国海事贸易行动办公室称两艘油轮在阿曼附近遭袭，其中一次袭击造成多人伤亡。叠加此前沙特能源设施遇袭报道，原油战争溢价本周重新计入，但随后部分回吐。关注布伦特期限结构、运费及中东航线保险成本变化。",
+     "source": "gCaptain",
+     "tag": "原油供给",
      "level": "重大",
      "scope": "全球",
-     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+     "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
      "time": "今日"
     },
     {
-     "title": "EIA：美国原油库存续增80万桶，钻机数继续爬升",
-     "summary": "截至12月18日当周美国原油库存增加80万桶，库存重回上升通道；贝克休斯数据显示美国油气活跃钻机数最新报告期继续增加。供给端持续宽松，对油价构成中期压制，关注库存拐点是否确认。",
-     "source": "OilPrice",
-     "tag": "库存",
+     "title": "美国计划13年向欧洲销售450亿美元LNG",
+     "summary": "报告称美国预计未来13年向欧洲出售450亿美元液化天然气，因即将实施的俄罗斯供应禁令创造机会。欧洲气源结构加速转向美国，利好美国LNG出口商与相关航运，关注欧洲TTF与美湾价差及运力紧张程度。",
+     "source": "gCaptain",
+     "tag": "LNG贸易",
      "level": "重要",
      "scope": "全球",
-     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+     "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
      "time": "今日"
     },
     {
-     "title": "霍尔木兹受限，全球LNG过剩预期推迟至2027年后",
-     "summary": "中东冲突使霍尔木兹海峡出口严重受限、航运威胁持续，全球LNG即将过剩的预期被推迟。亚洲现货气价两个月前曾破30美元/百万英热，现回落；供应扰动与投资潮并存，天然气近月波动加大。",
-     "source": "OilPrice",
-     "tag": "LNG",
-     "level": "重要",
-     "scope": "全球",
-     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
-     "time": "今日"
-    },
-    {
-     "title": "IEA署长：铜是电力时代关键原材料，但价格跌至一年低点",
-     "summary": "铜12月中旬触及一年低点，同时到2050年需3320亿美元新矿投资才能填补供应缺口。短期价格疲弱与长期缺口并存，关注铜价在低位的库存与冶炼端变化，以及电网/AI数据中心需求兑现节奏。",
+     "title": "铜矿投资缺口达3320亿美元，铜价却创一年新低",
+     "summary": "CNBC称铜面临3320亿美元采矿投资缺口，但铜价12月中旬刚创一年新低。长期供给缺口与短期价格疲弱背离，关注冶炼加工费、库存去化节奏及矿端扰动是否触发价格修复。",
      "source": "CNBC",
-     "tag": "铜",
+     "tag": "铜供需",
      "level": "重要",
      "scope": "全球",
      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
      "time": "今日"
     },
     {
-     "title": "中国考虑稀土出口禁令，美芯片战升级",
-     "summary": "华盛顿最新对华半导体限制可能反噬，北京正考虑大规模稀土出口新限制。稀土分离环节是中国真正卡点，两大稀土集团正收购分离厂与磁材厂。若禁令落地，稀土永磁与相关期货品种将剧烈重定价。",
-     "source": "OilPrice",
-     "tag": "稀土",
-     "level": "重大",
+     "title": "金价年内跌超16%，华尔街银行看2027年修复",
+     "summary": "国际金价今年累计跌超16%，或创2013年以来最大年跌幅；但多家华尔街银行预计2027年金价将回升，理由是美国货币宽松、央行与ETF持续购金。关注实际利率与央行购金数据对金价的支撑验证。",
+     "source": "FT",
+     "tag": "黄金",
+     "level": "重要",
      "scope": "全球",
-     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+     "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+     "time": "今日"
+    },
+    {
+     "title": "全球最大海上风电场Hornsea 3开始发电",
+     "summary": "位于英格兰诺福克海岸约74英里处的Hornsea 3海上风电场叶片开始转动并首次发电。欧洲风电供给增加，对天然气发电需求形成边际替代，关注欧洲电力价格与天然气季节性需求变化。",
+     "source": "OilPrice",
+     "tag": "风电供给",
+     "level": "参考",
+     "scope": "区域",
+     "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
      "time": "今日"
     }
    ],
@@ -91,33 +101,63 @@
    "name": "股市与财报",
    "items": [
     {
-     "title": "特朗普将签署对华AI芯片及设备出口管制法案",
-     "summary": "特朗普表示不会否决对华AI芯片与工具出口管制立法，尽管承认会「造成很多问题」；中方威胁「坚决反制」。法案生效将直接冲击对华算力芯片与设备供应链，利好国产替代，利空依赖中国收入的美国芯片股。",
-     "source": "FT",
-     "tag": "出口管制",
-     "level": "重大",
-     "scope": "全球",
-     "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-     "time": "今日"
-    },
-    {
-     "title": "亚马逊向AI购物助手开放，与Instinct合作并洽谈Meta、OpenAI",
-     "summary": "亚马逊与AI代理Instinct合作推荐商品，并与Meta、OpenAI洽谈接入，尽管广告收入面临威胁。AI购物入口重构电商流量分配，关注对亚马逊广告业务及电商代运营、营销服务商的传导。",
-     "source": "FT",
-     "tag": "AI电商",
-     "level": "重要",
-     "scope": "行业",
-     "url": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-     "time": "今日"
-    },
-    {
-     "title": "Cerebras遭诉讼：全球最大芯片寿命远短于招股书披露",
-     "summary": "诉讼指控Cerebras晶圆级AI芯片磨损远快于IPO文件所述，做空方称实际寿命仅1.5-2.5年。若属实将冲击其商业模式与估值，并影响晶圆级方案在AI数据中心的采用预期。",
-     "source": "Tom's Hardware",
-     "tag": "诉讼",
+     "title": "爱丽家居三日涨停，静态市盈率264倍提示炒作风险",
+     "summary": "爱丽家居连续三日涨停，收盘18.77元，静态市盈率264.73倍，远高于行业24.33倍；公司拟5.997亿元收购欧康诺92.27%股权，评估增值率535.5%。外部流通盘小，公司自认存在非理性炒作风险，关注收购进展与监管问询。",
+     "source": "36氪",
+     "tag": "异动风险",
      "level": "重要",
      "scope": "公司",
-     "url": "https://www.tomshardware.com/software/windows/microsoft-paywalls-notepads-seven-ai-tools-and-paints-image-creator-plans-start-at-usd9-99-per-month-while-generative-erase-stays-free",
+     "url": "https://36kr.com/newsflashes/4127644856506888?f=rss",
+     "time": "今日"
+    },
+    {
+     "title": "广东鸿图4连板：机器人零部件尚无量产订单和收入",
+     "summary": "广东鸿图披露异动公告，主营精密铝/镁合金及汽车内外饰，机器人零部件业务尚处市场拓展阶段，未取得量产订单及收入，后续拓展成效不确定。4连板后题材证伪风险上升，关注资金退潮与板块联动。",
+     "source": "36氪",
+     "tag": "题材证伪",
+     "level": "重要",
+     "scope": "公司",
+     "url": "https://36kr.com/newsflashes/4127644856506888?f=rss",
+     "time": "今日"
+    },
+    {
+     "title": "东方嘉盛澄清：不销售光刻机及零部件，仅提供仓储物流",
+     "summary": "东方嘉盛三日涨幅偏离超20%后公告，主营一体化供应链服务，不销售光刻机及零部件，不涉及研发生产制造与维修翻新检测，仅提供零备件仓储物流。半导体概念炒作被公司否认，关注资金是否撤离。",
+     "source": "36氪",
+     "tag": "概念澄清",
+     "level": "重要",
+     "scope": "公司",
+     "url": "https://36kr.com/newsflashes/4127644856506888?f=rss",
+     "time": "今日"
+    },
+    {
+     "title": "*ST启环触及面值退市，12月28日起停牌",
+     "summary": "*ST启环连续20个交易日收盘价低于1元，收到深交所终止上市事先告知书，股票自12月28日开市起停牌。面值退市落地，关注退市整理期安排及对低价股、ST板块情绪的压制。",
+     "source": "36氪",
+     "tag": "退市",
+     "level": "重要",
+     "scope": "公司",
+     "url": "https://36kr.com/newsflashes/4127644856506888?f=rss",
+     "time": "今日"
+    },
+    {
+     "title": "大连友谊控股股东筹划控制权变更，12月28日起停牌",
+     "summary": "大连友谊控股股东武信投资控股筹划控制权变更，涉及其所持股份100%，交易对手方属批发业，可能导致实控人变更，股票自12月28日起停牌不超2个交易日。关注复牌后控制权溢价与资产注入预期。",
+     "source": "36氪",
+     "tag": "控制权变更",
+     "level": "参考",
+     "scope": "公司",
+     "url": "https://36kr.com/newsflashes/4127644856506888?f=rss",
+     "time": "今日"
+    },
+    {
+     "title": "粤桂股份子公司1247.58万元收购广东宝晶60%股权",
+     "summary": "粤桂股份全资子公司瑞盈投资拟以1247.58万元收购广东宝晶60%股权，标的主营导电银浆生产销售。交易推动“硫磷硅+新能源材料”布局，形成“银粉-银浆”纵向一体化，关注并表贡献与银浆行业景气。",
+     "source": "36氪",
+     "tag": "并购",
+     "level": "参考",
+     "scope": "公司",
+     "url": "https://36kr.com/newsflashes/4127644856506888?f=rss",
      "time": "今日"
     }
    ],
@@ -127,23 +167,33 @@
    "name": "存储与显卡",
    "items": [
     {
-     "title": "存储价格达2025年三季末的5-6倍，手机市场被重塑",
-     "summary": "2026年内存价格已升至2025年三季度末水平的5-6倍，同时挤压手机厂商与消费者。存储涨价周期仍在延续，关注合约价续涨对模组厂、手机链成本与终端出货的传导，以及原厂扩产节奏。",
+     "title": "2026年内存价格达2025年三季末的5-6倍，手机市场承压",
+     "summary": "DigiTimes年度回顾称，2026年内存价格已升至2025年第三季度末水平的5至6倍，智能手机厂商与消费者同时承压。存储涨价向终端传导，关注手机BOM成本、厂商砍单风险及存储原厂合约价续涨幅度。",
      "source": "DigiTimes",
-     "tag": "存储涨价",
+     "tag": "内存涨价",
      "level": "重大",
      "scope": "全球",
-     "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+     "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
      "time": "今日"
     },
     {
-     "title": "晶圆代工产能利用率超90%，台积电达97%并酝酿涨价",
-     "summary": "AI数据中心扩张带动先进与成熟制程及先进封装需求，台湾晶圆代工产能利用率自年初逐季攀升，年底整体超90%，部分产线满载；台积电整体达97%，台积电、联电酝酿涨价。关注涨价函落地时点与幅度。",
-     "source": "快科技",
-     "tag": "代工涨价",
-     "level": "重大",
-     "scope": "全球",
-     "url": "https://news.mydrivers.com/1/1176/1176046.htm",
+     "title": "三星980 PRO写入129TB健康度归零，指向旧固件缺陷",
+     "summary": "用户报告三星980 PRO 1TB在仅129TB写入后SSD健康度降至0%，远低于标称耐久度4倍水平，迹象指向旧版固件缺陷。消费级SSD可靠性争议升温，关注三星固件更新与渠道退货、二手盘折价情况。",
+     "source": "Wccftech",
+     "tag": "SSD可靠性",
+     "level": "参考",
+     "scope": "行业",
+     "url": "https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware/",
+     "time": "今日"
+    },
+    {
+     "title": "ADATA将于CES 2027展示AI存储与内存新品",
+     "summary": "ADATA宣布以“Powering AI Possibilities”为主题参加CES 2027，展示内存模组与闪存存储最新产品。存储原厂在AI需求下加速产品迭代，关注新品定价与渠道备货节奏对现货价的影响。",
+     "source": "TechPowerUp",
+     "tag": "存储新品",
+     "level": "参考",
+     "scope": "行业",
+     "url": "https://www.techpowerup.com/356122/tcl-to-show-its-first-sqd-mini-led-monitor-in-january",
      "time": "今日"
     }
    ],
@@ -153,53 +203,33 @@
    "name": "产业与技术",
    "items": [
     {
-     "title": "OpenAI 2027年算力账单或达900亿美元，IPO承压",
-     "summary": "OpenAI明年算力支出或达900亿美元，2028年可能膨胀至1200-1600亿美元。投资者担忧其盈利路径，算力资本开支的可持续性成为AI链核心变量，直接影响GPU、光模块与数据中心电力需求预期。",
+     "title": "台积电三季度代工领先扩大，营收增速约为同行两倍",
+     "summary": "DigiTimes称台积电2026年三季度代工领先优势扩大，营收增速接近其他纯代工厂的两倍，AI需求拉动明显。先进制程与CoWoS产能继续向台积电集中，关注其资本开支指引及对二线代工、封测的挤压。",
      "source": "DigiTimes",
-     "tag": "算力开支",
-     "level": "重大",
-     "scope": "全球",
-     "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
-     "time": "今日"
-    },
-    {
-     "title": "台积电三季度代工领先扩大，收入增速近对手两倍",
-     "summary": "AI热潮下台积电2026年三季度对纯代工对手的领先扩大，收入增速接近其他纯代工厂的两倍。先进制程与封装集中度进一步提升，关注对二线代工与设备、材料订单的挤出效应。",
-     "source": "DigiTimes",
-     "tag": "代工格局",
+     "tag": "晶圆代工",
      "level": "重要",
      "scope": "全球",
-     "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+     "url": "https://www.digitimes.com/news/a20261222VL222/2026-cybersecurity-openai-data.html",
      "time": "今日"
     },
     {
-     "title": "三星拟2027年建1.4nm试产线，2029年量产挑战台积电",
-     "summary": "三星计划2027年建设1.4nm芯片试产线，目标2029年量产，以缩小与台积电的技术差距。若推进顺利将改变先进制程双寡头格局，关注设备订单与良率进展对存储/代工估值的影响。",
-     "source": "DigiTimes",
-     "tag": "先进制程",
+     "title": "大摩：2035年全球Robotaxi车队约240万辆",
+     "summary": "摩根士丹利《2027年机器人年鉴》预计到2035年全球Robotaxi车队规模约240万辆，认为投资者尚未充分认识特斯拉Robotaxi扩张速度与规模潜力，同时脑机接口迈向商业化。关注自动驾驶产业链订单与特斯拉估值重估。",
+     "source": "36氪",
+     "tag": "Robotaxi",
      "level": "重要",
      "scope": "全球",
-     "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+     "url": "https://36kr.com/newsflashes/4127644856506888?f=rss",
      "time": "今日"
     },
     {
-     "title": "云南锗业拟募资36.25亿元扩产磷化铟，押注AI光芯片",
-     "summary": "云南临沧鑫圆锗业拟募资至多36.25亿元（约5.41亿美元）扩产磷化铟（InP），该材料是AI光通信芯片衬底。扩产落地将影响光模块上游衬底供需，关注国内InP自给率提升对光芯片链的成本传导。",
-     "source": "DigiTimes",
-     "tag": "磷化铟",
-     "level": "重要",
-     "scope": "行业",
-     "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
-     "time": "今日"
-    },
-    {
-     "title": "AWS Trainium 3供应链称出货正常，Accton被列入BIS名单",
-     "summary": "美国BIS将台湾网络设备商Accton列为某物流公司别名后，AI供应链动荡；但AWS Trainium 3供应链报告出货正常。关注BIS名单扩大对台系网络与AI服务器链的合规风险与订单转移。",
-     "source": "DigiTimes",
-     "tag": "BIS名单",
-     "level": "重要",
-     "scope": "行业",
-     "url": "https://www.digitimes.com/news/a20261224VL227/revenue-tsmc-taiwan-market-2026.html",
+     "title": "Meta每年斥资超1亿美元购买新闻内容授权用于AI",
+     "summary": "法庭文件披露Meta内容授权业务负责人证词：Meta每年在新闻内容授权协议上支出按年化计算超过1亿美元。AI训练数据版权成本显性化，关注内容版权方议价能力提升及AI公司数据采购开支对利润的影响。",
+     "source": "36氪",
+     "tag": "AI版权",
+     "level": "参考",
+     "scope": "全球",
+     "url": "https://36kr.com/newsflashes/4127644856506888?f=rss",
      "time": "今日"
     }
    ],
@@ -209,33 +239,23 @@
    "name": "政策与地缘",
    "items": [
     {
-     "title": "美中同意延长贸易休战六个月，芯片管制未松动",
-     "summary": "美中同意将关税休战再延长六个月，但半导体出口管制不在休战范围内。特朗普同时考虑收紧对华芯片限制，北京威胁反制。关税缓和利好出口链情绪，但芯片管制升级风险仍压制科技供应链。",
-     "source": "BBC World",
-     "tag": "贸易休战",
+     "title": "美拟签署《2026年出口管制现代化法案》，中方将坚决反制",
+     "summary": "商务部就美拟签署《2026年出口管制现代化法案》答问称中方必将坚决反制，坚定维护国家主权、安全、发展利益；特朗普承认该法案“可能引发大规模贸易战，甚至更糟”。出口管制升级冲击半导体设备、光刻机零部件与稀土磁材，关注反制清单与生效时间。",
+     "source": "中新网·财经",
+     "tag": "出口管制",
      "level": "重大",
      "scope": "全球",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755075.shtml",
      "time": "今日"
     },
     {
-     "title": "荷兰法院禁止销售Meta智能眼镜，指公共隐私风险",
-     "summary": "荷兰法院以公共隐私风险为由禁止销售Meta智能眼镜，Meta称将上诉，指裁决基于对其产品与隐私保护的不当评估。若禁令扩散至欧盟，将影响智能眼镜出货与相关供应链预期。",
-     "source": "BBC World",
-     "tag": "监管",
+     "title": "普京签署总统令：2027年征召28.6万人入伍",
+     "summary": "普京签署总统令，规定2027年征召28.6万名俄罗斯公民服义务兵役，文件已公布。俄乌冲突延续背景下兵员补充，关注对俄能源出口、欧洲天然气与小麦等农产品供应的扰动。",
+     "source": "中新网·要闻",
+     "tag": "俄乌冲突",
      "level": "重要",
-     "scope": "区域",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "time": "今日"
-    },
-    {
-     "title": "中国以间谍、空壳公司与走私猎取台湾芯片",
-     "summary": "报道称中国通过挖角、走私与间谍手段获取台湾芯片技术与人才。美中芯片战下，技术外流与出口管制执行力度成为变量，关注对台系芯片厂合规成本与大陆替代进度的双向影响。",
-     "source": "NYT World",
-     "tag": "芯片战",
-     "level": "重要",
-     "scope": "区域",
-     "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+     "scope": "全球",
+     "url": "https://www.chinanews.com.cn/iframe/2026/12-26/10755109.shtml",
      "time": "今日"
     }
    ],
@@ -245,62 +265,40 @@
    "name": "事件与价差",
    "items": [
     {
-     "title": "CMP 170HX矿卡解锁80GB显存计算卡，工具密集开源",
-     "summary": "GitHub出现多个CMP 170HX解锁80GB显存与A100 fuse的工具与vLLM推理配置，社区已有人复现并给出3x/4x卡PP=4部署方案。处于工具刚出现、已有人复现阶段，二手卡尚未跟涨，是矿卡价值重估的早期窗口。",
+     "title": "CMP 170HX解锁为A100 80GB工具链密集开源，二手卡重估窗口打开",
+     "summary": "GitHub同日出现多个CMP 170HX相关项目：Pico电压毛刺+OTP熔丝烧写+纯软件A100 80GB PCIe转换工具（★87），以及CUDA推理引擎、Qwen3.8-Flash-Next在3x/4x 170HX上的部署脚本。处于“工具刚出现、已有人复现”阶段，尚未见批量出货与二手价跟涨，关注矿卡报价与显存容量溢价。",
      "source": "GitHub雷达",
      "tag": "源头",
      "level": "重大",
-     "scope": "行业",
-     "url": "https://github.com/acce1erated/qwen4-35b-a3b-stack-c-cmp170hx",
-     "window": "工具刚开源，二手未跟涨",
+     "scope": "全球",
+     "url": "https://github.com/CAMonett/qwengine-170HX",
+     "window": "工具刚出现，二手未跟涨",
      "time": "今日"
     },
     {
-     "title": "CMP 170HX驱动fuse解锁仓库更新，批量出货前夜",
-     "summary": "GitHub仓库cmp-170hx-driver-fuse提供CMP170HX fuse解锁80GB方案，最近推送12月24日，星标尚低。处于工具刚出现阶段，若被批量采用将推升二手CMP 170HX价格，关注国内二手卡报价是否启动。",
-     "source": "GitHub雷达",
-     "tag": "源头",
-     "level": "重要",
-     "scope": "行业",
-     "url": "https://github.com/acce1erated/qwen4-35b-a3b-stack-c-cmp170hx",
-     "window": "国内尚未跟进",
-     "time": "今日"
-    },
-    {
-     "title": "台积电、联电酝酿涨价，代工涨价函落地前窗口",
-     "summary": "产能利用率超90%、台积电达97%，台积电与联电酝酿涨价。涨价函尚未全面落地，处于预期发酵阶段，关注成熟制程与先进封装报价上调对设计公司成本与代工股盈利的时点差。",
-     "source": "快科技",
-     "tag": "涨价窗口",
+     "title": "美对欧LNG长协与俄气禁令之间的时间差",
+     "summary": "美国计划13年向欧洲销售450亿美元LNG，而欧盟对俄供应禁令即将生效。处于“长协签署、禁令未落地”的窗口期，关注欧洲TTF与美国亨利港价差、LNG船运力租金是否提前反映。",
+     "source": "gCaptain",
+     "tag": "价差",
      "level": "重要",
      "scope": "全球",
-     "url": "https://news.mydrivers.com/1/1176/1176046.htm",
-     "window": "涨价函落地前",
-     "time": "今日"
-    },
-    {
-     "title": "美中关税休战延长六个月，出口链情绪修复窗口",
-     "summary": "美中同意延长关税休战六个月，但芯片管制未松动。关税缓和为出口链提供约六个月的确定性窗口，关注对美出口占比高的品种与航运、集装箱运价的短期修复。",
-     "source": "BBC World",
-     "tag": "政策窗口",
-     "level": "重要",
-     "scope": "全球",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-     "window": "还剩约6个月",
+     "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+     "window": "禁令生效前窗口",
      "time": "今日"
     }
    ],
    "en": "Events"
   }
  ],
- "date": "2026-12-25",
- "weekday": "星期五",
- "generated_at": "2026-12-25 21:02",
+ "date": "2026-12-26",
+ "weekday": "星期六",
+ "generated_at": "2026-12-26 08:53",
  "mode": "llm",
  "stats": {
-  "sources": 34,
-  "raw": 756,
-  "clean": 600,
+  "sources": 28,
+  "raw": 656,
+  "clean": 433,
   "picked": 24,
-  "failed": 0
+  "failed": 4
  }
 }
