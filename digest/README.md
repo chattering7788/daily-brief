@@ -1,6 +1,6 @@
 # 全球日报 · daily-brief
 
-每天 08:00 自动抓取全球信源，提炼成 18 条中文简报，生成网页并推送到手机。
+每天 07:30（北京时间）自动抓取全球信源，提炼成中文简报，生成网页并推送到手机。
 
 ## 链路
 
@@ -45,7 +45,7 @@ push.py       Server酱（微信）/ Bark（iOS）/ Telegram
    - **Secrets**: `LLM_API_KEY`（必填）、`SERVERCHAN_KEY` 或 `BARK_KEY`
    - **Variables**: `LLM_BASE_URL`（默认 `https://api.deepseek.com/v1`）、`LLM_MODEL`（默认 `deepseek-chat`）、`PAGES_URL`
 3. Settings → Pages → Source 选 `main` 分支根目录，日报就能在线看
-4. 工作流见 `.github/workflows/daily.yml`，默认 UTC 00:00（北京 08:00）
+4. 工作流见 `.github/workflows/daily.yml`，定时为 UTC 23:30（北京 07:30），刻意避开整点拥堵
 
 手动触发：Actions → daily-brief → Run workflow。
 

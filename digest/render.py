@@ -137,7 +137,7 @@ def render(d):
 
   <div class="topbar">
     <div class="brand">全球日报<span>GLOBAL BRIEFING</span></div>
-    <div class="date">VOL.001 · 每日 08:00</div>
+    <div class="date">VOL.001 · 每日 07:30</div>
   </div>
 
   <div class="masthead">

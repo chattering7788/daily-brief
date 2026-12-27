@@ -2,7 +2,10 @@ name: daily-brief
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    # UTC 23:30 = 北京时间 07:30。
+    # 原先 00:00 UTC（北京 08:00）是 GitHub 定时任务最拥堵的整点，实测排队 50 分钟；
+    # 提前到 23:30 既早半小时，也避开了整点高峰。
+    - cron: "30 23 * * *"
   workflow_dispatch: {}
 
 permissions:
