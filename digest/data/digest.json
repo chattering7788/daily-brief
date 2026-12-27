@@ -1,48 +1,52 @@
 {
  "brief": [
-  "美债10年期收益率突破5%，为2022年以来最大年度涨幅，美元指数8周连涨终结但年度仍强。利率上行压制黄金（或创2013年以来最差年度表现），同时抬升全球房贷利率（美国30年期7.21%），地产链承压。",
-  "原油多空交织：EIA预计美国产量未来十年下降（布伦特低于70美元假设），但2027年布伦特均价预期82美元；WTI对布伦特贴水扩至11年最阔，美油出口套利窗口打开。中东局势（伊朗霍尔木兹、胡塞袭沙特）提供地缘溢价。",
-  "存储链出现反噬信号：内存/闪存涨价数倍后，PC与手机销量创2013年以来最严重下滑，闪迪股价跌70%；但HBM4E竞赛与三星/SK海力士东南亚扩产显示高端存储供需仍紧。工信部对光伏、锂电池产能调控落地。"
+  "特朗普明确不签署《2026年出口管制现代化法案》，称其会严重损害美中关系，并强调几乎所有芯片都在中国台湾制造。芯片出口管制预期降温，短期利好半导体设备与国产替代情绪，但法案未签署不等于管制放松，后续需关注行政令替代路径。",
+  "SK海力士宣布HBM4E完成开发并开始量产，AI存储代际切换提速。HBM供给紧张格局延续，关注国内存储模组、先进封装及HBM设备材料环节的订单传导，同时留意三星、美光跟进节奏对合约价的压制。",
+  "红海与霍尔木兹航运风险持续：圣诞期间商船遇袭致2死3伤，胡塞武装与沙特联军互袭升级，中东至亚洲油运与LNG运费维持高位。原油地缘溢价未消，关注VLCC运价与国内SC原油、燃料油裂解价差。"
  ],
  "sections": [
   {
    "name": "宏观与利率",
    "items": [
     {
-     "title": "10年期美债收益率突破5%，创2022年以来最大年度涨幅",
-     "summary": "10年期美债收益率升破5%，为2022年以来最大年度涨幅。传导链：利率上行压制黄金（或创2013年以来最差年度表现）、抬升全球房贷利率（美国30年期7.21%）、利好银行净息差。关注后续就业数据对1月美联储加息的测试。",
-     "source": "CEO Economy",
-     "tag": "利率",
-     "level": "重大",
-     "scope": "全球",
-     "url": "https://ceoeconomy.com"
-    },
-    {
-     "title": "美元8周连涨终结，但年度仍有望创2022年以来最佳",
-     "summary": "美元指数8周连涨告终，但年度表现仍为2022年以来最强。对人民币及新兴市场汇率构成压力，关注国内结售汇与外资流向。",
-     "source": "24/7 Wall St.",
-     "tag": "汇率",
+     "title": "美国财政部本周密集发债，收益率上行或压制科技股估值",
+     "summary": "美国财政部周一单日发行1390亿美元国债，本周合计拍卖1830亿美元。供给放量推升长端收益率，若10年期美债收益率突破前高，将直接压制高估值科技股与成长风格，同时利好美元指数。关注拍卖倍数与尾部利差。",
+     "source": "Coinpaper",
+     "tag": "美债供给",
      "level": "重要",
      "scope": "全球",
-     "url": "https://247wallst.com"
+     "url": "",
+     "time": "今日"
     },
     {
-     "title": "美国初请失业金数据将测试1月美联储加息预期",
-     "summary": "美国初请失业金数据成为1月美联储是否加息的关键测试。若就业韧性超预期，利率上行与美元强势延续，压制贵金属与成长股估值。",
-     "source": "Antigua News",
-     "tag": "就业",
+     "title": "特朗普称美联储是“最大最危险敌人”，政策独立性风险升温",
+     "summary": "特朗普公开抨击美联储为“最大且最危险的敌人”，市场对2027年货币政策政治化担忧上升。若美联储独立性受质疑，美元信用溢价与黄金避险需求将同步走强，关注美元指数与COMEX黄金的联动。",
+     "source": "Crypto Briefing",
+     "tag": "美联储",
      "level": "重要",
      "scope": "全球",
-     "url": "https://antiguanews.com"
+     "url": "",
+     "time": "今日"
     },
     {
-     "title": "全球实际房价创2008年以来最长连跌",
-     "summary": "利率上升与家庭预算压力导致多国实际房价连跌，为2008年以来最长。美国30年期房贷利率7.21%维持高位，地产链与建材需求承压。",
-     "source": "FT",
-     "tag": "地产",
+     "title": "日元2027年预测：美联储加息或推动美元/日元升至175",
+     "summary": "FXEmpire预测若美联储继续加息，美元/日元2027年可能升至175。日元贬值压力将强化日本进口通胀与套息交易，关注日元汇率对日经出口股及全球风险偏好的传导。",
+     "source": "FXEmpire",
+     "tag": "日元汇率",
      "level": "参考",
      "scope": "全球",
-     "url": "https://ft.com"
+     "url": "",
+     "time": "今日"
+    },
+    {
+     "title": "标普500六日累涨6.6%，跨年行情延续性待验证",
+     "summary": "标普500六个交易日累计上涨6.6%，市场关注涨势能否延续至1月。若美联储会议纪要偏鹰，短线获利回吐压力上升；反之若确认降息路径，风险资产跨年行情可延续。",
+     "source": "Coinpaper",
+     "tag": "美股情绪",
+     "level": "参考",
+     "scope": "全球",
+     "url": "",
+     "time": "今日"
     }
    ],
    "en": "Macro"
@@ -51,58 +55,54 @@
    "name": "商品与期货",
    "items": [
     {
-     "title": "EIA：美国原油产量未来十年将下降，布伦特低于70美元假设",
-     "summary": "EIA预计美国原油产量未来十年下降，基于布伦特低于70美元的价格假设。若成真，中期供给收缩支撑油价底部；但短期与2027年布伦特均价82美元的预期形成分歧，关注页岩油资本开支指引。",
-     "source": "EnergyNow.com",
-     "tag": "原油供给",
+     "title": "红海航运遇袭致2死3伤，中东航运危机累计超250起",
+     "summary": "圣诞期间商船遇袭致2名船员死亡、3人受伤，阿曼附近油轮遭袭，胡塞武装与沙特联军互袭升级，红海危机累计事件超250起。中东至亚洲油运与LNG运费维持高位，原油地缘溢价难消，关注VLCC运价与SC原油、燃料油裂解价差。",
+     "source": "gCaptain",
+     "tag": "航运风险",
      "level": "重大",
      "scope": "全球",
-     "url": "https://energynow.com"
+     "url": "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/",
+     "time": "今日"
     },
     {
-     "title": "WTI对布伦特贴水扩至11年最阔，美油出口套利窗口打开",
-     "summary": "WTI对布伦特贴水达11年最阔，美国原油出口预计上升。跨市场价差套利窗口打开，关注美湾至亚洲运费与出口装船数据，对国内SC原油形成进口成本传导。",
-     "source": "EnergyNow.com",
-     "tag": "价差",
+     "title": "俄罗斯LNG油轮抢在1月1日禁令前抵欧，欧洲气价短期承压",
+     "summary": "载运俄罗斯LNG的油轮正抢在欧盟1月1日海运禁令生效前抵达欧洲港口。禁令生效后欧洲LNG供给收紧，TTF气价与亚洲JKM价差可能扩大，关注国内LNG进口成本与天然气板块。",
+     "source": "Hellenic Shipping",
+     "tag": "LNG禁令",
      "level": "重要",
      "scope": "全球",
-     "url": "https://energynow.com"
+     "url": "https://www.hellenicshippingnews.com/iron-ore-heads-for-first-weekly-gain-in-3-weeks/",
+     "time": "今日"
     },
     {
-     "title": "伊拉克推动OPEC+增产至590万桶/日，长期目标1000万桶/日",
-     "summary": "伊拉克推动OPEC+将配额提至590万桶/日，长期产能目标1000万桶/日（2030-2032），并计划吸引3000亿美元投资。若配额松动，中期供给压力上升，压制油价上行空间。",
-     "source": "OilPrice",
-     "tag": "OPEC+",
+     "title": "铁矿石期货逼近625元/吨，三周来首次周线收涨",
+     "summary": "铁矿石期货徘徊于625元/吨附近，受周末前空头回补推动，录得三周来首次周线涨幅。短期反弹以空头平仓为主，需求端未见实质改善，关注钢厂开工率与港口库存能否配合。",
+     "source": "Hellenic Shipping",
+     "tag": "铁矿石",
      "level": "重要",
-     "scope": "全球",
-     "url": "https://oilprice.com"
+     "scope": "行业",
+     "url": "https://www.hellenicshippingnews.com/iron-ore-heads-for-first-weekly-gain-in-3-weeks/",
+     "time": "今日"
     },
     {
-     "title": "胡塞袭击沙特首都致2死，中东地缘溢价回升",
-     "summary": "胡塞武装袭击利雅得致2人死亡，为10月机场袭击后首次。中东冲突升级叠加伊朗霍尔木兹海峡风险，原油地缘溢价回升，关注布伦特近月合约与波动率。",
-     "source": "NYT World",
-     "tag": "地缘",
-     "level": "重要",
-     "scope": "全球",
-     "url": "https://nytimes.com"
-    },
-    {
-     "title": "俄罗斯LNG抢在欧盟进口禁令前赶运，新年窗口关闭",
-     "summary": "载运俄罗斯LNG的油轮抢在欧盟新年进口禁令生效前赶运。禁令生效后欧洲天然气供给边际收紧，关注TTF价格与LNG运费，对国内天然气进口成本有传导。",
-     "source": "gCaptain",
-     "tag": "天然气",
-     "level": "重要",
-     "scope": "区域",
-     "url": "https://gcaptain.com"
-    },
-    {
-     "title": "厄尔尼诺持续至2027年一季度，可可价格三季度环比涨46%",
-     "summary": "世界气象组织称强厄尔尼诺持续至2027年一季度，非洲多国极端天气冲击可可产区，三季度国际可可价格环比涨46%。极端天气向食品加工端传导，关注软商品期货。",
-     "source": "36氪",
-     "tag": "农产品",
+     "title": "富查伊拉燃料油库存12月环比增39%，高硫供应宽松",
+     "summary": "富查伊拉12月燃料油平均库存较11月增加39%。中东高硫燃料油供应宽松，对高硫裂解价差形成压制，关注新加坡燃料油库存与国内FU价差结构。",
+     "source": "Hellenic Shipping",
+     "tag": "燃料油",
      "level": "参考",
-     "scope": "全球",
-     "url": "https://36kr.com"
+     "scope": "行业",
+     "url": "https://www.hellenicshippingnews.com/iron-ore-heads-for-first-weekly-gain-in-3-weeks/",
+     "time": "今日"
+    },
+    {
+     "title": "俄气远东对华天然气管道“一个月内”投运",
+     "summary": "俄气CEO称远东对华天然气出口管道将于“一个月内”投运。中国管道气进口来源多元化，对国内LNG现货需求形成边际替代，关注冬季用气高峰后的气价回落节奏。",
+     "source": "Hellenic Shipping",
+     "tag": "天然气",
+     "level": "参考",
+     "scope": "区域",
+     "url": "https://www.hellenicshippingnews.com/iron-ore-heads-for-first-weekly-gain-in-3-weeks/",
+     "time": "今日"
     }
    ],
    "en": "Futures"
@@ -111,31 +111,44 @@
    "name": "股市与财报",
    "items": [
     {
-     "title": "41%标普500成分股年内跑输美债，资金分流压力显现",
-     "summary": "41%的标普500成分股年内未能跑赢短期美债收益率。利率5%环境下权益风险溢价被压缩，资金分流至固定收益，关注高估值成长股与红利股的相对表现。",
-     "source": "24/7 Wall St.",
-     "tag": "资金流",
+     "title": "华尔街价值股跑赢成长股幅度创数十年最大，AI行情退潮",
+     "summary": "随着AI行情退潮，华尔街价值股相对成长股的超额收益创数十年来最大。风格切换利好低估值红利与周期板块，压制高估值AI算力链，关注A股红利指数与科创50的相对强弱。",
+     "source": "FT",
+     "tag": "风格切换",
      "level": "重要",
      "scope": "全球",
-     "url": "https://247wallst.com"
+     "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+     "time": "今日"
     },
     {
-     "title": "标普500七日涨8%，对冲基金空头为多头1.8倍",
-     "summary": "标普500七日内涨8%，但对冲基金空头仓位为多头的1.8倍。空头回补与逼空风险并存，关注指数期货持仓与波动率，短期方向分歧加大。",
-     "source": "KuCoin",
-     "tag": "仓位",
-     "level": "参考",
-     "scope": "全球",
-     "url": "https://kucoin.com"
-    },
-    {
-     "title": "中国对富人征税加码，2026年税收或创3000亿美元纪录",
-     "summary": "北京加大高收入群体税收征管，2026年税收或达3000亿美元纪录。对高净值资金流向与消费板块有边际影响，关注后续征管细则与资本市场反应。",
+     "title": "AI债务信用违约互换成本升至纪录高位",
+     "summary": "AI相关债务的CDS成本年内持续攀升并在近几周创纪录新高。AI资本开支的融资成本上升，若信用利差继续走阔，将压制数据中心与算力租赁类公司的估值与再融资能力。",
      "source": "FT",
-     "tag": "税收",
+     "tag": "AI信用",
+     "level": "重要",
+     "scope": "全球",
+     "url": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+     "time": "今日"
+    },
+    {
+     "title": "科创板12月利好公告超140项，回购增持占73份",
+     "summary": "12月1日至25日科创板公司利好公告超140项，其中回购增持类73份（新增回购计划24份、增持计划5份），2家公司核心股东承诺不减持，经营性利好72家次。产业资本托底信号密集，关注科创50ETF资金流向。",
+     "source": "中新网",
+     "tag": "科创板",
+     "level": "重要",
+     "scope": "行业",
+     "url": "",
+     "time": "今日"
+    },
+    {
+     "title": "A股蓄势筑底，机构称跨年行情概率上升",
+     "summary": "证监会与央行、国资委、金融监管总局沟通释放政策信号，ETF资金持续流入，机构认为指数下行空间有限、跨年行情概率上升。关注成交量能否放大与券商板块的先行信号。",
+     "source": "36氪",
+     "tag": "A股策略",
      "level": "参考",
      "scope": "区域",
-     "url": "https://ft.com"
+     "url": "https://36kr.com/newsflashes/4131083718682370?f=rss",
+     "time": "今日"
     }
    ],
    "en": "Equities"
@@ -144,40 +157,34 @@
    "name": "存储与显卡",
    "items": [
     {
-     "title": "内存闪存涨价数倍反噬：PC手机销量创2013年以来最严重下滑，闪迪股价跌70%",
-     "summary": "内存与闪存一年涨价数倍（部分达10倍），导致PC与手机销量创2013年以来最严重下滑，跌幅双位数且明年继续。闪迪股价跌70%，存储涨价对下游需求的破坏开始显现，关注合约价拐点。",
-     "source": "快科技",
-     "tag": "存储价格",
+     "title": "SK海力士HBM4E完成开发并启动量产，AI存储代际切换",
+     "summary": "SK海力士宣布HBM4E完成开发并开始量产，为下一代AI用超高性能DRAM。HBM供给紧张格局延续，关注国内存储模组、先进封装及HBM设备材料环节的订单传导，同时留意三星、美光跟进节奏对合约价的压制。",
+     "source": "TechPowerUp",
+     "tag": "HBM4E",
      "level": "重大",
      "scope": "全球",
-     "url": "https://mydrivers.com"
+     "url": "https://www.techpowerup.com/356157/ai-powered-reverse-engineering-comes-for-firmware-msi-qd-oled-monitor-gets-new-features-with-custom-firmware",
+     "time": "今日"
     },
     {
-     "title": "三星与SK海力士转向东南亚扩产后端产能，腾出高端存储空间",
-     "summary": "三星与SK海力士瞄准东南亚扩充后端制造产能，以腾出高端存储（HBM）产能。区域成本优势推动产能再布局，关注HBM4E竞赛与高端存储供需紧张延续。",
+     "title": "三星大幅削减TCL华星OLED面板订单",
+     "summary": "三星电子大幅削减向中国TCL华星采购的智能手机OLED面板订单，三星显示或承接部分份额。国产面板厂OLED出货预期下修，关注京东方、TCL科技的面板价格与稼动率变化。",
      "source": "DigiTimes",
-     "tag": "HBM",
+     "tag": "面板订单",
      "level": "重要",
-     "scope": "全球",
-     "url": "https://digitimes.com"
+     "scope": "行业",
+     "url": "https://www.digitimes.com/news/a20261224PD209/adoption-chipmakers-revenue-security-2027.html",
+     "time": "今日"
     },
     {
-     "title": "2026年三星缩小与SK海力士HBM差距，HBM4E竞赛升温",
-     "summary": "2026年三星HBM4出货加速，缩小与SK海力士的HBM市场份额差距，竞争转向HBM4E。高端存储供给格局变化影响存储芯片定价权，关注两家资本开支指引。",
-     "source": "DigiTimes",
-     "tag": "HBM",
-     "level": "重要",
-     "scope": "全球",
-     "url": "https://digitimes.com"
-    },
-    {
-     "title": "Steam Deck销量2026年暴跌76%至约27万台，涨价抑制需求",
-     "summary": "Steam Deck 2026年销量约27万台，同比降76%（2025年约113万台），价格上调显著抑制需求。消费级硬件需求疲软信号，对相关存储与GPU出货有边际拖累。",
+     "title": "RTX 3070 Ti重返中国市场，GALAX报价536美元",
+     "summary": "NVIDIA重启RTX 3070 Ti限量生产，GALAX在中国市场以536美元推出。旧卡复产反映中端显卡供给仍紧，关注二手显卡价格与国内显卡渠道库存变化。",
      "source": "TechPowerUp",
-     "tag": "出货",
+     "tag": "显卡复产",
      "level": "参考",
      "scope": "行业",
-     "url": "https://techpowerup.com"
+     "url": "https://www.techpowerup.com/356157/ai-powered-reverse-engineering-comes-for-firmware-msi-qd-oled-monitor-gets-new-features-with-custom-firmware",
+     "time": "今日"
     }
    ],
    "en": "Memory"
@@ -186,31 +193,44 @@
    "name": "产业与技术",
    "items": [
     {
-     "title": "工信部：综合整治无序非理性竞争，做好光伏、锂电池产能调控",
-     "summary": "全国工信工作会议强调综合整治无序非理性竞争，做好光伏、锂电池产能调控。供给端政策落地，利好光伏与锂电龙头盈利修复，关注后续产能置换与价格信号。",
-     "source": "36氪",
-     "tag": "产能调控",
-     "level": "重大",
-     "scope": "区域",
-     "url": "https://36kr.com"
-    },
-    {
-     "title": "工信部：积极推进6G创新发展，建设超大规模智算集群",
-     "summary": "工信部提出推进6G创新发展、建设超大规模智算集群，并制定“人工智能+平台经济”政策。算力基础设施与通信设备资本开支预期升温，关注相关产业链订单。",
-     "source": "36氪",
-     "tag": "算力",
+     "title": "华为专利披露绕开浸没式光刻的1.4nm级芯片路径",
+     "summary": "华为专利显示其LogicFolding技术计划2031年实现1.4nm级芯片密度，无需浸没式光刻。若路线可行，将降低对先进光刻设备的依赖，关注国产设备、先进封装与EDA环节的长期估值重估。",
+     "source": "Wccftech",
+     "tag": "先进制程",
      "level": "重要",
-     "scope": "区域",
-     "url": "https://36kr.com"
+     "scope": "行业",
+     "url": "https://wccftech.com/final-fantasy-7-rebirth-path-tracing-mod-rtx-5090-60-fps/",
+     "time": "今日"
     },
     {
-     "title": "中国稀土配额违规将面临停产与10倍罚款，应对美国芯片限制",
-     "summary": "中国对超配额30%以上的稀土企业实施停产，并威胁10倍罚款，以应对美国芯片管制。稀土供给约束强化，关注稀土价格与磁材板块，以及中美管制博弈升级。",
+     "title": "MiniMax用国产EDA完成55nm AI加速器设计",
+     "summary": "MiniMax称其M4模型使用七款中国EDA工具完成55nm AI加速器版图设计并在FPGA上测试。国产EDA工具链在AI芯片设计环节的可用性提升，关注国产EDA与IP授权公司的订单验证。",
      "source": "Tom's Hardware",
-     "tag": "稀土",
+     "tag": "国产EDA",
      "level": "重要",
-     "scope": "全球",
-     "url": "https://tomshardware.com"
+     "scope": "行业",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+     "time": "今日"
+    },
+    {
+     "title": "年内科创债新发1.85万亿元，存量突破3万亿",
+     "summary": "截至12月27日年内新增科创债1848只、发行总额1.85万亿元，存量规模突破3万亿元，覆盖人工智能、算力、商业航天等新兴领域。科技企业融资渠道拓宽，利好算力与商业航天板块的资本开支落地。",
+     "source": "36氪",
+     "tag": "科创债",
+     "level": "参考",
+     "scope": "行业",
+     "url": "https://36kr.com/newsflashes/4131083718682370?f=rss",
+     "time": "今日"
+    },
+    {
+     "title": "新药首发价格机制建立，创新药定价向高质量倾斜",
+     "summary": "国家医保局建立新药首发价格形成机制，在价格政策与挂网服务上向高质量创新药品倾斜。创新药定价环境改善，关注具备首发品种的Biotech与CXO订单传导。",
+     "source": "中新网",
+     "tag": "创新药",
+     "level": "参考",
+     "scope": "行业",
+     "url": "",
+     "time": "今日"
     }
    ],
    "en": "Industry"
@@ -219,22 +239,24 @@
    "name": "政策与地缘",
    "items": [
     {
-     "title": "以色列空袭黎巴嫩 targeting 真主党参谋长，中东冲突升级",
-     "summary": "以色列空袭黎巴嫩 targeting 真主党参谋长Bilal Abu Issa，为以新政府上台后最重大袭击。中东冲突升级推升原油与黄金地缘溢价，关注霍尔木兹海峡与航运保险。",
-     "source": "NYT World",
-     "tag": "中东",
+     "title": "特朗普拒签芯片出口管制法案，称将严重损害美中关系",
+     "summary": "特朗普称不会签署《2026年出口管制现代化法案》，理由是该法案“没有必要”且会严重损害美中关系，并强调几乎所有芯片都在中国台湾制造。芯片出口管制预期降温，短期利好半导体设备与国产替代情绪，但需关注行政令替代路径。",
+     "source": "36氪",
+     "tag": "出口管制",
      "level": "重大",
      "scope": "全球",
-     "url": "https://nytimes.com"
+     "url": "https://36kr.com/newsflashes/4131083718682370?f=rss",
+     "time": "今日"
     },
     {
-     "title": "俄罗斯对乌克兰发动导弹袭击，停火结束",
-     "summary": "俄罗斯对基辅等地发动导弹袭击，停火结束，至少1死13伤。能源与农产品供应链扰动预期回升，关注黑海航运与欧洲天然气价格。",
-     "source": "FT",
-     "tag": "俄乌",
+     "title": "商务部将适时公布对美两起贸易壁垒调查结论",
+     "summary": "商务部已依法得出对美两起贸易壁垒调查最终结论，将适时公布。结论公布时点可能引发中美贸易摩擦预期波动，关注农产品、化工品与相关反制品种的短线反应。",
+     "source": "中新网",
+     "tag": "中美贸易",
      "level": "重要",
      "scope": "区域",
-     "url": "https://ft.com"
+     "url": "",
+     "time": "今日"
     }
    ],
    "en": "Policy"
@@ -243,37 +265,39 @@
    "name": "事件与价差",
    "items": [
     {
-     "title": "CMP 170HX矿卡解锁为A100 80GB PCIe工具开源，二手卡价值重估窗口",
-     "summary": "GitHub出现CMP 170HX 8GB转A100 80GB PCIe的端到端工具（Pico电压毛刺、OTP熔丝烧录、纯软件转换），★90。处于工具刚开源、已有人复现阶段，二手170HX卡价值重估窗口打开，关注二手价跟涨与批量出货信号。",
-     "source": "GitHub雷达",
-     "tag": "源头",
-     "level": "重大",
-     "scope": "全球",
-     "url": "https://github.com/darkmaniac7/cmp170hx-8gb-vfi-tools",
-     "window": "工具刚开源"
-    },
-    {
-     "title": "CMP 170HX 80GB NVLink双卡实测93.2GB/s，TP2推理方案落地",
-     "summary": "GitHub项目实测CMP 170HX 80GB双卡NVLink带宽93.2GB/s，并给出PCIe三层归因与投机解码接受率曲线。处于已有人复现阶段，大显存推理卡替代方案成型，关注二手卡报价与算力租赁价差。",
+     "title": "CMP 170HX矿卡解锁为大显存计算卡，社区已批量复现",
+     "summary": "GitHub上出现多个CMP 170HX解锁与推理部署项目，已有DeepSeek-V4.1-Flash在4×CMP 170HX（3×80+1×64GiB）上跑通的配方，Qwen4、Muse-Glimmer等一键部署工具同步出现。处于“已有人复现、工具刚出现”阶段，二手170HX卡价值面临重估，关注国内二手卡报价跟涨时点。",
      "source": "GitHub雷达",
      "tag": "源头",
      "level": "重要",
+     "scope": "行业",
+     "url": "https://github.com/maximusmaximus/local-llm-matrix",
+     "window": "工具刚出现，二手价未跟涨",
+     "time": "今日"
+    },
+    {
+     "title": "欧盟俄LNG海运禁令1月1日生效，抢运窗口即将关闭",
+     "summary": "欧盟对俄罗斯海运LNG的禁令1月1日生效，油轮正抢运抵港。禁令生效后欧洲LNG供给收紧，TTF与JKM价差可能扩大，关注国内LNG进口成本与天然气板块的联动窗口。",
+     "source": "Hellenic Shipping",
+     "tag": "政策生效",
+     "level": "重要",
      "scope": "全球",
-     "url": "https://github.com/qinzhao66/cmp170hx-2x80g-nvlink-lab",
-     "window": "已有人复现"
+     "url": "https://www.hellenicshippingnews.com/iron-ore-heads-for-first-weekly-gain-in-3-weeks/",
+     "window": "还剩约3天",
+     "time": "今日"
     }
    ],
    "en": "Events"
   }
  ],
- "date": "2026-12-27",
- "weekday": "星期日",
- "generated_at": "2026-12-27 08:50",
+ "date": "2026-12-28",
+ "weekday": "星期一",
+ "generated_at": "2026-12-28 07:59",
  "mode": "llm",
  "stats": {
-  "sources": 31,
-  "raw": 736,
-  "clean": 468,
+  "sources": 29,
+  "raw": 734,
+  "clean": 498,
   "picked": 24,
   "failed": 0
  }
