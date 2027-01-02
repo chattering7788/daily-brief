@@ -1,48 +1,52 @@
 {
  "brief": [
-  "特朗普考虑对伊朗恢复大规模军事打击，油价单日跳涨5.7%，布伦特与WTI创五年最大年度涨幅；同时10年期美债收益率站上5.21%、20年期5.62%，为2001年以来首次年末破5%，利率与油价双升压制全球风险资产估值。",
-  "铜成为今日最确定的单边品种：美国自1月1日起对精炼铜进口加征15%关税（2028年升至30%），铜期货创2025年7月以来最大单日涨幅；叠加中国1-11月地方债发行10.39万亿元、专项债4.33万亿元，基建用铜需求端有支撑。",
-  "存储与算力链出现两条反向线索：TCL中环半年内第二个12英寸硅片项目（82亿元）显示AI挤压硅片供给；同时CMP 170HX矿卡64GB显存解锁工具已在GitHub出现测试套件与推理引擎复现，二手卡价值重估窗口刚打开。"
+  "美伊冲突升级：特朗普宣布对伊朗发动导弹、空中与无人机打击，伊朗关闭领空，以色列宣布联合行动。油价单日跳涨5.7%，布伦特与WTI的战争溢价重新计入，A股油气、油服、航运板块开盘承压方向偏多，航空、化工下游偏空。",
+  "美债10年期收益率突破5%、逼近5.2%，为1999年以来最高年末水平，30年期房贷利率升至7.25%。高利率压制全球风险资产估值，对A股外资流入与成长股估值形成压力，同时抬升美元，对人民币与黄金形成短期扰动。",
+  "存储涨价链条继续强化：苹果已接受三星内存涨价约30%，小米总裁称2027年内存价格仍将上涨，三星P-Die DDR5将于2027年3月停止出货转向Q-Die。A股存储模组、封测与国产替代方向受益，消费电子整机成本承压。"
  ],
  "sections": [
   {
    "name": "宏观与利率",
    "items": [
     {
-     "title": "美联储12月会议纪要：官员认为还需继续加息，部分人支持更大幅度",
-     "summary": "12月8-9日会议纪要显示多数官员认为通胀回落不足、需进一步加息，部分官员对单次50-75bp持开放态度。2027年利率路径分歧加大，预测市场对加息25/50/75bp概率接近。关注1月议息前10年期美债能否守住5%上方，以及加息预期对成长股估值的持续压制。",
-     "source": "CNBC Economy",
-     "tag": "央行表态",
+     "title": "美10年期国债收益率突破5%，逼近5.2%的1999年以来年末最高",
+     "summary": "年末抛售推动10年期美债收益率升至5%以上、逼近5.2%，为1999年以来最高年末水平；30年期房贷利率同步升至7.25%的六周高位。高利率直接压制全球风险资产估值与AI相关融资，美元升至多年高位，对人民币汇率与A股外资流入构成压力，关注周三美联储议息决议的表态。",
+     "source": "Longbridge",
+     "tag": "美债利率",
      "level": "重大",
      "scope": "全球",
-     "url": "https://www.cnbc.com/fed-minutes"
+     "url": "",
+     "time": "今日"
     },
     {
-     "title": "10年期美债收益率年末收于5.21%，2001年以来首次年末破5%",
-     "summary": "10年期美债收益率5.21%、20年期5.62%，30年房贷利率7.51%（去年同期6.20%），10年-30年利差230bp。长端利率飙升抬升全球贴现率，压制高估值科技股与黄金，同时支撑美元与银行净息差。关注2027年长端是否继续陡峭化。",
-     "source": "Wolf Street",
-     "tag": "收益率",
-     "level": "重大",
-     "scope": "全球",
-     "url": "https://wolfstreet.com/treasury-yields"
-    },
-    {
-     "title": "2026年美股录得2022年以来最差年份，AI交易失去动能",
-     "summary": "标普全年仅微涨，利率上行与AI资本开支担忧终结此前涨势；对冲基金在AI抛售中录得2022年以来最差年度表现，做空机构复兴。传导至A股：外资风险偏好下降，AI算力链估值承压。关注2027年AI资本开支指引是否下修。",
-     "source": "FT",
-     "tag": "风险偏好",
+     "title": "伊朗局势推升美债收益率至六周高位，美元创多年峰值",
+     "summary": "伊朗打击担忧推动美债收益率升至六周高位，美元指数创多年峰值。避险与通胀预期同时升温，传导至新兴市场债券承压，印度债券已连续走弱并跟随美债收益率与拍卖节奏。关注冲突升级对美元与人民币中间价的扰动。",
+     "source": "Stocktwits",
+     "tag": "美元避险",
      "level": "重要",
      "scope": "全球",
-     "url": "https://www.ft.com/us-stocks-2026"
+     "url": "",
+     "time": "今日"
     },
     {
-     "title": "中国1-11月地方债发行10.39万亿元，新增专项债4.33万亿元",
-     "summary": "财政部数据：1-11月新增地方债5.06万亿元（一般债7251亿、专项债4.33万亿），再融资债5.33万亿元，合计10.39万亿元。专项债放量指向基建实物工作量，利多螺纹钢、铜、水泥等基建链商品需求。关注12月及2027年提前批额度。",
-     "source": "中新网·财经",
-     "tag": "财政",
+     "title": "机构警告5%美债收益率成风险资产逆风，AI融资承压",
+     "summary": "Verdence CIO指出美债收益率飙升构成风险资产逆风，并特别提示对AI相关融资的压力；另有分析称美联储应在5%收益率下停止加息。若周三议息会议偏鹰，成长股与高估值科技板块估值压力将进一步放大。",
+     "source": "Stocktwits",
+     "tag": "估值压力",
      "level": "重要",
+     "scope": "全球",
+     "url": "",
+     "time": "今日"
+    },
+    {
+     "title": "美国30年期房贷利率升至7.25%，创六周新高",
+     "summary": "美国30年期平均房贷利率升至7.25%，为六周最高，反映长端利率上行向居民端传导。对地产链、建材与家居消费形成压制，间接影响全球大宗商品需求预期。",
+     "source": "WHEC.com",
+     "tag": "地产利率",
+     "level": "参考",
      "scope": "区域",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-31/local-bonds.shtml"
+     "url": "",
+     "time": "今日"
     }
    ],
    "en": "Macro"
@@ -51,40 +55,44 @@
    "name": "商品与期货",
    "items": [
     {
-     "title": "特朗普权衡对伊朗恢复大规模打击，油价单日跳涨5.7%",
-     "summary": "纽约时报报道特朗普周三会议讨论恢复对伊重大军事行动，伊朗称已'锁定待发'。布伦特与WTI单日涨超5.7%，创五年最大年度涨幅。战争溢价回归，关注霍尔木兹海峡通行与伊朗出口量（约150万桶/日）是否受扰，以及国内SC原油、燃料油跟涨幅度。",
+     "title": "特朗普宣布对伊朗发动导弹与无人机打击，油价单日跳涨5.7%",
+     "summary": "特朗普称华盛顿已对伊朗发动导弹、空中与无人机攻击，伊朗关闭领空，以色列宣布联合行动。油价在2026年最后一个交易日跳涨5.7%，战争溢价重新计入。关注霍尔木兹海峡通行、伊朗原油出口与OPEC+是否增产，国内SC原油、燃料油、沥青与油服板块方向偏多，航空与化工下游偏空。",
      "source": "OilPrice",
-     "tag": "地缘溢价",
+     "tag": "原油战争溢价",
      "level": "重大",
      "scope": "全球",
-     "url": "https://oilprice.com/oil-prices-jump-iran"
+     "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+     "time": "今日"
     },
     {
-     "title": "美国对精炼铜加征15%关税1月1日生效，铜价创2025年7月以来最大涨幅",
-     "summary": "特朗普对精炼铜进口加征15%关税，2028年升至30%，1月1日生效。铜期货单日涨幅为2025年7月以来最大。美国抢进口与全球贸易流重构利多铜价，但需警惕关税落地后美铜溢价回落。关注沪铜与LME价差、国内冶炼厂出口窗口。",
-     "source": "CNBC",
-     "tag": "关税",
+     "title": "全球已消化伊朗战争造成的史上最大原油供应损失，但库存耗尽风险上升",
+     "summary": "报道称全球市场已吸收伊朗战争造成的史上最大规模原油供应损失，但库存被大幅消耗，缓冲垫变薄。若冲突再度升级，价格弹性将显著放大；反之若局势缓和，去库后的补库需求可能支撑近月合约。关注期限结构由backwardation向现货紧张演变的信号。",
+     "source": "EnergyNow.com",
+     "tag": "库存拐点",
      "level": "重大",
      "scope": "全球",
-     "url": "https://www.cnbc.com/copper-tariff"
+     "url": "",
+     "time": "今日"
     },
     {
-     "title": "美国原油库存年末大增500万桶，天然气库存减少79Bcf",
-     "summary": "EIA数据显示截至12月25日当周原油库存增加500万桶；天然气库存减少79Bcf，但降幅不及预期，天然气期货年末未现反弹。原油累库与地缘溢价形成对冲，关注下周库存是否延续累积，以及天然气超卖后的技术性反弹。",
-     "source": "OilPrice",
-     "tag": "库存",
+     "title": "美国天然气期货因伊朗施压计划下跌，NGG27目标价3.05美元",
+     "summary": "美国天然气期货下跌，因伊朗施压计划拖累能源板块情绪；同时79 Bcf的库存抽取与创纪录LNG需求支撑NGG27合约，分析给出3.05美元上行目标（当前2.689美元）。关注冬季取暖需求与LNG出口负荷，国内LNG与城燃板块受进口成本传导。",
+     "source": "TradingNEWS",
+     "tag": "天然气",
      "level": "重要",
      "scope": "全球",
-     "url": "https://oilprice.com/us-petroleum-inventories"
+     "url": "",
+     "time": "今日"
     },
     {
-     "title": "欧盟对俄LNG禁令生效在即，亚马尔LNG装船量同比降三分之一",
-     "summary": "欧盟即将把俄最大北极LNG项目排除出最大市场，Yamal LNG上周装船量同比少三分之一。俄LNG禁令将重塑2027年全球天然气贸易流，利多美国LNG与卡塔尔货源，关注TTF与JKM价差及国内LNG进口成本。",
+     "title": "美国油气钻机数录得2022年以来首次年度增长",
+     "summary": "贝克休斯数据显示美国活跃油气钻机数最新一期持平，但全年录得2022年以来首次年度增长。钻机回升意味着美国页岩供给中期增加，对油价形成远期压制，同时利好油服设备需求。",
      "source": "OilPrice",
-     "tag": "制裁",
-     "level": "重要",
-     "scope": "全球",
-     "url": "https://oilprice.com/russia-arctic-lng"
+     "tag": "钻机供给",
+     "level": "参考",
+     "scope": "行业",
+     "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+     "time": "今日"
     }
    ],
    "en": "Futures"
@@ -93,31 +101,24 @@
    "name": "股市与财报",
    "items": [
     {
-     "title": "特朗普对加拿大汽车加征35%关税，北美汽车供应链承压",
-     "summary": "特朗普将加拿大汽车关税提至35%，加方称将反制；美国车企与加拿大同行警告将严重扰乱北美制造。北美汽车产量占全球约12%，关税推升美国车价与通胀。关注在墨、加有产能的零部件企业及国内出口替代链。",
-     "source": "FT",
-     "tag": "关税",
-     "level": "重大",
-     "scope": "全球",
-     "url": "https://www.ft.com/canada-auto-tariff"
-    },
-    {
-     "title": "特朗普签署立法禁止中国汽车进入美国市场",
-     "summary": "该法案为华盛顿数十年来最大汽车业动作之一，以国家安全与就业为由禁止中国车入美。直接影响中国车企对美出口（占比本已极低），但强化墨西哥、东南亚转口审查预期。关注国内车企海外建厂与欧洲市场替代进度。",
-     "source": "BBC World",
-     "tag": "禁令",
+     "title": "美股因伊朗打击传闻与油价飙升而下挫",
+     "summary": "报道称可能对伊朗发动打击的消息推动油价飙升，美股同步下挫。能源股相对抗跌，航空、化工与消费板块承压。A股开盘关注油气、油服、航运的联动，以及航空、化纤、塑料下游的成本压力。",
+     "source": "KLSE Screener",
+     "tag": "美股联动",
      "level": "重要",
      "scope": "全球",
-     "url": "https://www.bbc.com/china-cars-ban"
+     "url": "",
+     "time": "今日"
     },
     {
-     "title": "Meta遭下调评级：资本开支过大、变现不足",
-     "summary": "Seeking Alpha将Meta下调评级，指其AI资本开支过高而变现不足。叠加美股AI交易降温，大型科技股盘前普跌（谷歌跌超1%、英伟达跌0.91%）。关注2027年四大云厂商资本开支指引，若下修将传导至光模块、服务器、HBM需求。",
+     "title": "高收益债遭遇抛售，部分标的出现折价机会",
+     "summary": "高收益债市场出现大幅抛售，分析认为部分标的已进入折价区间；同时美联储会议纪要埋下对高收益投资者的真实警告。信用利差走阔对高杠杆企业与地产链融资构成压力，关注国内信用债与高股息资产的相对吸引力。",
      "source": "Seeking Alpha",
-     "tag": "评级下调",
+     "tag": "信用利差",
      "level": "重要",
-     "scope": "公司",
-     "url": "https://seekingalpha.com/meta-downgrade"
+     "scope": "全球",
+     "url": "https://seekingalpha.com/article/4981449-comex-update-silver-is-flashing-early-warning-signs-of-big-move-up?source=feed_all_articles",
+     "time": "今日"
     }
    ],
    "en": "Equities"
@@ -126,31 +127,34 @@
    "name": "存储与显卡",
    "items": [
     {
-     "title": "TCL中环82亿元投建合肥12英寸硅片基地，半年内第二个大项目",
-     "summary": "TCL中环拟投资约82亿元在合肥建12英寸硅片基地，为不到半年内第二个12英寸项目，因AI挤压硅片供给。12英寸硅片是先进制程与HBM基础材料，扩产指向2027-2028年供给释放。关注沪硅产业、立昂微等国产硅片竞争格局与价格。",
+     "title": "苹果接受三星内存涨价约30%，移动DRAM合约价预计续涨",
+     "summary": "据Sigmaintell，苹果已接受三星电子约30%的内存涨价要求，机构预计移动DRAM合约价将继续上行。这是终端大厂对涨价函的实质性接受，意味着存储涨价从供给端传导至整机成本，利好存储原厂与模组、封测环节，消费电子整机毛利承压。",
      "source": "DigiTimes",
-     "tag": "扩产",
-     "level": "重要",
-     "scope": "行业",
-     "url": "https://www.digitimes.com/tcl-zhonghuan-wafer"
+     "tag": "内存涨价",
+     "level": "重大",
+     "scope": "全球",
+     "url": "https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html",
+     "time": "今日"
     },
     {
-     "title": "三星、SK海力士在3D DRAM氧化物晶体管竞赛中领先",
-     "summary": "三星与SK海力士在氧化物晶体管开发上领先，首代垂直堆叠3D DRAM有望落地。3D DRAM是HBM之后存储代际切换的关键，决定2028年后DRAM成本曲线。关注国内长鑫、长存的技术路线与设备招标节奏。",
+     "title": "小米总裁称行业预计2027年内存价格继续上涨",
+     "summary": "小米集团总裁卢伟冰称内存价格飙升给公司2026年带来前所未有的压力，第三季度是其职业生涯最艰难的一季，并称行业预计2027年内存价格将继续上涨。终端厂商的成本指引确认涨价周期未结束，关注国内存储模组与国产替代标的。",
      "source": "DigiTimes",
-     "tag": "技术代际",
-     "level": "重要",
-     "scope": "行业",
-     "url": "https://www.digitimes.com/3d-dram-race"
+     "tag": "涨价周期",
+     "level": "重大",
+     "scope": "全球",
+     "url": "https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html",
+     "time": "今日"
     },
     {
-     "title": "美国芯片管制拟限制设备备件与技术支持，中国晶圆厂面临成本上升",
-     "summary": "美国拟限制对华设备备件与技术支持，中国芯片厂或面临生产成本上升、良率下降与扩产延迟。《出口管制现代化法案》预计2027年1月1日生效。关注国产设备与零部件替代（北方华创、中微、拓荆）的订单弹性。",
-     "source": "DigiTimes",
-     "tag": "出口管制",
+     "title": "三星P-Die DDR5停产，最后出货定于2027年3月转向Q-Die",
+     "summary": "据Apacer备忘录，三星正淘汰较旧的P-Die DDR5内存模组，转向更新的Q-Die，最后出货定于2027年3月。旧制程退出将收紧DDR5供给并推升合约价，关注国内DDR5模组厂库存与切换节奏。",
+     "source": "Wccftech",
+     "tag": "DDR5切换",
      "level": "重要",
      "scope": "行业",
-     "url": "https://www.digitimes.com/us-chip-curbs-fab"
+     "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+     "time": "今日"
     }
    ],
    "en": "Memory"
@@ -159,22 +163,34 @@
    "name": "产业与技术",
    "items": [
     {
-     "title": "上海目标2030年AI算力近三倍至500 EFLOPS，提升国产芯片占比",
-     "summary": "上海计划2030年将AI算力从当前水平提升近三倍至500 EFLOPS，并提高国产AI芯片使用占比，但电力供应与低利用率仍是约束。算力扩张利好国产GPU、液冷、电源与光模块，电力瓶颈指向配电与储能配套。",
+     "title": "AI芯片需求造成半导体行业财务瓶颈",
+     "summary": "DigiTimes分析指出，2026年半导体行业增长伴随的隐忧在于AI对芯片的无限需求正在制造行业无法忽视的财务瓶颈。资本开支与融资成本上升叠加5%美债收益率，关注晶圆厂扩产节奏与设备订单的可持续性。",
      "source": "DigiTimes",
-     "tag": "算力",
-     "level": "重要",
-     "scope": "区域",
-     "url": "https://www.digitimes.com/shanghai-ai-compute"
-    },
-    {
-     "title": "台湾AI供应链11月营收964亿美元，同比增58%，对英伟达依赖下降",
-     "summary": "台湾AI供应链11月营收创纪录964亿美元，同比增58%，增长对英伟达平台节奏依赖下降。AI服务器与散热、电源环节景气延续，验证算力资本开支未断崖。关注12月营收与2027年Q1指引是否延续50%以上增速。",
-     "source": "DigiTimes",
-     "tag": "景气",
+     "tag": "资本开支",
      "level": "重要",
      "scope": "行业",
-     "url": "https://www.digitimes.com/taiwan-ai-supply-chain"
+     "url": "https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html",
+     "time": "今日"
+    },
+    {
+     "title": "AI算力竞赛开辟连接性新战场，网络成关键环节",
+     "summary": "2026年AI基础设施扩张使网络连接的重要性显著提升，行业推进更大规模算力项目。光模块、交换机与高速互连需求受益，关注国内光通信与PCB高速板环节的订单能见度。",
+     "source": "DigiTimes",
+     "tag": "算力网络",
+     "level": "重要",
+     "scope": "行业",
+     "url": "https://www.digitimes.com/news/a20261230VL218/chips-financing-growth-2026-infrastructure.html",
+     "time": "今日"
+    },
+    {
+     "title": "博世XC中国总裁内部信：2027国内汽车增长承压，出海是重要机会",
+     "summary": "博世智能驾控中国区总裁吴永桥内部信称2026年中国区销售额同比增长8%创历史新高、新项目获取额达年度目标145%，但2027年国内汽车增长将承压，出海是重要机会。智驾供应链的国内增速放缓与出海增量并存。",
+     "source": "36氪",
+     "tag": "智驾供应链",
+     "level": "重要",
+     "scope": "行业",
+     "url": "https://36kr.com/p/4137736861886209?f=rss",
+     "time": "今日"
     }
    ],
    "en": "Industry"
@@ -183,40 +199,44 @@
    "name": "政策与地缘",
    "items": [
     {
-     "title": "伊朗警告'锁定待发'，特朗普权衡对伊重大打击，油价跳涨超6%",
-     "summary": "伊朗警告已'锁定待发'，特朗普据报周三会议讨论恢复对伊重大作战行动，油价跳涨超6%。中东冲突升级风险推升原油、黄金与航运保费，压制风险资产。关注霍尔木兹海峡通行、伊朗出口及国内SC原油、集运指数（欧线）反应。",
-     "source": "BBC World",
-     "tag": "冲突升级",
+     "title": "美国对伊朗发动新一轮打击，伊朗关闭领空，以色列宣布联合行动",
+     "summary": "特朗普以伊朗“日益嚣张的行为”与外交失败为由宣布新一轮打击，早期打击似针对伊朗最高领袖；伊朗关闭领空，以色列宣布联合美方行动并关闭民航领空。冲突升级直接推升原油与避险资产，关注霍尔木兹海峡与伊朗出口设施是否受波及。",
+     "source": "NYT World",
+     "tag": "美伊冲突",
      "level": "重大",
      "scope": "全球",
-     "url": "https://www.bbc.com/iran-locked-loaded"
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+     "time": "今日"
     },
     {
-     "title": "美国对加拿大汽车关税升至35%，贸易战升级",
-     "summary": "白宫称此举回应加拿大损害美国国家安全的行为，加总理卡尼强烈反对。北美汽车供应链一体化程度高，35%关税将推升美国车价与通胀，并可能引发加方反制。关注在加有产能的零部件企业及美国二手车价格。",
+     "title": "特朗普签署法案禁止中国汽车进入美国市场",
+     "summary": "特朗普签署立法禁止中国汽车进入美国市场，为华盛顿数十年来最大的汽车产业行动之一，理由为国家安全与就业。叠加《2026年网联汽车安全法案》成法，中国机电商会表示严重关切与坚决反对。中国车企出海路径受限，关注欧洲、东南亚与拉美市场的替代布局。",
      "source": "BBC World",
-     "tag": "关税",
+     "tag": "汽车禁令",
      "level": "重大",
      "scope": "全球",
-     "url": "https://www.bbc.com/trump-canada-auto-tariff"
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "time": "今日"
     },
     {
-     "title": "美国立法禁止中国汽车入美，以国家安全与就业为由",
-     "summary": "特朗普签署法案禁止中国汽车进入美国市场，为华盛顿数十年来最大汽车业动作之一。中国车企对美直接出口本就极低，实际冲击有限，但强化转口审查与欧洲市场博弈。关注国内车企海外建厂与欧洲关税谈判进展。",
+     "title": "特朗普上调加拿大汽车关税，北美汽车业面临二次冲击",
+     "summary": "白宫提高对加拿大汽车关税，加拿大方面考虑反制，北美第二大汽车产业区面临扰动；此前拟议的50%关税已引发美加产业界警告。关注北美整车与零部件供应链成本传导，以及对中国车企海外建厂节奏的间接影响。",
      "source": "BBC World",
-     "tag": "禁令",
-     "level": "重要",
-     "scope": "全球",
-     "url": "https://www.bbc.com/trump-china-cars-ban"
-    },
-    {
-     "title": "中国修订银行业监督管理法，强化风险处置规定",
-     "summary": "全国人大常委会12月31日表决通过新修订的银行业监督管理法，重点强化风险处置相关规定，自公布起施行。强化处置权限指向中小银行风险化解加速，利好AMC与不良资产处置，关注银行板块拨备与资本补充节奏。",
-     "source": "中新网·财经",
-     "tag": "监管",
+     "tag": "关税升级",
      "level": "重要",
      "scope": "区域",
-     "url": "https://www.chinanews.com.cn/cj/2026/12-31/banking-law.shtml"
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+     "time": "今日"
+    },
+    {
+     "title": "美国对古巴发动打击，情报首脑称古巴无人机项目偏防御",
+     "summary": "美国对古巴发动打击，情报机构负责人称哈瓦那加速发展的无人机项目部分为防御性质且缺乏先进部件；分析关注古巴钴、镍等关键矿产与中国的贸易。关注镍、钴供给预期与相关有色标的的情绪扰动。",
+     "source": "FT",
+     "tag": "古巴矿产",
+     "level": "重要",
+     "scope": "区域",
+     "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+     "time": "今日"
     }
    ],
    "en": "Policy"
@@ -225,57 +245,61 @@
    "name": "事件与价差",
    "items": [
     {
-     "title": "CMP 170HX矿卡64GB显存解锁工具已出现测试套件与推理引擎复现",
-     "summary": "GitHub出现cmp170hx-testsuite（HBM步进测试、张量/SM精确性、llama.cpp权重回读）及AmpereXceed、magi2-sm80-170hx等推理引擎，均针对CMP 170HX 80GB解锁。处于'已有人复现'阶段，尚未见批量出货与二手价跟涨，是矿卡价值重估的早期窗口。",
+     "title": "RTX 40系被解锁屏蔽CUDA核心，社区一手信号",
+     "summary": "HN社区出现Modders解锁Nvidia GeForce RTX 40系GPU被屏蔽CUDA核心的帖子，4分0评论，属社区一手信号，媒体尚未跟进。当前处于工具刚出现阶段，若后续出现稳定刷写方案与批量复现，将带来二手40系卡算力价值重估，关注二手价是否开始跟涨。",
+     "source": "HN雷达",
+     "tag": "源头",
+     "level": "重要",
+     "scope": "行业",
+     "url": "https://videocardz.com/newz/modders-successfully-unlock-disabled-cuda-cores-on-nvidia-geforce-rtx-40-gpus",
+     "window": "工具刚出现",
+     "time": "今日"
+    },
+    {
+     "title": "CMP 170HX矿卡跑DeepSeek-V4.1-Flash，社区配方与基准已成型",
+     "summary": "GitHub同日出现多个CMP 170HX项目：deepseek-v4.1-flash-4x-cmp170hx（4卡3×80+1×64GiB，FITQ 2.0 3.25bpw，TP4 vLLM，768K上下文）、club-170hx（★106，社区测试配方与基准）、AmpereXceed（★18，C++20/CUDA推理引擎）及cmp-wiki-data每日快照。处于已有人复现、配方批量沉淀阶段，关注二手170HX报价是否跟涨。",
      "source": "GitHub雷达",
      "tag": "源头",
      "level": "重要",
      "scope": "行业",
-     "url": "https://github.com/dev-boz/cmp170hx-testsuite",
-     "window": "工具刚出现，二手价未动"
+     "url": "https://github.com/adrienbrault/deepseek-v4.1-flash-4x-cmp170hx",
+     "window": "已有人复现",
+     "time": "今日"
     },
     {
-     "title": "美国精炼铜15%关税1月1日生效，美铜溢价与沪伦价差窗口",
-     "summary": "关税1月1日生效、2028年升至30%，美铜抢进口推升溢价。跨市场价差（COMEX-LME、沪伦）在关税落地前后波动放大，国内冶炼厂出口窗口与保税库存变化是关键。窗口随关税生效进入兑现期，价差可能快速收敛。",
-     "source": "CNBC",
-     "tag": "跨市价差",
-     "level": "重要",
+     "title": "美伊冲突升级，原油战争溢价窗口仍在扩大",
+     "summary": "特朗普宣布对伊朗发动导弹、空中与无人机打击，伊朗关闭领空，油价单日跳涨5.7%。冲突仍在升级而非缓和，战争溢价窗口未关闭；关注霍尔木兹海峡通行与伊朗出口设施，若出现实质供应中断，SC原油与燃料油近月合约弹性最大。",
+     "source": "FT",
+     "tag": "价差窗口",
+     "level": "重大",
      "scope": "全球",
-     "url": "https://www.cnbc.com/copper-tariff",
-     "window": "关税已生效，价差收敛中"
+     "url": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+     "window": "价差仍在扩大",
+     "time": "今日"
     },
     {
-     "title": "欧盟对俄LNG禁令生效前，Yamal装船量已降三分之一",
-     "summary": "禁令生效前俄北极LNG装船量同比少三分之一，欧洲买家提前转向美国与卡塔尔货源。TTF-JKM价差与国内LNG进口成本存在重定价窗口，禁令正式生效后贸易流重构将固化。关注欧洲库存与亚洲现货溢价。",
-     "source": "OilPrice",
-     "tag": "贸易流",
-     "level": "重要",
-     "scope": "全球",
-     "url": "https://oilprice.com/russia-arctic-lng",
-     "window": "禁令生效前，还剩数日"
-    },
-    {
-     "title": "美国出口管制现代化法案预计2027年1月1日生效，设备备件断供节点",
-     "summary": "法案限制对华设备备件与技术支持，1月1日生效。中国晶圆厂备件库存与国产替代验证存在时间差，国产设备与零部件订单窗口打开。关注北方华创、中微、拓荆等订单公告与晶圆厂稼动率变化。",
-     "source": "DigiTimes",
-     "tag": "政策生效",
+     "title": "三星P-Die DDR5最后出货2027年3月，旧制程退出窗口",
+     "summary": "三星P-Die DDR5最后出货定于2027年3月，转向Q-Die。旧制程退出前的备货与合约价重定价窗口约剩两个月，关注国内DDR5模组厂库存结构与现货价是否提前反应。",
+     "source": "Wccftech",
+     "tag": "停产节点",
      "level": "重要",
      "scope": "行业",
-     "url": "https://www.digitimes.com/us-chip-curbs-fab",
-     "window": "1月1日生效，国产替代窗口"
+     "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+     "window": "还剩约 2 个月",
+     "time": "今日"
     }
    ],
    "en": "Events"
   }
  ],
- "date": "2027-01-01",
- "weekday": "星期五",
- "generated_at": "2027-01-01 08:03",
+ "date": "2027-01-02",
+ "weekday": "星期六",
+ "generated_at": "2027-01-02 08:00",
  "mode": "llm",
  "stats": {
-  "sources": 34,
-  "raw": 764,
-  "clean": 601,
+  "sources": 32,
+  "raw": 759,
+  "clean": 531,
   "picked": 24,
   "failed": 0
  }
